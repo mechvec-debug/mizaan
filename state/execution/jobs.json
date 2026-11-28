@@ -801,5 +801,29 @@
    "processed": 0,
    "failed": 0
   }
+ },
+ {
+  "run_id": "20261128T202819Z-d38e37",
+  "module": "annual_report",
+  "status": "succeeded",
+  "attempt": 1,
+  "trigger": "schedule",
+  "queued_at": "2026-11-28T20:28:19Z",
+  "started_at": "2026-11-28T20:28:19Z",
+  "finished_at": "2026-11-28T21:28:01Z",
+  "error": null,
+  "reason": null,
+  "summary": {
+   "date": "2026-11-28",
+   "stopped": "completed",
+   "discovered": 200,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "requests": 0,
+   "alerts": [],
+   "remaining": 828,
+   "processed": 0,
+   "failed": 0
+  }
  }
 ]

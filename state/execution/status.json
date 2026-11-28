@@ -1,8 +1,8 @@
 {
- "run_id": "20261127T213209Z-2a88d4",
+ "run_id": "20261128T202819Z-d38e37",
  "trigger": "schedule",
- "started_at": "2026-11-27T21:32:09Z",
- "finished_at": "2026-11-27T21:32:09Z",
+ "started_at": "2026-11-28T20:28:19Z",
+ "finished_at": "2026-11-28T21:28:01Z",
  "exit_code": 0,
  "selected": [
   "annual_report"
@@ -10,16 +10,16 @@
  "modules": {
   "annual_report": {
    "status": "ok",
-   "seconds": 0.0,
+   "seconds": 3582.0,
    "summary": {
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "stopped": "completed",
-    "discovered": 0,
+    "discovered": 200,
     "tokens_in": 0,
     "tokens_out": 0,
     "requests": 0,
     "alerts": [],
-    "remaining": 1028,
+    "remaining": 828,
     "processed": 0,
     "failed": 0
    },
