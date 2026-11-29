@@ -747,5 +747,26 @@
    "processed": 0,
    "failed": 0
   }
+ },
+ {
+  "run_id": "20261129T204741Z-f48980",
+  "module_id": "annual_report",
+  "status": "ok",
+  "started_at": "2026-11-29T20:47:41Z",
+  "seconds": 3582.037099857,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "date": "2026-11-29",
+   "stopped": "completed",
+   "discovered": 200,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "requests": 0,
+   "alerts": [],
+   "remaining": 628,
+   "processed": 0,
+   "failed": 0
+  }
  }
 ]
