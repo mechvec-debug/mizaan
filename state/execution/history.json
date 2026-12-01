@@ -911,5 +911,26 @@
    },
    "breaker_tripped": false
   }
+ },
+ {
+  "run_id": "20261201T025518Z-a6f6f4",
+  "module_id": "annual_report",
+  "status": "ok",
+  "started_at": "2026-12-01T02:55:18Z",
+  "seconds": 3582.0287256690003,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "date": "2026-12-01",
+   "stopped": "completed",
+   "discovered": 200,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "requests": 0,
+   "alerts": [],
+   "remaining": 228,
+   "processed": 0,
+   "failed": 0
+  }
  }
 ]
