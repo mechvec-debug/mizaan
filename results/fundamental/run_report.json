@@ -1,32 +1,36 @@
 {
  "module": "fundamental",
  "display_name": "Quality Value Rebound",
- "run_at": "2026-11-27T20:57:10+00:00",
+ "run_at": "2026-12-01T01:24:30+00:00",
  "requested": 1228,
- "evaluated": 1171,
- "carried_forward": 0,
+ "evaluated": 1170,
+ "carried_forward": 1,
  "skipped": 57,
- "failed": 0,
+ "failed": 1,
  "deferred": 0,
  "degraded": 0,
  "by_status": {
-  "WAIT (Fund)": 908,
+  "WAIT (Fund)": 906,
   "WAIT (Valuation)": 126,
-  "👀 WATCH": 92,
+  "👀 WATCH": 94,
   "WAIT (Price)": 45
  },
- "status": "ok",
+ "status": "partial",
  "universe_version": "267cf075f1ed",
  "universe_count": 1228,
- "data_run_id": "20261127T195658Z-756a0f",
- "downloads": {},
+ "data_run_id": "20261130T234350Z-58f61a",
+ "downloads": {
+  "ohlcv": 1230,
+  "info": 1228
+ },
  "cache_hits": {
-  "ohlcv": 3684,
-  "info": 1228,
-  "statements": 1171
+  "ohlcv": 2456,
+  "statements": 1170
  },
  "breaker_tripped": false,
- "failed_detail": {},
+ "failed_detail": {
+  "ELPROINTL": "stale_price: last bar 2026-11-23 is 8 days old (suspended or delisted?); history starts 2026-04-22, later than the requested window start (recent listing)"
+ },
  "skipped_detail": {
   "3BBLACKBIO": "only 69 daily bars (< 120)",
   "ARDEE": "only 73 daily bars (< 120)",
@@ -46,7 +50,7 @@
   "FRONTSP": "only 69 daily bars (< 120)",
   "GNRL": "only 69 daily bars (< 120)",
   "HALDYNGL": "only 69 daily bars (< 120)",
-  "HEG": "only 90 daily bars (< 120)",
+  "HEG": "only 91 daily bars (< 120)",
   "HEXAGON": "only 115 daily bars (< 120)",
   "HORIZONIND": "only 65 daily bars (< 120)",
   "HTEL": "only 59 daily bars (< 120)",
@@ -78,15 +82,17 @@
   "SYMBIOTEC": "only 59 daily bars (< 120)",
   "TECHNOCRAF": "only 71 daily bars (< 120)",
   "TEMPSENS": "only 61 daily bars (< 120)",
-  "TURTLEMINT": "only 104 daily bars (< 120)",
-  "VAML": "only 113 daily bars (< 120)",
-  "VELJAN": "only 68 daily bars (< 120)",
-  "VOEPL": "only 102 daily bars (< 120)",
-  "WELSPLSOL": "only 68 daily bars (< 120)",
-  "WPIL": "only 68 daily bars (< 120)",
-  "XTRANET": "only 81 daily bars (< 120)"
+  "TURTLEMINT": "only 105 daily bars (< 120)",
+  "VAML": "only 114 daily bars (< 120)",
+  "VELJAN": "only 69 daily bars (< 120)",
+  "VOEPL": "only 103 daily bars (< 120)",
+  "WELSPLSOL": "only 69 daily bars (< 120)",
+  "WPIL": "only 69 daily bars (< 120)",
+  "XTRANET": "only 82 daily bars (< 120)"
  },
  "degraded_detail": {},
  "deferred_detail": [],
- "carried_forward_detail": []
+ "carried_forward_detail": [
+  "ELPROINTL"
+ ]
 }
