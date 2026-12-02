@@ -263,13 +263,6 @@
      null
     ],
     [
-     10501700000.0,
-     10724900000.0,
-     10961100000.0,
-     8352000000.0,
-     null
-    ],
-    [
      711900000.0,
      826900000.0,
      1035500000.0,
@@ -559,7 +552,6 @@
     "Total Tax Payable",
     "Accounts Payable",
     "Total Assets",
-    "Total Non Current Assets",
     "Other Non Current Assets",
     "Defined Pension Benefit",
     "Non Current Prepaid Assets",
@@ -728,34 +720,6 @@
      null
     ],
     [
-     989122384.0,
-     989122384.0,
-     989122384.0,
-     989122384.0,
-     null
-    ],
-    [
-     989122384.0,
-     989122384.0,
-     989122384.0,
-     989122384.0,
-     null
-    ],
-    [
-     9.6,
-     9.37,
-     8.74,
-     8.24,
-     null
-    ],
-    [
-     9.6,
-     9.37,
-     8.74,
-     8.24,
-     null
-    ],
-    [
      9499300000.0,
      9272300000.0,
      8641300000.0,
@@ -977,10 +941,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1142,34 +1102,6 @@
      null
     ],
     [
-     989122384.0,
-     989122384.0,
-     989122384.0,
-     989122384.0,
-     null
-    ],
-    [
-     989122384.0,
-     989122384.0,
-     989122384.0,
-     989122384.0,
-     null
-    ],
-    [
-     9.6,
-     9.37,
-     8.74,
-     8.24,
-     null
-    ],
-    [
-     9.6,
-     9.37,
-     8.74,
-     8.24,
-     null
-    ],
-    [
      9499300000.0,
      9272300000.0,
      8641300000.0,
@@ -1391,10 +1323,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1427,7 +1355,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T22:06:24Z",
+ "fetched_at": "2026-12-02T10:30:18Z",
  "key": "statements|yahoo|CASTROLIND|annual|v1",
  "version": "v1"
 }

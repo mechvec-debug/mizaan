@@ -778,8 +778,8 @@
      14191420000.0
     ],
     [
-     157032220000.0,
-     148302490000.0,
+     null,
+     null,
      null,
      147820520000.0
     ],
@@ -836,30 +836,6 @@
      382990000.0,
      437070000.0,
      214400000.0
-    ],
-    [
-     633891790.0,
-     635100946.0,
-     null,
-     null
-    ],
-    [
-     633754010.0,
-     635100946.0,
-     635100946.0,
-     635100946.0
-    ],
-    [
-     21.65,
-     17.66,
-     27.11,
-     16.47
-    ],
-    [
-     21.66,
-     17.66,
-     27.11,
-     16.47
     ],
     [
      13724160000.0,
@@ -1072,10 +1048,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1162,8 +1134,8 @@
      14191420000.0
     ],
     [
-     157032220000.0,
-     148302490000.0,
+     null,
+     null,
      null,
      147820520000.0
     ],
@@ -1220,30 +1192,6 @@
      382990000.0,
      437070000.0,
      214400000.0
-    ],
-    [
-     633891790.0,
-     635100946.0,
-     null,
-     null
-    ],
-    [
-     633754010.0,
-     635100946.0,
-     635100946.0,
-     635100946.0
-    ],
-    [
-     21.65,
-     17.66,
-     27.11,
-     16.47
-    ],
-    [
-     21.66,
-     17.66,
-     27.11,
-     16.47
     ],
     [
      13724160000.0,
@@ -1456,10 +1404,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1495,7 +1439,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T21:45:32Z",
+ "fetched_at": "2026-12-02T10:09:26Z",
  "key": "statements|yahoo|APOLLOTYRE|annual|v1",
  "version": "v1"
 }

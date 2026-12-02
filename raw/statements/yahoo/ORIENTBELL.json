@@ -354,13 +354,6 @@
      87519000.0
     ],
     [
-     117011000.0,
-     106451000.0,
-     null,
-     null,
-     null
-    ],
-    [
      29000.0,
      113000.0,
      197000.0,
@@ -621,7 +614,6 @@
     "Available For Sale Securities",
     "Long Term Equity Investment",
     "Investmentsin Associatesat Cost",
-    "Investmentsin Subsidiariesat Cost",
     "Goodwill And Other Intangible Assets",
     "Other Intangible Assets",
     "Net PPE",
@@ -766,30 +758,6 @@
      61017000.0
     ],
     [
-     14737538.0,
-     14694462.0,
-     14656430.0,
-     14710007.0
-    ],
-    [
-     14684538.0,
-     14615962.0,
-     14534680.0,
-     14451481.0
-    ],
-    [
-     8.43,
-     1.93,
-     0.62,
-     15.29
-    ],
-    [
-     8.46,
-     1.95,
-     0.63,
-     15.56
-    ],
-    [
      124255000.0,
      28433000.0,
      9124000.0,
@@ -988,10 +956,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1136,30 +1100,6 @@
      61017000.0
     ],
     [
-     14737538.0,
-     14694462.0,
-     14656430.0,
-     14710007.0
-    ],
-    [
-     14684538.0,
-     14615962.0,
-     14534680.0,
-     14451481.0
-    ],
-    [
-     8.43,
-     1.93,
-     0.62,
-     15.29
-    ],
-    [
-     8.46,
-     1.95,
-     0.63,
-     15.56
-    ],
-    [
      124255000.0,
      28433000.0,
      9124000.0,
@@ -1358,10 +1298,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1395,7 +1331,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T23:42:30Z",
+ "fetched_at": "2026-12-02T12:06:24Z",
  "key": "statements|yahoo|ORIENTBELL|annual|v1",
  "version": "v1"
 }

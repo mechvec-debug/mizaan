@@ -793,34 +793,6 @@
      null
     ],
     [
-     28022865.0,
-     27601920.0,
-     27989158.0,
-     27973337.0,
-     null
-    ],
-    [
-     28009624.0,
-     27596208.0,
-     27292680.0,
-     27153488.0,
-     null
-    ],
-    [
-     11.860208,
-     -1.353882,
-     -3.07,
-     31.5,
-     null
-    ],
-    [
-     11.865815,
-     -1.353882,
-     -3.07,
-     32.45,
-     null
-    ],
-    [
      332357000.0,
      -37362000.0,
      -83913000.0,
@@ -1041,10 +1013,6 @@
     "Normalized Income",
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1199,34 +1167,6 @@
      null
     ],
     [
-     28022865.0,
-     27601920.0,
-     27989158.0,
-     27973337.0,
-     null
-    ],
-    [
-     28009624.0,
-     27596208.0,
-     27292680.0,
-     27153488.0,
-     null
-    ],
-    [
-     11.860208,
-     -1.353882,
-     -3.07,
-     31.5,
-     null
-    ],
-    [
-     11.865815,
-     -1.353882,
-     -3.07,
-     32.45,
-     null
-    ],
-    [
      332357000.0,
      -37362000.0,
      -83913000.0,
@@ -1447,10 +1387,6 @@
     "Normalized Income",
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1483,7 +1419,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-25T00:41:42Z",
+ "fetched_at": "2026-12-02T13:05:36Z",
  "key": "statements|yahoo|VALIANTORG|annual|v1",
  "version": "v1"
 }

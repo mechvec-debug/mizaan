@@ -822,40 +822,10 @@
      868600000.0
     ],
     [
-     808247427.0,
-     808194958.0,
-     807998981.0,
-     807627733.0
-    ],
-    [
-     807741636.0,
-     807552253.0,
-     807291686.0,
-     807007965.0
-    ],
-    [
-     48.0,
-     65.24,
-     51.01,
-     34.69
-    ],
-    [
-     48.03,
-     65.29,
-     51.05,
-     34.72
-    ],
-    [
      38792300000.0,
      52725200000.0,
      41215500000.0,
      28019100000.0
-    ],
-    [
-     38792300000.0,
-     null,
-     null,
-     null
     ],
     [
      0.0,
@@ -928,12 +898,6 @@
      1115000000.0,
      3042300000.0,
      1271500000.0
-    ],
-    [
-     1525500000.0,
-     2023900000.0,
-     1297100000.0,
-     527000000.0
     ],
     [
      61600000.0,
@@ -1062,12 +1026,7 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
-    "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
     "Net Income",
     "Minority Interests",
@@ -1080,7 +1039,6 @@
     "Other Special Charges",
     "Write Off",
     "Impairment Of Capital Assets",
-    "Net Non Operating Interest Income Expense",
     "Total Other Finance Cost",
     "Interest Expense Non Operating",
     "Interest Income Non Operating",
@@ -1213,40 +1171,10 @@
      868600000.0
     ],
     [
-     808247427.0,
-     808194958.0,
-     807998981.0,
-     807627733.0
-    ],
-    [
-     807741636.0,
-     807552253.0,
-     807291686.0,
-     807007965.0
-    ],
-    [
-     48.0,
-     65.24,
-     51.01,
-     34.69
-    ],
-    [
-     48.03,
-     65.29,
-     51.05,
-     34.72
-    ],
-    [
      38792300000.0,
      52725200000.0,
      41215500000.0,
      28019100000.0
-    ],
-    [
-     38792300000.0,
-     null,
-     null,
-     null
     ],
     [
      0.0,
@@ -1319,12 +1247,6 @@
      1115000000.0,
      3042300000.0,
      1271500000.0
-    ],
-    [
-     1525500000.0,
-     2023900000.0,
-     1297100000.0,
-     527000000.0
     ],
     [
      61600000.0,
@@ -1453,12 +1375,7 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
-    "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
     "Net Income",
     "Minority Interests",
@@ -1471,7 +1388,6 @@
     "Other Special Charges",
     "Write Off",
     "Impairment Of Capital Assets",
-    "Net Non Operating Interest Income Expense",
     "Total Other Finance Cost",
     "Interest Expense Non Operating",
     "Interest Income Non Operating",
@@ -1493,7 +1409,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T22:09:44Z",
+ "fetched_at": "2026-12-02T10:33:38Z",
  "key": "statements|yahoo|CIPLA|annual|v1",
  "version": "v1"
 }

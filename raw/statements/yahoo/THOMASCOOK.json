@@ -878,30 +878,6 @@
      785700000.0
     ],
     [
-     466700000.0,
-     465800000.0,
-     465044883.0,
-     486400000.0
-    ],
-    [
-     465800000.0,
-     465500000.0,
-     464900000.0,
-     457800000.0
-    ],
-    [
-     4.69,
-     5.46,
-     5.57,
-     0.1
-    ],
-    [
-     4.7,
-     5.46,
-     5.57,
-     0.1
-    ],
-    [
      2188500000.0,
      2543300000.0,
      2590300000.0,
@@ -926,7 +902,7 @@
      64600000.0
     ],
     [
-     -16300000.0,
+     null,
      null,
      null,
      -39100000.0
@@ -1106,10 +1082,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1255,30 +1227,6 @@
      785700000.0
     ],
     [
-     466700000.0,
-     465800000.0,
-     465044883.0,
-     486400000.0
-    ],
-    [
-     465800000.0,
-     465500000.0,
-     464900000.0,
-     457800000.0
-    ],
-    [
-     4.69,
-     5.46,
-     5.57,
-     0.1
-    ],
-    [
-     4.7,
-     5.46,
-     5.57,
-     0.1
-    ],
-    [
      2188500000.0,
      2543300000.0,
      2590300000.0,
@@ -1303,7 +1251,7 @@
      64600000.0
     ],
     [
-     -16300000.0,
+     null,
      null,
      null,
      -39100000.0
@@ -1483,10 +1431,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1521,7 +1465,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-25T00:34:08Z",
+ "fetched_at": "2026-12-02T12:58:02Z",
  "key": "statements|yahoo|THOMASCOOK|annual|v1",
  "version": "v1"
 }

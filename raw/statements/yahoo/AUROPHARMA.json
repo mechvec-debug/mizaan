@@ -25,13 +25,6 @@
      null
     ],
     [
-     4848000000.0,
-     null,
-     null,
-     null,
-     null
-    ],
-    [
      80728400000.0,
      82628700000.0,
      66476300000.0,
@@ -651,7 +644,6 @@
    "index": [
     "Ordinary Shares Number",
     "Share Issued",
-    "Net Debt",
     "Total Debt",
     "Tangible Book Value",
     "Invested Capital",
@@ -872,34 +864,6 @@
      null
     ],
     [
-     580801623.0,
-     582870491.0,
-     585938609.0,
-     585938609.0,
-     null
-    ],
-    [
-     580801623.0,
-     582870491.0,
-     585938609.0,
-     585938609.0,
-     null
-    ],
-    [
-     60.34,
-     59.81,
-     54.16,
-     32.9,
-     null
-    ],
-    [
-     60.34,
-     59.81,
-     54.16,
-     32.9,
-     null
-    ],
-    [
      35047500000.0,
      34858800000.0,
      31729700000.0,
@@ -1156,10 +1120,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1326,34 +1286,6 @@
      null
     ],
     [
-     580801623.0,
-     582870491.0,
-     585938609.0,
-     585938609.0,
-     null
-    ],
-    [
-     580801623.0,
-     582870491.0,
-     585938609.0,
-     585938609.0,
-     null
-    ],
-    [
-     60.34,
-     59.81,
-     54.16,
-     32.9,
-     null
-    ],
-    [
-     60.34,
-     59.81,
-     54.16,
-     32.9,
-     null
-    ],
-    [
      35047500000.0,
      34858800000.0,
      31729700000.0,
@@ -1610,10 +1542,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1651,7 +1579,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T21:51:14Z",
+ "fetched_at": "2026-12-02T10:15:08Z",
  "key": "statements|yahoo|AUROPHARMA|annual|v1",
  "version": "v1"
 }

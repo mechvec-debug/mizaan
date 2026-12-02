@@ -9,16 +9,6 @@
    "columns_are_dates": true,
    "data": [
     [
-     140368342.0,
-     140368342.0,
-     140368342.0
-    ],
-    [
-     140368342.0,
-     140368342.0,
-     140368342.0
-    ],
-    [
      8010960000.0,
      4982330000.0,
      3931840000.0
@@ -390,8 +380,6 @@
     ]
    ],
    "index": [
-    "Ordinary Shares Number",
-    "Share Issued",
     "Net Debt",
     "Total Debt",
     "Tangible Book Value",
@@ -562,26 +550,6 @@
      24820000.0
     ],
     [
-     140368342.0,
-     140368342.0,
-     140368342.0
-    ],
-    [
-     140368342.0,
-     140368342.0,
-     140368342.0
-    ],
-    [
-     10.799515,
-     7.377946,
-     2.844302
-    ],
-    [
-     10.799515,
-     7.377946,
-     2.844302
-    ],
-    [
      1515910000.0,
      1035630000.0,
      399250000.0
@@ -760,10 +728,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -892,26 +856,6 @@
      24820000.0
     ],
     [
-     140368342.0,
-     140368342.0,
-     140368342.0
-    ],
-    [
-     140368342.0,
-     140368342.0,
-     140368342.0
-    ],
-    [
-     10.799515,
-     7.377946,
-     2.844302
-    ],
-    [
-     10.799515,
-     7.377946,
-     2.844302
-    ],
-    [
      1515910000.0,
      1035630000.0,
      399250000.0
@@ -1090,10 +1034,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1129,7 +1069,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-25T00:56:20Z",
+ "fetched_at": "2026-12-02T13:20:14Z",
  "key": "statements|yahoo|LASERPOWER|annual|v1",
  "version": "v1"
 }

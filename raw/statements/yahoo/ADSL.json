@@ -783,34 +783,6 @@
      497200000.0
     ],
     [
-     56890401.0,
-     56688792.0,
-     56815366.0,
-     56206099.0,
-     null
-    ],
-    [
-     56417325.0,
-     55815966.0,
-     55307600.0,
-     54468788.0,
-     null
-    ],
-    [
-     6.25,
-     4.91,
-     7.29,
-     1.23,
-     null
-    ],
-    [
-     6.3,
-     4.98,
-     7.49,
-     1.26,
-     null
-    ],
-    [
      288100000.0,
      278100000.0,
      414300000.0,
@@ -1054,10 +1026,6 @@
     "Total Expenses",
     "Rent Expense Supplemental",
     "Total Operating Income As Reported",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1229,34 +1197,6 @@
      497200000.0
     ],
     [
-     56890401.0,
-     56688792.0,
-     56815366.0,
-     56206099.0,
-     null
-    ],
-    [
-     56417325.0,
-     55815966.0,
-     55307600.0,
-     54468788.0,
-     null
-    ],
-    [
-     6.25,
-     4.91,
-     7.29,
-     1.23,
-     null
-    ],
-    [
-     6.3,
-     4.98,
-     7.49,
-     1.26,
-     null
-    ],
-    [
      288100000.0,
      278100000.0,
      414300000.0,
@@ -1500,10 +1440,6 @@
     "Total Expenses",
     "Rent Expense Supplemental",
     "Total Operating Income As Reported",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1539,7 +1475,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T21:37:42Z",
+ "fetched_at": "2026-12-02T10:01:36Z",
  "key": "statements|yahoo|ADSL|annual|v1",
  "version": "v1"
 }

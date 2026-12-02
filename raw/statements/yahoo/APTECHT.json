@@ -137,13 +137,6 @@
      null
     ],
     [
-     157434000.0,
-     null,
-     null,
-     null,
-     null
-    ],
-    [
      57398000.0,
      26567000.0,
      25038000.0,
@@ -169,13 +162,6 @@
      26567000.0,
      25038000.0,
      24263000.0,
-     null
-    ],
-    [
-     1633922000.0,
-     null,
-     null,
-     null,
      null
     ],
     [
@@ -527,12 +513,10 @@
     "Capital Stock",
     "Common Stock",
     "Total Liabilities Net Minority Interest",
-    "Total Non Current Liabilities Net Minority Interest",
     "Non Current Pension And Other Postretirement Benefit Plans",
     "Long Term Debt And Capital Lease Obligation",
     "Long Term Capital Lease Obligation",
     "Long Term Provisions",
-    "Current Liabilities",
     "Other Current Liabilities",
     "Current Debt And Capital Lease Obligation",
     "Current Capital Lease Obligation",
@@ -712,34 +696,6 @@
      null
     ],
     [
-     58018307.0,
-     58018595.0,
-     58006848.0,
-     58011088.0,
-     null
-    ],
-    [
-     58002187.0,
-     57996906.0,
-     57967265.0,
-     57922453.0,
-     null
-    ],
-    [
-     4.06,
-     3.29,
-     5.01,
-     11.67,
-     null
-    ],
-    [
-     4.06,
-     3.29,
-     5.01,
-     11.69,
-     null
-    ],
-    [
      235239000.0,
      190788000.0,
      290416000.0,
@@ -968,10 +924,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1134,34 +1086,6 @@
      null
     ],
     [
-     58018307.0,
-     58018595.0,
-     58006848.0,
-     58011088.0,
-     null
-    ],
-    [
-     58002187.0,
-     57996906.0,
-     57967265.0,
-     57922453.0,
-     null
-    ],
-    [
-     4.06,
-     3.29,
-     5.01,
-     11.67,
-     null
-    ],
-    [
-     4.06,
-     3.29,
-     5.01,
-     11.69,
-     null
-    ],
-    [
      235239000.0,
      190788000.0,
      290416000.0,
@@ -1390,10 +1314,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1427,7 +1347,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T21:45:42Z",
+ "fetched_at": "2026-12-02T10:09:36Z",
  "key": "statements|yahoo|APTECHT|annual|v1",
  "version": "v1"
 }

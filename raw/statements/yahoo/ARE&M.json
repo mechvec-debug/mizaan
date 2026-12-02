@@ -158,13 +158,6 @@
      null
     ],
     [
-     50600000.0,
-     null,
-     null,
-     null,
-     null
-    ],
-    [
      985500000.0,
      995900000.0,
      783400000.0,
@@ -572,7 +565,6 @@
     "Total Liabilities Net Minority Interest",
     "Total Non Current Liabilities Net Minority Interest",
     "Other Non Current Liabilities",
-    "Tradeand Other Payables Non Current",
     "Non Current Deferred Revenue",
     "Non Current Deferred Taxes Liabilities",
     "Long Term Debt And Capital Lease Obligation",
@@ -742,30 +734,6 @@
      36400000.0
     ],
     [
-     183025364.0,
-     183025364.0,
-     183025364.0,
-     183025364.0
-    ],
-    [
-     183025364.0,
-     183025364.0,
-     183025364.0,
-     183025364.0
-    ],
-    [
-     48.95,
-     51.62,
-     51.05,
-     39.93
-    ],
-    [
-     48.95,
-     51.62,
-     51.05,
-     39.93
-    ],
-    [
      8957700000.0,
      9446700000.0,
      9343800000.0,
@@ -970,10 +938,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1119,30 +1083,6 @@
      36400000.0
     ],
     [
-     183025364.0,
-     183025364.0,
-     183025364.0,
-     183025364.0
-    ],
-    [
-     183025364.0,
-     183025364.0,
-     183025364.0,
-     183025364.0
-    ],
-    [
-     48.95,
-     51.62,
-     51.05,
-     39.93
-    ],
-    [
-     48.95,
-     51.62,
-     51.05,
-     39.93
-    ],
-    [
      8957700000.0,
      9446700000.0,
      9343800000.0,
@@ -1347,10 +1287,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1385,7 +1321,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T21:45:56Z",
+ "fetched_at": "2026-12-02T10:09:50Z",
  "key": "statements|yahoo|ARE&M|annual|v1",
  "version": "v1"
 }

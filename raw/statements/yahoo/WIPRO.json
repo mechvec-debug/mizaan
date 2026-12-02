@@ -424,13 +424,6 @@
      null
     ],
     [
-     5242000000.0,
-     2561000000.0,
-     1817000000.0,
-     2100000000.0,
-     null
-    ],
-    [
      null,
      null,
      59000000.0,
@@ -771,7 +764,6 @@
     "Other Non Current Assets",
     "Non Current Prepaid Assets",
     "Non Current Deferred Assets",
-    "Non Current Deferred Taxes Assets",
     "Duefrom Related Parties Non Current",
     "Non Current Accounts Receivable",
     "Financial Assets",
@@ -895,13 +887,6 @@
      null
     ],
     [
-     13790000000.0,
-     null,
-     null,
-     null,
-     null
-    ],
-    [
      7909000000.0,
      9247000000.0,
      8260000000.0,
@@ -944,45 +929,10 @@
      null
     ],
     [
-     10507484076.0,
-     10488939392.0,
-     10611424628.0,
-     10977982350.0,
-     null
-    ],
-    [
-     10474126984.0,
-     10456741552.0,
-     10576571110.0,
-     10954933146.0,
-     null
-    ],
-    [
-     12.56,
-     12.52,
-     10.41,
-     10.34,
-     null
-    ],
-    [
-     12.6,
-     12.56,
-     10.44,
-     10.365,
-     null
-    ],
-    [
      131974000000.0,
      131354000000.0,
      110452000000.0,
      113500000000.0,
-     null
-    ],
-    [
-     131974000000.0,
-     null,
-     null,
-     null,
      null
     ],
     [
@@ -1207,19 +1157,13 @@
     "Reconciled Cost Of Revenue",
     "EBITDA",
     "EBIT",
-    "Net Interest Income",
     "Interest Expense",
     "Interest Income",
     "Normalized Income",
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Total Operating Income As Reported",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
-    "Net Income Common Stockholders",
     "Net Income",
     "Minority Interests",
     "Net Income Including Noncontrolling Interests",
@@ -1333,13 +1277,6 @@
      null
     ],
     [
-     13790000000.0,
-     null,
-     null,
-     null,
-     null
-    ],
-    [
      7909000000.0,
      9247000000.0,
      8260000000.0,
@@ -1382,45 +1319,10 @@
      null
     ],
     [
-     10507484076.0,
-     10488939392.0,
-     10611424628.0,
-     10977982350.0,
-     null
-    ],
-    [
-     10474126984.0,
-     10456741552.0,
-     10576571110.0,
-     10954933146.0,
-     null
-    ],
-    [
-     12.56,
-     12.52,
-     10.41,
-     10.34,
-     null
-    ],
-    [
-     12.6,
-     12.56,
-     10.44,
-     10.365,
-     null
-    ],
-    [
      131974000000.0,
      131354000000.0,
      110452000000.0,
      113500000000.0,
-     null
-    ],
-    [
-     131974000000.0,
-     null,
-     null,
-     null,
      null
     ],
     [
@@ -1645,19 +1547,13 @@
     "Reconciled Cost Of Revenue",
     "EBITDA",
     "EBIT",
-    "Net Interest Income",
     "Interest Expense",
     "Interest Income",
     "Normalized Income",
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Total Operating Income As Reported",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
-    "Net Income Common Stockholders",
     "Net Income",
     "Minority Interests",
     "Net Income Including Noncontrolling Interests",
@@ -1691,7 +1587,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-25T00:50:18Z",
+ "fetched_at": "2026-12-02T13:14:12Z",
  "key": "statements|yahoo|WIPRO|annual|v1",
  "version": "v1"
 }

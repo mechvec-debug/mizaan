@@ -846,30 +846,6 @@
      160000000.0
     ],
     [
-     505800000.0,
-     488000000.0,
-     403400000.0,
-     401600000.0
-    ],
-    [
-     488000000.0,
-     488000000.0,
-     400500000.0,
-     398100000.0
-    ],
-    [
-     1.11,
-     -2.54,
-     -1.28,
-     3.5
-    ],
-    [
-     1.15,
-     -2.54,
-     -1.28,
-     3.53
-    ],
-    [
      560000000.0,
      -1230000000.0,
      -510000000.0,
@@ -1086,10 +1062,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1237,30 +1209,6 @@
      160000000.0
     ],
     [
-     505800000.0,
-     488000000.0,
-     403400000.0,
-     401600000.0
-    ],
-    [
-     488000000.0,
-     488000000.0,
-     400500000.0,
-     398100000.0
-    ],
-    [
-     1.11,
-     -2.54,
-     -1.28,
-     3.5
-    ],
-    [
-     1.15,
-     -2.54,
-     -1.28,
-     3.53
-    ],
-    [
      560000000.0,
      -1230000000.0,
      -510000000.0,
@@ -1477,10 +1425,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1517,7 +1461,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-25T00:23:06Z",
+ "fetched_at": "2026-12-02T12:47:00Z",
  "key": "statements|yahoo|STLTECH|annual|v1",
  "version": "v1"
 }

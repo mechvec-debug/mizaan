@@ -1,7 +1,7 @@
 {
  "data": {
   "52WeekChange": 0.6711912,
-  "SandP52WeekChange": 0.07810497,
+  "SandP52WeekChange": 0.07546234,
   "_fast_market_cap": 29838495627.8,
   "address1": "Nirmal",
   "address2": "17th Floor Nariman Point",
@@ -9,8 +9,8 @@
   "allTimeLow": 102.0,
   "ask": 0.0,
   "averageDailyVolume10Day": 48170,
-  "averageDailyVolume3Month": 14829,
-  "averageVolume": 14829,
+  "averageDailyVolume3Month": 14799,
+  "averageVolume": 14799,
   "averageVolume10days": 48170,
   "beta": 0.626,
   "bid": 0.0,
@@ -104,16 +104,15 @@
   "language": "en-US",
   "lastFiscalYearEnd": 1774915200,
   "longBusinessSummary": "Elpro International Limited engages in the construction and development of real estate properties in India and internationally. The company operates through Electrical Equipments, Real Estate, Investment Activity, Trading Activity, and Others segments. It manufactures and sells high voltage products, including station and distribution class arresters, ground lead disconnectors, zinc oxide discs, surge counters, and insulating bases. The company also offers low voltage products, such as metal oxide varistors, surge protection devices, and secondary surge arresters, as well as develops properties and leases land and premises. In addition, it engages in equity shares, debt instruments, and mutual funds investment activities, as well as involved in generation of power from windmill. Further, the company offers lightning arresters, discharge counters, and related accessories and services. It also exports its products. Elpro International Limited was incorporated in 1962 and is headquartered in Mumbai, India.",
-  "longName": "Elpro International Limited",
+  "longName": "Elpro International Ltd",
   "market": "in_market",
   "marketCap": 29838495744,
-  "marketState": "PREPRE",
+  "marketState": "POSTPOST",
   "maxAge": 86400,
   "messageBoardId": "finmb_20342869",
   "mostRecentQuarter": 1790726400,
   "netIncomeToCommon": 814462976,
   "nextFiscalYearEnd": 1806451200,
-  "nonDilutedMarketCap": 30167285140,
   "open": 180.45,
   "operatingCashflow": -40804000,
   "operatingMargins": 0.37493,
@@ -170,7 +169,7 @@
   "website": "https://www.elpro.co.in",
   "zip": "400 021"
  },
- "fetched_at": "2026-12-01T01:44:25Z",
+ "fetched_at": "2026-12-02T10:46:48Z",
  "key": "info|yahoo|ELPROINTL|snapshot|v1",
  "version": "v1"
 }

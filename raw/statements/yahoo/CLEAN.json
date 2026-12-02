@@ -760,34 +760,6 @@
      1770000.0
     ],
     [
-     106303501.0,
-     106274676.0,
-     106269171.0,
-     106260748.0,
-     null
-    ],
-    [
-     106272139.0,
-     106261253.0,
-     106245818.0,
-     106231006.0,
-     null
-    ],
-    [
-     21.6,
-     24.88,
-     22.96,
-     27.78,
-     null
-    ],
-    [
-     21.61,
-     24.88,
-     22.97,
-     27.79,
-     null
-    ],
-    [
      2296550000.0,
      2644050000.0,
      2440260000.0,
@@ -1030,10 +1002,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1198,34 +1166,6 @@
      1770000.0
     ],
     [
-     106303501.0,
-     106274676.0,
-     106269171.0,
-     106260748.0,
-     null
-    ],
-    [
-     106272139.0,
-     106261253.0,
-     106245818.0,
-     106231006.0,
-     null
-    ],
-    [
-     21.6,
-     24.88,
-     22.96,
-     27.78,
-     null
-    ],
-    [
-     21.61,
-     24.88,
-     22.97,
-     27.79,
-     null
-    ],
-    [
      2296550000.0,
      2644050000.0,
      2440260000.0,
@@ -1468,10 +1408,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1507,7 +1443,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T22:09:54Z",
+ "fetched_at": "2026-12-02T10:33:48Z",
  "key": "statements|yahoo|CLEAN|annual|v1",
  "version": "v1"
 }

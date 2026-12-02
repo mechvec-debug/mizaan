@@ -864,34 +864,6 @@
      null
     ],
     [
-     3199922265.0,
-     3199784654.0,
-     3198353196.0,
-     3198171607.0,
-     null
-    ],
-    [
-     3198171607.0,
-     3198171607.0,
-     3198171607.0,
-     3198171607.0,
-     null
-    ],
-    [
-     11.71,
-     12.41,
-     11.56,
-     10.43,
-     null
-    ],
-    [
-     11.72,
-     12.42,
-     11.56,
-     10.43,
-     null
-    ],
-    [
      37471900000.0,
      39710000000.0,
      36962500000.0,
@@ -939,13 +911,6 @@
      42801000000.0,
      38096700000.0,
      null
-    ],
-    [
-     null,
-     null,
-     null,
-     0.0,
-     -4678300000.0
     ],
     [
      51175600000.0,
@@ -1102,13 +1067,6 @@
      null
     ],
     [
-     1275300000.0,
-     null,
-     null,
-     null,
-     null
-    ],
-    [
      198185400000.0,
      199821400000.0,
      163566900000.0,
@@ -1155,10 +1113,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1166,7 +1120,6 @@
     "Net Income",
     "Minority Interests",
     "Net Income Including Noncontrolling Interests",
-    "Net Income Discontinuous Operations",
     "Net Income Continuous Operations",
     "Tax Provision",
     "Pretax Income",
@@ -1189,7 +1142,6 @@
     "Selling General And Administration",
     "Selling And Marketing Expense",
     "General And Administrative Expense",
-    "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
     "Total Revenue",
@@ -1326,34 +1278,6 @@
      null
     ],
     [
-     3199922265.0,
-     3199784654.0,
-     3198353196.0,
-     3198171607.0,
-     null
-    ],
-    [
-     3198171607.0,
-     3198171607.0,
-     3198171607.0,
-     3198171607.0,
-     null
-    ],
-    [
-     11.71,
-     12.41,
-     11.56,
-     10.43,
-     null
-    ],
-    [
-     11.72,
-     12.42,
-     11.56,
-     10.43,
-     null
-    ],
-    [
      37471900000.0,
      39710000000.0,
      36962500000.0,
@@ -1401,13 +1325,6 @@
      42801000000.0,
      38096700000.0,
      null
-    ],
-    [
-     null,
-     null,
-     null,
-     0.0,
-     -4678300000.0
     ],
     [
      51175600000.0,
@@ -1564,13 +1481,6 @@
      null
     ],
     [
-     1275300000.0,
-     null,
-     null,
-     null,
-     null
-    ],
-    [
      198185400000.0,
      199821400000.0,
      163566900000.0,
@@ -1617,10 +1527,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1628,7 +1534,6 @@
     "Net Income",
     "Minority Interests",
     "Net Income Including Noncontrolling Interests",
-    "Net Income Discontinuous Operations",
     "Net Income Continuous Operations",
     "Tax Provision",
     "Pretax Income",
@@ -1651,7 +1556,6 @@
     "Selling General And Administration",
     "Selling And Marketing Expense",
     "General And Administrative Expense",
-    "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
     "Total Revenue",
@@ -1659,7 +1563,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-25T00:30:40Z",
+ "fetched_at": "2026-12-02T12:54:34Z",
  "key": "statements|yahoo|TATAPOWER|annual|v1",
  "version": "v1"
 }

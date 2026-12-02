@@ -355,13 +355,6 @@
     ],
     [
      13207300000.0,
-     null,
-     null,
-     null,
-     null
-    ],
-    [
-     13207300000.0,
      12202200000.0,
      11616700000.0,
      11144100000.0,
@@ -621,7 +614,6 @@
     "Financial Assets Designatedas Fair Value Through Profitor Loss Total",
     "Long Term Equity Investment",
     "Investmentsin Associatesat Cost",
-    "Goodwill And Other Intangible Assets",
     "Other Intangible Assets",
     "Net PPE",
     "Accumulated Depreciation",
@@ -784,34 +776,6 @@
      null
     ],
     [
-     200255139.0,
-     200217854.0,
-     200224343.0,
-     200014165.0,
-     null
-    ],
-    [
-     200055837.0,
-     199970273.0,
-     199871710.0,
-     199825061.0,
-     null
-    ],
-    [
-     286.72,
-     218.69,
-     187.04,
-     140.49,
-     null
-    ],
-    [
-     287.01,
-     218.96,
-     187.36,
-     140.62,
-     null
-    ],
-    [
      57417300000.0,
      43784800000.0,
      37448300000.0,
@@ -1040,10 +1004,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1206,34 +1166,6 @@
      null
     ],
     [
-     200255139.0,
-     200217854.0,
-     200224343.0,
-     200014165.0,
-     null
-    ],
-    [
-     200055837.0,
-     199970273.0,
-     199871710.0,
-     199825061.0,
-     null
-    ],
-    [
-     286.72,
-     218.69,
-     187.04,
-     140.49,
-     null
-    ],
-    [
-     287.01,
-     218.96,
-     187.36,
-     140.62,
-     null
-    ],
-    [
      57417300000.0,
      43784800000.0,
      37448300000.0,
@@ -1462,10 +1394,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1499,7 +1427,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T22:45:24Z",
+ "fetched_at": "2026-12-02T11:09:18Z",
  "key": "statements|yahoo|HEROMOTOCO|annual|v1",
  "version": "v1"
 }

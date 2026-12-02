@@ -452,8 +452,8 @@
      null
     ],
     [
-     2313730000000.0,
-     1896880000000.0,
+     null,
+     null,
      1683590000000.0,
      null,
      null
@@ -774,11 +774,11 @@
      null
     ],
     [
-     -82450000000.0,
-     -9910000000.0,
+     null,
+     null,
      3620000000.0,
      -5550000000.0,
-     null
+     -17420000000.0
     ],
     [
      -82450000000.0,
@@ -869,34 +869,6 @@
      3770000000.0,
      3850000000.0,
      4610000000.0,
-     null
-    ],
-    [
-     2224579351.0,
-     2225134511.0,
-     2224399602.0,
-     2225807384.0,
-     null
-    ],
-    [
-     2220362756.0,
-     2220893430.0,
-     2221621353.0,
-     2222884407.0,
-     null
-    ],
-    [
-     60.2,
-     71.91,
-     45.65,
-     45.36,
-     null
-    ],
-    [
-     60.31,
-     72.05,
-     45.71,
-     45.42,
      null
     ],
     [
@@ -1135,10 +1107,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1204,11 +1172,11 @@
      null
     ],
     [
-     -82450000000.0,
-     -9910000000.0,
+     null,
+     null,
      3620000000.0,
      -5550000000.0,
-     null
+     -17420000000.0
     ],
     [
      -82450000000.0,
@@ -1299,34 +1267,6 @@
      3770000000.0,
      3850000000.0,
      4610000000.0,
-     null
-    ],
-    [
-     2224579351.0,
-     2225134511.0,
-     2224399602.0,
-     2225807384.0,
-     null
-    ],
-    [
-     2220362756.0,
-     2220893430.0,
-     2221621353.0,
-     2222884407.0,
-     null
-    ],
-    [
-     60.2,
-     71.91,
-     45.65,
-     45.36,
-     null
-    ],
-    [
-     60.31,
-     72.05,
-     45.71,
-     45.42,
      null
     ],
     [
@@ -1565,10 +1505,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1603,7 +1539,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T22:46:38Z",
+ "fetched_at": "2026-12-02T11:10:32Z",
  "key": "statements|yahoo|HINDALCO|annual|v1",
  "version": "v1"
 }

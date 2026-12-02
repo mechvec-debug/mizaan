@@ -249,13 +249,6 @@
      null
     ],
     [
-     283889000.0,
-     221061000.0,
-     null,
-     null,
-     null
-    ],
-    [
      26214000.0,
      22393000.0,
      15859000.0,
@@ -620,7 +613,6 @@
     "Current Debt And Capital Lease Obligation",
     "Current Capital Lease Obligation",
     "Current Debt",
-    "Pensionand Other Post Retirement Benefit Plans Current",
     "Current Provisions",
     "Payables",
     "Other Payable",
@@ -800,34 +792,6 @@
      null
     ],
     [
-     225538273.0,
-     223285862.0,
-     212219615.0,
-     212231034.0,
-     null
-    ],
-    [
-     225538273.0,
-     223285862.0,
-     212219615.0,
-     212231034.0,
-     null
-    ],
-    [
-     14.7,
-     16.16,
-     15.6,
-     12.539509,
-     null
-    ],
-    [
-     14.7,
-     16.16,
-     15.6,
-     12.539509,
-     null
-    ],
-    [
      3315064000.0,
      3645671000.0,
      3310626000.0,
@@ -1063,10 +1027,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1230,34 +1190,6 @@
      null
     ],
     [
-     225538273.0,
-     223285862.0,
-     212219615.0,
-     212231034.0,
-     null
-    ],
-    [
-     225538273.0,
-     223285862.0,
-     212219615.0,
-     212231034.0,
-     null
-    ],
-    [
-     14.7,
-     16.16,
-     15.6,
-     12.539509,
-     null
-    ],
-    [
-     14.7,
-     16.16,
-     15.6,
-     12.539509,
-     null
-    ],
-    [
      3315064000.0,
      3645671000.0,
      3310626000.0,
@@ -1493,10 +1425,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1531,7 +1459,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T22:07:14Z",
+ "fetched_at": "2026-12-02T10:31:08Z",
  "key": "statements|yahoo|CELLO|annual|v1",
  "version": "v1"
 }

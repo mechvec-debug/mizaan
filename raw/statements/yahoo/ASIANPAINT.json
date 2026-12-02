@@ -424,13 +424,6 @@
      null
     ],
     [
-     4752800000.0,
-     null,
-     null,
-     null,
-     null
-    ],
-    [
      2562000000.0,
      3691800000.0,
      4249600000.0,
@@ -708,7 +701,6 @@
     "Financial Assets Designatedas Fair Value Through Profitor Loss Total",
     "Long Term Equity Investment",
     "Investmentsin Associatesat Cost",
-    "Goodwill And Other Intangible Assets",
     "Other Intangible Assets",
     "Goodwill",
     "Net PPE",
@@ -848,30 +840,6 @@
      289026500000.0
     ],
     [
-     958791026.0,
-     958873609.0,
-     958986355.0,
-     958934041.0
-    ],
-    [
-     958616565.0,
-     958721421.0,
-     958841696.0,
-     958868120.0
-    ],
-    [
-     45.11,
-     38.25,
-     56.94,
-     42.82
-    ],
-    [
-     45.12,
-     38.25,
-     56.95,
-     42.83
-    ],
-    [
      43253500000.0,
      36672300000.0,
      54602300000.0,
@@ -918,12 +886,6 @@
      13933600000.0,
      17900800000.0,
      14935000000.0
-    ],
-    [
-     60034400000.0,
-     null,
-     null,
-     null
     ],
     [
      2406100000.0,
@@ -1063,10 +1025,6 @@
     "Normalized Income",
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1075,7 +1033,6 @@
     "Net Income Including Noncontrolling Interests",
     "Net Income Continuous Operations",
     "Tax Provision",
-    "Pretax Income",
     "Other Non Operating Income Expenses",
     "Special Income Charges",
     "Other Special Charges",
@@ -1204,30 +1161,6 @@
      289026500000.0
     ],
     [
-     958791026.0,
-     958873609.0,
-     958986355.0,
-     958934041.0
-    ],
-    [
-     958616565.0,
-     958721421.0,
-     958841696.0,
-     958868120.0
-    ],
-    [
-     45.11,
-     38.25,
-     56.94,
-     42.82
-    ],
-    [
-     45.12,
-     38.25,
-     56.95,
-     42.83
-    ],
-    [
      43253500000.0,
      36672300000.0,
      54602300000.0,
@@ -1274,12 +1207,6 @@
      13933600000.0,
      17900800000.0,
      14935000000.0
-    ],
-    [
-     60034400000.0,
-     null,
-     null,
-     null
     ],
     [
      2406100000.0,
@@ -1419,10 +1346,6 @@
     "Normalized Income",
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1431,7 +1354,6 @@
     "Net Income Including Noncontrolling Interests",
     "Net Income Continuous Operations",
     "Tax Provision",
-    "Pretax Income",
     "Other Non Operating Income Expenses",
     "Special Income Charges",
     "Other Special Charges",
@@ -1455,7 +1377,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-24T21:49:06Z",
+ "fetched_at": "2026-12-02T10:13:00Z",
  "key": "statements|yahoo|ASIANPAINT|annual|v1",
  "version": "v1"
 }

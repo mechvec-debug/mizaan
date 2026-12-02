@@ -784,34 +784,6 @@
      30000.0
     ],
     [
-     124523280.0,
-     117244062.0,
-     81643512.0,
-     20000000.0,
-     null
-    ],
-    [
-     123947973.0,
-     111999504.0,
-     null,
-     null,
-     null
-    ],
-    [
-     8.92,
-     null,
-     7.46,
-     null,
-     null
-    ],
-    [
-     8.96,
-     null,
-     null,
-     null,
-     0.1505
-    ],
-    [
      1110600000.0,
      1034300000.0,
      609400000.0,
@@ -1040,10 +1012,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1206,34 +1174,6 @@
      30000.0
     ],
     [
-     124523280.0,
-     117244062.0,
-     81643512.0,
-     20000000.0,
-     null
-    ],
-    [
-     123947973.0,
-     111999504.0,
-     null,
-     null,
-     null
-    ],
-    [
-     8.92,
-     null,
-     7.46,
-     null,
-     null
-    ],
-    [
-     8.96,
-     null,
-     null,
-     null,
-     0.1505
-    ],
-    [
      1110600000.0,
      1034300000.0,
      609400000.0,
@@ -1462,10 +1402,6 @@
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
     "Rent Expense Supplemental",
-    "Diluted Average Shares",
-    "Basic Average Shares",
-    "Diluted EPS",
-    "Basic EPS",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -1499,7 +1435,7 @@
    ]
   }
  },
- "fetched_at": "2026-11-25T00:11:46Z",
+ "fetched_at": "2026-12-02T12:35:40Z",
  "key": "statements|yahoo|SGMART|annual|v1",
  "version": "v1"
 }
