@@ -1,7 +1,7 @@
 {
  "module": "shariah",
  "display_name": "Shariah Compliance Screener",
- "run_at": "2026-12-02T13:17:15+00:00",
+ "run_at": "2026-12-03T15:45:31+00:00",
  "requested": 1228,
  "evaluated": 1228,
  "carried_forward": 0,
@@ -16,7 +16,7 @@
   "Criteria 4: Illiquid / Assets": 95,
   "Criteria 2: Impermissible Income": 18,
   "Criteria 3: Debt / Assets": 11,
-  "Criteria 5: Net Liquid < MCap": 26
+  "Criteria 5: Net Liquid < MCap": 25
  },
  "by_source": {
   "yahoo": 1227,
@@ -25,17 +25,16 @@
  "status": "ok",
  "universe_version": "267cf075f1ed",
  "universe_count": 1228,
- "data_run_id": "20261202T081743Z-2ef9f1",
+ "data_run_id": "20261203T125544Z-7262ac",
  "downloads": {
-  "ohlcv": 1228,
-  "info": 1228,
-  "statements": 1228,
-  "xbrl": 5
+  "ohlcv": 2396,
+  "info": 1228
  },
  "cache_hits": {
   "ohlcv": 2456,
+  "statements": 2399,
   "info": 1228,
-  "statements": 1171
+  "xbrl": 5
  },
  "breaker_tripped": false,
  "failed_detail": {},
