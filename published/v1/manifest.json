@@ -1,74 +1,74 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T15:46:47Z",
+ "generated_at": "2026-12-04T21:31:22Z",
  "universe_version": "267cf075f1ed",
  "universe_count": 1228,
  "files": {
   "technical.json": {
    "path": "v1/technical.json",
-   "sha256": "f51c2e8b535a6034a268879e3b09ecfba400dadd7fca27b32db8f63ee1308b5e",
-   "bytes": 831811,
+   "sha256": "223397a03629f29a8f583e1f45b3afa27fc28f105af2ce3b4b48ff6dedd790ed",
+   "bytes": 832002,
    "rows": 1129,
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-05"
   },
   "fundamental.json": {
    "path": "v1/fundamental.json",
-   "sha256": "f48d202700bb346116f5f03a2838fb7ace94acf33fba6c75959009205d988f07",
-   "bytes": 531545,
+   "sha256": "1c884c8da3d42a7c440c590a8bf27756ca6a91accd5ea482c569241ae1dc94c7",
+   "bytes": 531611,
    "rows": 1172,
-   "as_of": "2026-12-03 14:23 UTC"
+   "as_of": "2026-12-04 20:09 UTC"
   },
   "shariah.json": {
    "path": "v1/shariah.json",
-   "sha256": "f3e5ab5662c536a332d1be24bce8094e449197ceced5b35ccee0925be8396e07",
-   "bytes": 1544377,
+   "sha256": "26e0dbbfcb3d112658c4b49fd262461272e1ce55ff71e07abb70bb6c6c008979",
+   "bytes": 1544436,
    "rows": 1228,
-   "as_of": "03 Dec 2026, 03:45 PM"
+   "as_of": "04 Dec 2026, 09:31 PM"
   },
   "annual_report.json": {
    "path": "v1/annual_report.json",
-   "sha256": "985017ec7481170a48e64a62cebe2b2a73eaf89bd789432dddcf4df8b223477f",
-   "bytes": 869,
+   "sha256": "d41de522c5934d60e1572f2f6aaeca90146302bb627c000698aaaccc1b33a552",
+   "bytes": 883,
    "rows": 0,
-   "as_of": "2026-12-03 15:46 UTC"
+   "as_of": "2026-12-04 19:28 UTC"
   },
   "universe.json": {
    "path": "v1/universe.json",
-   "sha256": "004a654096044afbeffa7293c61f1cab21a520ef9e5ab29d0193b6e3c0a4916c",
+   "sha256": "a74e1593781a0477a5eb0a384e3bfc16f4cb0220a9de92b9888fdfc834812960",
    "bytes": 12687,
    "rows": 1228,
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "status.json": {
    "path": "v1/status.json",
-   "sha256": "49faa9001ead3e82fdedb7780ded80b460bd181056e97f1b00c89d770d3eb962",
-   "bytes": 712,
+   "sha256": "961ef4522415aa7c620b8f48e989537d6d77efd00f24ba24a7a5d8257da8487e",
+   "bytes": 864,
    "rows": null,
-   "as_of": "2026-12-03T15:46:47Z"
+   "as_of": "2026-12-04T21:31:22Z"
   }
  },
  "modules": {
   "technical": {
-   "status": null,
-   "as_of": "2026-12-03",
+   "status": "ok",
+   "as_of": "2026-12-05",
    "published": true,
    "stale": false
   },
   "fundamental": {
-   "status": null,
-   "as_of": "2026-12-03 14:23 UTC",
+   "status": "ok",
+   "as_of": "2026-12-04 20:09 UTC",
    "published": true,
    "stale": false
   },
   "shariah": {
-   "status": null,
-   "as_of": "03 Dec 2026, 03:45 PM",
+   "status": "ok",
+   "as_of": "04 Dec 2026, 09:31 PM",
    "published": true,
    "stale": false
   },
   "annual_report": {
    "status": "ok",
-   "as_of": "2026-12-03 15:46 UTC",
+   "as_of": "2026-12-04 19:28 UTC",
    "published": true,
    "stale": false
   }
