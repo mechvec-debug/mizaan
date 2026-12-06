@@ -1,8 +1,8 @@
 {
- "run_id": "20261205T204807Z-e6ab64",
+ "run_id": "20261206T204942Z-d6e9fa",
  "trigger": "schedule",
- "started_at": "2026-12-05T20:48:07Z",
- "finished_at": "2026-12-05T20:48:08Z",
+ "started_at": "2026-12-06T20:49:42Z",
+ "finished_at": "2026-12-06T20:49:42Z",
  "exit_code": 0,
  "selected": [
   "annual_report"
@@ -12,7 +12,7 @@
    "status": "ok",
    "seconds": 0.0,
    "summary": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "stopped": "completed",
     "discovered": 0,
     "tokens_in": 0,
