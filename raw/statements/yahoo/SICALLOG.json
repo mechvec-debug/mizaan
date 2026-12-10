@@ -761,13 +761,6 @@
      null
     ],
     [
-     1357400000.0,
-     219400000.0,
-     436800000.0,
-     -7254800000.0,
-     null
-    ],
-    [
      940600000.0,
      -157900000.0,
      -46400000.0,
@@ -1039,13 +1032,6 @@
      2210900000.0,
      3921100000.0,
      null
-    ],
-    [
-     3856800000.0,
-     2218200000.0,
-     2210900000.0,
-     3921100000.0,
-     null
     ]
    ],
    "index": [
@@ -1057,7 +1043,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1096,7 +1081,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1167,13 +1151,6 @@
      null
     ],
     [
-     1357400000.0,
-     219400000.0,
-     436800000.0,
-     -7254800000.0,
-     null
-    ],
-    [
      940600000.0,
      -157900000.0,
      -46400000.0,
@@ -1445,13 +1422,6 @@
      2210900000.0,
      3921100000.0,
      null
-    ],
-    [
-     3856800000.0,
-     2218200000.0,
-     2210900000.0,
-     3921100000.0,
-     null
     ]
    ],
    "index": [
@@ -1463,7 +1433,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1502,12 +1471,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:39:12Z",
+ "fetched_at": "2026-12-10T04:30:28Z",
  "key": "statements|yahoo|SICALLOG|annual|v1",
  "version": "v1"
 }

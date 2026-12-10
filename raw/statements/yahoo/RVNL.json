@@ -712,12 +712,6 @@
      187200700000.0
     ],
     [
-     16503800000.0,
-     22385300000.0,
-     26362900000.0,
-     23429700000.0
-    ],
-    [
      16002200000.0,
      21913000000.0,
      25985100000.0,
@@ -944,12 +938,6 @@
      199232500000.0,
      218785200000.0,
      202815700000.0
-    ],
-    [
-     204121200000.0,
-     199232500000.0,
-     218785200000.0,
-     202815700000.0
     ]
    ],
    "index": [
@@ -961,7 +949,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -999,7 +986,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1061,12 +1047,6 @@
      187200700000.0
     ],
     [
-     16503800000.0,
-     22385300000.0,
-     26362900000.0,
-     23429700000.0
-    ],
-    [
      16002200000.0,
      21913000000.0,
      25985100000.0,
@@ -1293,12 +1273,6 @@
      199232500000.0,
      218785200000.0,
      202815700000.0
-    ],
-    [
-     204121200000.0,
-     199232500000.0,
-     218785200000.0,
-     202815700000.0
     ]
    ],
    "index": [
@@ -1310,7 +1284,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1348,12 +1321,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:29:16Z",
+ "fetched_at": "2026-12-10T04:20:32Z",
  "key": "statements|yahoo|RVNL|annual|v1",
  "version": "v1"
 }

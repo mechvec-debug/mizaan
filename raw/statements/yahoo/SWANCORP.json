@@ -744,12 +744,6 @@
      10675669000.0
     ],
     [
-     5676530000.0,
-     17863493000.0,
-     9459200000.0,
-     2367725000.0
-    ],
-    [
      4437470000.0,
      16390563000.0,
      8309626000.0,
@@ -976,12 +970,6 @@
      49021080000.0,
      49823246000.0,
      14041552000.0
-    ],
-    [
-     43335589000.0,
-     49021080000.0,
-     49823246000.0,
-     14041552000.0
     ]
    ],
    "index": [
@@ -993,7 +981,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1031,7 +1018,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1093,12 +1079,6 @@
      10675669000.0
     ],
     [
-     5676530000.0,
-     17863493000.0,
-     9459200000.0,
-     2367725000.0
-    ],
-    [
      4437470000.0,
      16390563000.0,
      8309626000.0,
@@ -1325,12 +1305,6 @@
      49021080000.0,
      49823246000.0,
      14041552000.0
-    ],
-    [
-     43335589000.0,
-     49021080000.0,
-     49823246000.0,
-     14041552000.0
     ]
    ],
    "index": [
@@ -1342,7 +1316,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1380,12 +1353,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:51:30Z",
+ "fetched_at": "2026-12-10T04:42:46Z",
  "key": "statements|yahoo|SWANCORP|annual|v1",
  "version": "v1"
 }

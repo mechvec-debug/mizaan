@@ -729,13 +729,6 @@
      null
     ],
     [
-     5097150000.0,
-     5175860000.0,
-     3812000000.0,
-     2762530000.0,
-     null
-    ],
-    [
      4756640000.0,
      4912850000.0,
      3603360000.0,
@@ -1007,13 +1000,6 @@
      16427040000.0,
      12364900000.0,
      null
-    ],
-    [
-     21590370000.0,
-     19935500000.0,
-     16427040000.0,
-     12364900000.0,
-     null
     ]
    ],
    "index": [
@@ -1025,7 +1011,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     5097150000.0,
-     5175860000.0,
-     3812000000.0,
-     2762530000.0,
-     null
-    ],
-    [
      4756640000.0,
      4912850000.0,
      3603360000.0,
@@ -1413,13 +1390,6 @@
      16427040000.0,
      12364900000.0,
      null
-    ],
-    [
-     21590370000.0,
-     19935500000.0,
-     16427040000.0,
-     12364900000.0,
-     null
     ]
    ],
    "index": [
@@ -1431,7 +1401,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1470,12 +1439,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:01:12Z",
+ "fetched_at": "2026-12-10T04:52:28Z",
  "key": "statements|yahoo|TRITURBINE|annual|v1",
  "version": "v1"
 }

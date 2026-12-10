@@ -721,13 +721,6 @@
      null
     ],
     [
-     1337864000.0,
-     2110139000.0,
-     1779419000.0,
-     1440295000.0,
-     null
-    ],
-    [
      817871000.0,
      1631799000.0,
      1478462000.0,
@@ -982,13 +975,6 @@
     [
      16522281000.0,
      23989270000.0,
-     21252993000.0,
-     20150143000.0,
-     null
-    ],
-    [
-     16522281000.0,
-     23989270000.0,
      21252994000.0,
      20150143000.0,
      null
@@ -1003,7 +989,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     1337864000.0,
-     2110139000.0,
-     1779419000.0,
-     1440295000.0,
-     null
-    ],
-    [
      817871000.0,
      1631799000.0,
      1478462000.0,
@@ -1372,13 +1349,6 @@
     [
      16522281000.0,
      23989270000.0,
-     21252993000.0,
-     20150143000.0,
-     null
-    ],
-    [
-     16522281000.0,
-     23989270000.0,
      21252994000.0,
      20150143000.0,
      null
@@ -1393,7 +1363,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:03:36Z",
+ "fetched_at": "2026-12-10T01:54:46Z",
  "key": "statements|yahoo|AGARIND|annual|v1",
  "version": "v1"
 }

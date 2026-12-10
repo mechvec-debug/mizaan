@@ -737,13 +737,6 @@
      null
     ],
     [
-     5937550000.0,
-     5561130000.0,
-     4557860000.0,
-     5792890000.0,
-     null
-    ],
-    [
      4182700000.0,
      3984830000.0,
      3196150000.0,
@@ -1008,13 +1001,6 @@
      41004450000.0,
      47404830000.0,
      null
-    ],
-    [
-     43448460000.0,
-     41236730000.0,
-     41004450000.0,
-     47404830000.0,
-     null
     ]
    ],
    "index": [
@@ -1026,7 +1012,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     5937550000.0,
-     5561130000.0,
-     4557860000.0,
-     5792890000.0,
-     null
-    ],
-    [
      4182700000.0,
      3984830000.0,
      3196150000.0,
@@ -1406,13 +1383,6 @@
      41004450000.0,
      47404830000.0,
      null
-    ],
-    [
-     43448460000.0,
-     41236730000.0,
-     41004450000.0,
-     47404830000.0,
-     null
     ]
    ],
    "index": [
@@ -1424,7 +1394,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:29:32Z",
+ "fetched_at": "2026-12-10T03:20:48Z",
  "key": "statements|yahoo|JUBLINGREA|annual|v1",
  "version": "v1"
 }

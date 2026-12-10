@@ -561,12 +561,6 @@
      1000270000.0
     ],
     [
-     869970000.0,
-     879820000.0,
-     565970000.0,
-     677870000.0
-    ],
-    [
      628690000.0,
      633360000.0,
      276040000.0,
@@ -781,12 +775,6 @@
      2332910000.0,
      1982970000.0,
      1951040000.0
-    ],
-    [
-     2725210000.0,
-     2332910000.0,
-     1982970000.0,
-     1951040000.0
     ]
    ],
    "index": [
@@ -798,7 +786,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -834,7 +821,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -896,12 +882,6 @@
      1000270000.0
     ],
     [
-     869970000.0,
-     879820000.0,
-     565970000.0,
-     677870000.0
-    ],
-    [
      628690000.0,
      633360000.0,
      276040000.0,
@@ -1116,12 +1096,6 @@
      2332910000.0,
      1982970000.0,
      1951040000.0
-    ],
-    [
-     2725210000.0,
-     2332910000.0,
-     1982970000.0,
-     1951040000.0
     ]
    ],
    "index": [
@@ -1133,7 +1107,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1169,12 +1142,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:51:12Z",
+ "fetched_at": "2026-12-10T02:42:22Z",
  "key": "statements|yahoo|EXCELSOFT|annual|v1",
  "version": "v1"
 }

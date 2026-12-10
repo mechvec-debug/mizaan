@@ -533,12 +533,6 @@
      8740180000.0
     ],
     [
-     1574910000.0,
-     648420000.0,
-     283290000.0,
-     222020000.0
-    ],
-    [
      1561800000.0,
      639990000.0,
      274920000.0,
@@ -741,12 +735,6 @@
      14038260000.0,
      10617830000.0,
      9091930000.0
-    ],
-    [
-     16307870000.0,
-     14038260000.0,
-     10617830000.0,
-     9091930000.0
     ]
    ],
    "index": [
@@ -758,7 +746,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -792,7 +779,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -854,12 +840,6 @@
      8740180000.0
     ],
     [
-     1574910000.0,
-     648420000.0,
-     283290000.0,
-     222020000.0
-    ],
-    [
      1561800000.0,
      639990000.0,
      274920000.0,
@@ -1062,12 +1042,6 @@
      14038260000.0,
      10617830000.0,
      9091930000.0
-    ],
-    [
-     16307870000.0,
-     14038260000.0,
-     10617830000.0,
-     9091930000.0
     ]
    ],
    "index": [
@@ -1079,7 +1053,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1113,12 +1086,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:21:26Z",
+ "fetched_at": "2026-12-10T05:12:42Z",
  "key": "statements|yahoo|SHANKESH|annual|v1",
  "version": "v1"
 }

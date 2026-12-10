@@ -689,13 +689,6 @@
      null
     ],
     [
-     894378000.0,
-     909051000.0,
-     925199000.0,
-     793245000.0,
-     null
-    ],
-    [
      623495000.0,
      718751000.0,
      745380000.0,
@@ -960,13 +953,6 @@
      3985736000.0,
      3583171000.0,
      null
-    ],
-    [
-     4723486000.0,
-     4055698000.0,
-     3985736000.0,
-     3583171000.0,
-     null
     ]
    ],
    "index": [
@@ -978,7 +964,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     894378000.0,
-     909051000.0,
-     925199000.0,
-     793245000.0,
-     null
-    ],
-    [
      623495000.0,
      718751000.0,
      745380000.0,
@@ -1358,13 +1335,6 @@
      3985736000.0,
      3583171000.0,
      null
-    ],
-    [
-     4723486000.0,
-     4055698000.0,
-     3985736000.0,
-     3583171000.0,
-     null
     ]
    ],
    "index": [
@@ -1376,7 +1346,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:03:10Z",
+ "fetched_at": "2026-12-10T02:54:20Z",
  "key": "statements|yahoo|GPTHEALTH|annual|v1",
  "version": "v1"
 }

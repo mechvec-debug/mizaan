@@ -768,12 +768,6 @@
      82380000000.0
     ],
     [
-     32850000000.0,
-     25490000000.0,
-     29590000000.0,
-     28680000000.0
-    ],
-    [
      19270000000.0,
      12130000000.0,
      14550000000.0,
@@ -1006,12 +1000,6 @@
      135680000000.0,
      143340000000.0,
      132370000000.0
-    ],
-    [
-     144670000000.0,
-     135680000000.0,
-     143340000000.0,
-     132370000000.0
     ]
    ],
    "index": [
@@ -1023,7 +1011,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1062,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1124,12 +1110,6 @@
      82380000000.0
     ],
     [
-     32850000000.0,
-     25490000000.0,
-     29590000000.0,
-     28680000000.0
-    ],
-    [
      19270000000.0,
      12130000000.0,
      14550000000.0,
@@ -1362,12 +1342,6 @@
      135680000000.0,
      143340000000.0,
      132370000000.0
-    ],
-    [
-     144670000000.0,
-     135680000000.0,
-     143340000000.0,
-     132370000000.0
     ]
    ],
    "index": [
@@ -1379,7 +1353,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1418,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:38:06Z",
+ "fetched_at": "2026-12-10T02:29:16Z",
  "key": "statements|yahoo|DALBHARAT|annual|v1",
  "version": "v1"
 }

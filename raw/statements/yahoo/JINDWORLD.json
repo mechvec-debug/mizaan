@@ -721,13 +721,6 @@
      null
     ],
     [
-     1469353000.0,
-     1936695000.0,
-     1805541000.0,
-     2354393000.0,
-     null
-    ],
-    [
      1296793000.0,
      1591189000.0,
      1470356000.0,
@@ -1006,13 +999,6 @@
      18043224000.0,
      20407646000.0,
      null
-    ],
-    [
-     22676545000.0,
-     22689977000.0,
-     18043224000.0,
-     20407646000.0,
-     null
     ]
    ],
    "index": [
@@ -1024,7 +1010,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     1469353000.0,
-     1936695000.0,
-     1805541000.0,
-     2354393000.0,
-     null
-    ],
-    [
      1296793000.0,
      1591189000.0,
      1470356000.0,
@@ -1420,13 +1397,6 @@
      18043224000.0,
      20407646000.0,
      null
-    ],
-    [
-     22676545000.0,
-     22689977000.0,
-     18043224000.0,
-     20407646000.0,
-     null
     ]
    ],
    "index": [
@@ -1438,7 +1408,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1478,12 +1447,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:26:38Z",
+ "fetched_at": "2026-12-10T03:17:54Z",
  "key": "statements|yahoo|JINDWORLD|annual|v1",
  "version": "v1"
 }

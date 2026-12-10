@@ -713,13 +713,6 @@
      null
     ],
     [
-     774899000.0,
-     644389000.0,
-     739893000.0,
-     797319000.0,
-     null
-    ],
-    [
      377818000.0,
      279760000.0,
      442794000.0,
@@ -984,13 +977,6 @@
      5598908000.0,
      5565358000.0,
      null
-    ],
-    [
-     6384035000.0,
-     5597156000.0,
-     5598908000.0,
-     5565358000.0,
-     null
     ]
    ],
    "index": [
@@ -1002,7 +988,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     774899000.0,
-     644389000.0,
-     739893000.0,
-     797319000.0,
-     null
-    ],
-    [
      377818000.0,
      279760000.0,
      442794000.0,
@@ -1382,13 +1359,6 @@
      5598908000.0,
      5565358000.0,
      null
-    ],
-    [
-     6384035000.0,
-     5597156000.0,
-     5598908000.0,
-     5565358000.0,
-     null
     ]
    ],
    "index": [
@@ -1400,7 +1370,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:12:12Z",
+ "fetched_at": "2026-12-10T03:03:28Z",
  "key": "statements|yahoo|HITECHCORP|annual|v1",
  "version": "v1"
 }

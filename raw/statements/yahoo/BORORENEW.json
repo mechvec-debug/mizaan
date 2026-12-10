@@ -696,12 +696,6 @@
      4898240000.0
     ],
     [
-     2510526000.0,
-     916162000.0,
-     1080329000.0,
-     1623322000.0
-    ],
-    [
      1556674000.0,
      -438045000.0,
      -236830000.0,
@@ -934,12 +928,6 @@
      14728257000.0,
      13625070000.0,
      8907243000.0
-    ],
-    [
-     15487498000.0,
-     14728257000.0,
-     13625070000.0,
-     8907243000.0
     ]
    ],
    "index": [
@@ -951,7 +939,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -990,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1052,12 +1038,6 @@
      4898240000.0
     ],
     [
-     2510526000.0,
-     916162000.0,
-     1080329000.0,
-     1623322000.0
-    ],
-    [
      1556674000.0,
      -438045000.0,
      -236830000.0,
@@ -1290,12 +1270,6 @@
      14728257000.0,
      13625070000.0,
      8907243000.0
-    ],
-    [
-     15487498000.0,
-     14728257000.0,
-     13625070000.0,
-     8907243000.0
     ]
    ],
    "index": [
@@ -1307,7 +1281,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1346,12 +1319,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:27:08Z",
+ "fetched_at": "2026-12-10T02:18:18Z",
  "key": "statements|yahoo|BORORENEW|annual|v1",
  "version": "v1"
 }

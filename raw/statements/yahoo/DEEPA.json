@@ -512,12 +512,6 @@
      8845280000.0
     ],
     [
-     1472040000.0,
-     590050000.0,
-     368600000.0,
-     334440000.0
-    ],
-    [
      1464660000.0,
      587430000.0,
      365730000.0,
@@ -720,12 +714,6 @@
      13970100000.0,
      10245680000.0,
      9212560000.0
-    ],
-    [
-     19266760000.0,
-     13970100000.0,
-     10245680000.0,
-     9212560000.0
     ]
    ],
    "index": [
@@ -737,7 +725,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -771,7 +758,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -833,12 +819,6 @@
      8845280000.0
     ],
     [
-     1472040000.0,
-     590050000.0,
-     368600000.0,
-     334440000.0
-    ],
-    [
      1464660000.0,
      587430000.0,
      365730000.0,
@@ -1041,12 +1021,6 @@
      13970100000.0,
      10245680000.0,
      9212560000.0
-    ],
-    [
-     19266760000.0,
-     13970100000.0,
-     10245680000.0,
-     9212560000.0
     ]
    ],
    "index": [
@@ -1058,7 +1032,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1092,12 +1065,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:18:26Z",
+ "fetched_at": "2026-12-10T05:09:48Z",
  "key": "statements|yahoo|DEEPA|annual|v1",
  "version": "v1"
 }

@@ -673,13 +673,6 @@
      null
     ],
     [
-     231833000.0,
-     735986000.0,
-     598318000.0,
-     546280000.0,
-     null
-    ],
-    [
      91304000.0,
      684807000.0,
      562048000.0,
@@ -944,13 +937,6 @@
      6028927000.0,
      5351020000.0,
      null
-    ],
-    [
-     8695445000.0,
-     8395306000.0,
-     6028927000.0,
-     5351020000.0,
-     null
     ]
    ],
    "index": [
@@ -962,7 +948,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     231833000.0,
-     735986000.0,
-     598318000.0,
-     546280000.0,
-     null
-    ],
-    [
      91304000.0,
      684807000.0,
      562048000.0,
@@ -1342,13 +1319,6 @@
      6028927000.0,
      5351020000.0,
      null
-    ],
-    [
-     8695445000.0,
-     8395306000.0,
-     6028927000.0,
-     5351020000.0,
-     null
     ]
    ],
    "index": [
@@ -1360,7 +1330,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1398,12 +1367,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:06:54Z",
+ "fetched_at": "2026-12-10T03:58:10Z",
  "key": "statements|yahoo|ORIENTTECH|annual|v1",
  "version": "v1"
 }

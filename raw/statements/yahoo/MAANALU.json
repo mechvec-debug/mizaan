@@ -689,13 +689,6 @@
      null
     ],
     [
-     301050000.0,
-     296366000.0,
-     523300000.0,
-     758262000.0,
-     null
-    ],
-    [
      226209000.0,
      241188000.0,
      463602000.0,
@@ -946,13 +939,6 @@
      9530300000.0,
      8076049000.0,
      null
-    ],
-    [
-     8049733000.0,
-     8068398000.0,
-     9530300000.0,
-     8076049000.0,
-     null
     ]
    ],
    "index": [
@@ -964,7 +950,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     301050000.0,
-     296366000.0,
-     523300000.0,
-     758262000.0,
-     null
-    ],
-    [
      226209000.0,
      241188000.0,
      463602000.0,
@@ -1328,13 +1305,6 @@
      9530300000.0,
      8076049000.0,
      null
-    ],
-    [
-     8049733000.0,
-     8068398000.0,
-     9530300000.0,
-     8076049000.0,
-     null
     ]
    ],
    "index": [
@@ -1346,7 +1316,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:43:38Z",
+ "fetched_at": "2026-12-10T03:34:54Z",
  "key": "statements|yahoo|MAANALU|annual|v1",
  "version": "v1"
 }

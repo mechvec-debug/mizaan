@@ -705,13 +705,6 @@
      null
     ],
     [
-     8003370000.0,
-     7509960000.0,
-     5687280000.0,
-     7099060000.0,
-     null
-    ],
-    [
      7342150000.0,
      6849380000.0,
      5065390000.0,
@@ -990,13 +983,6 @@
      28177670000.0,
      34733410000.0,
      null
-    ],
-    [
-     32088870000.0,
-     31189870000.0,
-     28177670000.0,
-     34733410000.0,
-     null
     ]
    ],
    "index": [
@@ -1008,7 +994,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     8003370000.0,
-     7509960000.0,
-     5687280000.0,
-     7099060000.0,
-     null
-    ],
-    [
      7342150000.0,
      6849380000.0,
      5065390000.0,
@@ -1404,13 +1381,6 @@
      28177670000.0,
      34733410000.0,
      null
-    ],
-    [
-     32088870000.0,
-     31189870000.0,
-     28177670000.0,
-     34733410000.0,
-     null
     ]
    ],
    "index": [
@@ -1422,7 +1392,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:48:40Z",
+ "fetched_at": "2026-12-10T04:39:56Z",
  "key": "statements|yahoo|SUMICHEM|annual|v1",
  "version": "v1"
 }

@@ -689,13 +689,6 @@
      null
     ],
     [
-     340331000.0,
-     398455000.0,
-     392355000.0,
-     261692000.0,
-     null
-    ],
-    [
      251628000.0,
      306616000.0,
      274120000.0,
@@ -953,13 +946,6 @@
      6529167000.0,
      3678075000.0,
      null
-    ],
-    [
-     6765524000.0,
-     6315525000.0,
-     6529167000.0,
-     3678075000.0,
-     null
     ]
    ],
    "index": [
@@ -971,7 +957,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +993,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,13 +1063,6 @@
      null
     ],
     [
-     340331000.0,
-     398455000.0,
-     392355000.0,
-     261692000.0,
-     null
-    ],
-    [
      251628000.0,
      306616000.0,
      274120000.0,
@@ -1343,13 +1320,6 @@
      6529167000.0,
      3678075000.0,
      null
-    ],
-    [
-     6765524000.0,
-     6315525000.0,
-     6529167000.0,
-     3678075000.0,
-     null
     ]
    ],
    "index": [
@@ -1361,7 +1331,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1398,12 +1367,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:08:54Z",
+ "fetched_at": "2026-12-10T04:00:10Z",
  "key": "statements|yahoo|PASHUPATI|annual|v1",
  "version": "v1"
 }

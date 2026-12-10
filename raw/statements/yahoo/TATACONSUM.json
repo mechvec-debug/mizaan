@@ -785,13 +785,6 @@
      null
     ],
     [
-     29364900000.0,
-     26674900000.0,
-     22026800000.0,
-     21848000000.0,
-     null
-    ],
-    [
      23098100000.0,
      20667500000.0,
      18255300000.0,
@@ -1063,13 +1056,6 @@
      150985100000.0,
      136598100000.0,
      null
-    ],
-    [
-     201706100000.0,
-     175084100000.0,
-     150985100000.0,
-     136598100000.0,
-     null
     ]
    ],
    "index": [
@@ -1081,7 +1067,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1120,7 +1105,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1191,13 +1175,6 @@
      null
     ],
     [
-     29364900000.0,
-     26674900000.0,
-     22026800000.0,
-     21848000000.0,
-     null
-    ],
-    [
      23098100000.0,
      20667500000.0,
      18255300000.0,
@@ -1469,13 +1446,6 @@
      150985100000.0,
      136598100000.0,
      null
-    ],
-    [
-     201706100000.0,
-     175084100000.0,
-     150985100000.0,
-     136598100000.0,
-     null
     ]
    ],
    "index": [
@@ -1487,7 +1457,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1526,12 +1495,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:54:14Z",
+ "fetched_at": "2026-12-10T04:45:30Z",
  "key": "statements|yahoo|TATACONSUM|annual|v1",
  "version": "v1"
 }

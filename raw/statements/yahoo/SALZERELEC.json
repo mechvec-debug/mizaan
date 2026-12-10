@@ -721,13 +721,6 @@
      null
     ],
     [
-     1353450000.0,
-     1274667000.0,
-     1189272000.0,
-     872375000.0,
-     null
-    ],
-    [
      1080228000.0,
      1040488000.0,
      887067000.0,
@@ -999,13 +992,6 @@
      11643210000.0,
      10354015000.0,
      null
-    ],
-    [
-     17104693000.0,
-     14013737000.0,
-     11643210000.0,
-     10354015000.0,
-     null
     ]
    ],
    "index": [
@@ -1017,7 +1003,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1056,7 +1041,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1127,13 +1111,6 @@
      null
     ],
     [
-     1353450000.0,
-     1274667000.0,
-     1189272000.0,
-     872375000.0,
-     null
-    ],
-    [
      1080228000.0,
      1040488000.0,
      887067000.0,
@@ -1405,13 +1382,6 @@
      11643210000.0,
      10354015000.0,
      null
-    ],
-    [
-     17104693000.0,
-     14013737000.0,
-     11643210000.0,
-     10354015000.0,
-     null
     ]
    ],
    "index": [
@@ -1423,7 +1393,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:30:56Z",
+ "fetched_at": "2026-12-10T04:22:12Z",
  "key": "statements|yahoo|SALZERELEC|annual|v1",
  "version": "v1"
 }

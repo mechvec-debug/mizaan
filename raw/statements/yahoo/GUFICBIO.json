@@ -713,13 +713,6 @@
      null
     ],
     [
-     1525390000.0,
-     1382364000.0,
-     1474468000.0,
-     1356377000.0,
-     null
-    ],
-    [
      1217064000.0,
      1171718000.0,
      1304296000.0,
@@ -984,13 +977,6 @@
      7696562000.0,
      6797546000.0,
      null
-    ],
-    [
-     8126693000.0,
-     7455532000.0,
-     7696562000.0,
-     6797546000.0,
-     null
     ]
    ],
    "index": [
@@ -1002,7 +988,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     1525390000.0,
-     1382364000.0,
-     1474468000.0,
-     1356377000.0,
-     null
-    ],
-    [
      1217064000.0,
      1171718000.0,
      1304296000.0,
@@ -1382,13 +1359,6 @@
      7696562000.0,
      6797546000.0,
      null
-    ],
-    [
-     8126693000.0,
-     7455532000.0,
-     7696562000.0,
-     6797546000.0,
-     null
     ]
    ],
    "index": [
@@ -1400,7 +1370,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:06:00Z",
+ "fetched_at": "2026-12-10T02:57:10Z",
  "key": "statements|yahoo|GUFICBIO|annual|v1",
  "version": "v1"
 }

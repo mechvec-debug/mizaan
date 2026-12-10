@@ -673,13 +673,6 @@
      null
     ],
     [
-     6786910000.0,
-     5357180000.0,
-     3940900000.0,
-     3122250000.0,
-     null
-    ],
-    [
      3958230000.0,
      2858750000.0,
      1698760000.0,
@@ -951,13 +944,6 @@
      55735420000.0,
      45286800000.0,
      null
-    ],
-    [
-     68353310000.0,
-     60874640000.0,
-     55735420000.0,
-     45286800000.0,
-     null
     ]
    ],
    "index": [
@@ -969,7 +955,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +993,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,13 +1063,6 @@
      null
     ],
     [
-     6786910000.0,
-     5357180000.0,
-     3940900000.0,
-     3122250000.0,
-     null
-    ],
-    [
      3958230000.0,
      2858750000.0,
      1698760000.0,
@@ -1357,13 +1334,6 @@
      55735420000.0,
      45286800000.0,
      null
-    ],
-    [
-     68353310000.0,
-     60874640000.0,
-     55735420000.0,
-     45286800000.0,
-     null
     ]
    ],
    "index": [
@@ -1375,7 +1345,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:49:56Z",
+ "fetched_at": "2026-12-10T03:41:12Z",
  "key": "statements|yahoo|MEDPLUS|annual|v1",
  "version": "v1"
 }

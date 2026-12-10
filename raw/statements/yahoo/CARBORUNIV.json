@@ -752,12 +752,6 @@
      18667810000.0
     ],
     [
-     5466420000.0,
-     6933460000.0,
-     8584350000.0,
-     7903280000.0
-    ],
-    [
      2998490000.0,
      4813200000.0,
      6676900000.0,
@@ -990,12 +984,6 @@
      48335180000.0,
      46282150000.0,
      46010360000.0
-    ],
-    [
-     51493850000.0,
-     48335180000.0,
-     46282150000.0,
-     46010360000.0
     ]
    ],
    "index": [
@@ -1007,7 +995,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1046,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1108,12 +1094,6 @@
      18667810000.0
     ],
     [
-     5466420000.0,
-     6933460000.0,
-     8584350000.0,
-     7903280000.0
-    ],
-    [
      2998490000.0,
      4813200000.0,
      6676900000.0,
@@ -1346,12 +1326,6 @@
      48335180000.0,
      46282150000.0,
      46010360000.0
-    ],
-    [
-     51493850000.0,
-     48335180000.0,
-     46282150000.0,
-     46010360000.0
     ]
    ],
    "index": [
@@ -1363,7 +1337,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1402,12 +1375,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:29:48Z",
+ "fetched_at": "2026-12-10T02:20:58Z",
  "key": "statements|yahoo|CARBORUNIV|annual|v1",
  "version": "v1"
 }

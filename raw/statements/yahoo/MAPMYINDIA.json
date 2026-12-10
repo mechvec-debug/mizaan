@@ -753,13 +753,6 @@
      null
     ],
     [
-     2207900000.0,
-     2281200000.0,
-     1925000000.0,
-     1516400000.0,
-     null
-    ],
-    [
      1903700000.0,
      2085400000.0,
      1776900000.0,
@@ -1031,13 +1024,6 @@
      3794200000.0,
      2814600000.0,
      null
-    ],
-    [
-     4741000000.0,
-     4632500000.0,
-     3794200000.0,
-     2814600000.0,
-     null
     ]
    ],
    "index": [
@@ -1049,7 +1035,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     2207900000.0,
-     2281200000.0,
-     1925000000.0,
-     1516400000.0,
-     null
-    ],
-    [
      1903700000.0,
      2085400000.0,
      1776900000.0,
@@ -1437,13 +1414,6 @@
      3794200000.0,
      2814600000.0,
      null
-    ],
-    [
-     4741000000.0,
-     4632500000.0,
-     3794200000.0,
-     2814600000.0,
-     null
     ]
    ],
    "index": [
@@ -1455,7 +1425,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1494,12 +1463,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:47:02Z",
+ "fetched_at": "2026-12-10T03:38:18Z",
  "key": "statements|yahoo|MAPMYINDIA|annual|v1",
  "version": "v1"
 }

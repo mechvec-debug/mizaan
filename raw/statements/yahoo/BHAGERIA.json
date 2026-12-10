@@ -720,12 +720,6 @@
      3600528000.0
     ],
     [
-     976714000.0,
-     881590000.0,
-     596277000.0,
-     578211000.0
-    ],
-    [
      650543000.0,
      567349000.0,
      279104000.0,
@@ -946,12 +940,6 @@
      5921964000.0,
      4922339000.0,
      4992199000.0
-    ],
-    [
-     8654031000.0,
-     5921964000.0,
-     4922339000.0,
-     4992199000.0
     ]
    ],
    "index": [
@@ -963,7 +951,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +987,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1062,12 +1048,6 @@
      3600528000.0
     ],
     [
-     976714000.0,
-     881590000.0,
-     596277000.0,
-     578211000.0
-    ],
-    [
      650543000.0,
      567349000.0,
      279104000.0,
@@ -1288,12 +1268,6 @@
      5921964000.0,
      4922339000.0,
      4992199000.0
-    ],
-    [
-     8654031000.0,
-     5921964000.0,
-     4922339000.0,
-     4992199000.0
     ]
    ],
    "index": [
@@ -1305,7 +1279,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1342,12 +1315,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:22:06Z",
+ "fetched_at": "2026-12-10T02:13:16Z",
  "key": "statements|yahoo|BHAGERIA|annual|v1",
  "version": "v1"
 }

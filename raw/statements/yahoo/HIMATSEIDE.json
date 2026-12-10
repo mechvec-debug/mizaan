@@ -638,12 +638,6 @@
      16626761000.0
     ],
     [
-     5110116000.0,
-     4516590000.0,
-     5937339000.0,
-     3020746000.0
-    ],
-    [
      3421985000.0,
      2807375000.0,
      4162728000.0,
@@ -870,12 +864,6 @@
      25544705000.0,
      25770476000.0,
      24682863000.0
-    ],
-    [
-     23372914000.0,
-     25544705000.0,
-     25770476000.0,
-     24682863000.0
     ]
    ],
    "index": [
@@ -887,7 +875,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -925,7 +912,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -987,12 +973,6 @@
      16626761000.0
     ],
     [
-     5110116000.0,
-     4516590000.0,
-     5937339000.0,
-     3020746000.0
-    ],
-    [
      3421985000.0,
      2807375000.0,
      4162728000.0,
@@ -1219,12 +1199,6 @@
      25544705000.0,
      25770476000.0,
      24682863000.0
-    ],
-    [
-     23372914000.0,
-     25544705000.0,
-     25770476000.0,
-     24682863000.0
     ]
    ],
    "index": [
@@ -1236,7 +1210,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1274,12 +1247,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:10:22Z",
+ "fetched_at": "2026-12-10T03:01:38Z",
  "key": "statements|yahoo|HIMATSEIDE|annual|v1",
  "version": "v1"
 }

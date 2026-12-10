@@ -720,12 +720,6 @@
      138182500000.0
     ],
     [
-     35908000000.0,
-     33632500000.0,
-     20407500000.0,
-     24961800000.0
-    ],
-    [
      26918500000.0,
      23011600000.0,
      15664500000.0,
@@ -964,12 +958,6 @@
      274987900000.0,
      155968500000.0,
      166652100000.0
-    ],
-    [
-     235044200000.0,
-     274987900000.0,
-     155968500000.0,
-     166652100000.0
     ]
    ],
    "index": [
@@ -981,7 +969,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1021,7 +1008,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1083,12 +1069,6 @@
      138182500000.0
     ],
     [
-     35908000000.0,
-     33632500000.0,
-     20407500000.0,
-     24961800000.0
-    ],
-    [
      26918500000.0,
      23011600000.0,
      15664500000.0,
@@ -1327,12 +1307,6 @@
      274987900000.0,
      155968500000.0,
      166652100000.0
-    ],
-    [
-     235044200000.0,
-     274987900000.0,
-     155968500000.0,
-     166652100000.0
     ]
    ],
    "index": [
@@ -1344,7 +1318,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1384,12 +1357,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:06:20Z",
+ "fetched_at": "2026-12-10T02:57:30Z",
  "key": "statements|yahoo|GUJENERGY|annual|v1",
  "version": "v1"
 }

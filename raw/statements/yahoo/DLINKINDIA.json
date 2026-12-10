@@ -616,12 +616,6 @@
      9977254000.0
     ],
     [
-     1485519000.0,
-     1473655000.0,
-     1315035000.0,
-     1221332000.0
-    ],
-    [
      1413910000.0,
      1404307000.0,
      1251807000.0,
@@ -830,12 +824,6 @@
      13838622000.0,
      12354055000.0,
      11804821000.0
-    ],
-    [
-     15657016000.0,
-     13838622000.0,
-     12354055000.0,
-     11804821000.0
     ]
    ],
    "index": [
@@ -847,7 +835,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -882,7 +869,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -944,12 +930,6 @@
      9977254000.0
     ],
     [
-     1485519000.0,
-     1473655000.0,
-     1315035000.0,
-     1221332000.0
-    ],
-    [
      1413910000.0,
      1404307000.0,
      1251807000.0,
@@ -1158,12 +1138,6 @@
      13838622000.0,
      12354055000.0,
      11804821000.0
-    ],
-    [
-     15657016000.0,
-     13838622000.0,
-     12354055000.0,
-     11804821000.0
     ]
    ],
    "index": [
@@ -1175,7 +1149,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1210,12 +1183,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:42:34Z",
+ "fetched_at": "2026-12-10T02:33:44Z",
  "key": "statements|yahoo|DLINKINDIA|annual|v1",
  "version": "v1"
 }

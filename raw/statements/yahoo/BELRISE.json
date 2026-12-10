@@ -705,13 +705,6 @@
      null
     ],
     [
-     12427760000.0,
-     10714310000.0,
-     9798790000.0,
-     9093190000.0,
-     null
-    ],
-    [
      8818260000.0,
      7416760000.0,
      6585240000.0,
@@ -983,13 +976,6 @@
      73095260000.0,
      63772290000.0,
      null
-    ],
-    [
-     93358360000.0,
-     81315720000.0,
-     73095260000.0,
-     63772290000.0,
-     null
     ]
    ],
    "index": [
@@ -1001,7 +987,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     12427760000.0,
-     10714310000.0,
-     9798790000.0,
-     9093190000.0,
-     null
-    ],
-    [
      8818260000.0,
      7416760000.0,
      6585240000.0,
@@ -1389,13 +1366,6 @@
      73095260000.0,
      63772290000.0,
      null
-    ],
-    [
-     93358360000.0,
-     81315720000.0,
-     73095260000.0,
-     63772290000.0,
-     null
     ]
    ],
    "index": [
@@ -1407,7 +1377,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:20:46Z",
+ "fetched_at": "2026-12-10T02:11:56Z",
  "key": "statements|yahoo|BELRISE|annual|v1",
  "version": "v1"
 }

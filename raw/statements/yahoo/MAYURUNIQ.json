@@ -696,12 +696,6 @@
      4664612000.0
     ],
     [
-     2891540000.0,
-     2311737000.0,
-     1900071000.0,
-     1558710000.0
-    ],
-    [
      2597952000.0,
      2024704000.0,
      1607506000.0,
@@ -922,12 +916,6 @@
      8725888000.0,
      7949520000.0,
      7676452000.0
-    ],
-    [
-     9603653000.0,
-     8725888000.0,
-     7949520000.0,
-     7676452000.0
     ]
    ],
    "index": [
@@ -939,7 +927,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -976,7 +963,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1038,12 +1024,6 @@
      4664612000.0
     ],
     [
-     2891540000.0,
-     2311737000.0,
-     1900071000.0,
-     1558710000.0
-    ],
-    [
      2597952000.0,
      2024704000.0,
      1607506000.0,
@@ -1264,12 +1244,6 @@
      8725888000.0,
      7949520000.0,
      7676452000.0
-    ],
-    [
-     9603653000.0,
-     8725888000.0,
-     7949520000.0,
-     7676452000.0
     ]
    ],
    "index": [
@@ -1281,7 +1255,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1318,12 +1291,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:48:42Z",
+ "fetched_at": "2026-12-10T03:39:58Z",
  "key": "statements|yahoo|MAYURUNIQ|annual|v1",
  "version": "v1"
 }

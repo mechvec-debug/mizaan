@@ -582,12 +582,6 @@
      1819786000.0
     ],
     [
-     844018000.0,
-     758793000.0,
-     681596000.0,
-     589340000.0
-    ],
-    [
      780828000.0,
      693532000.0,
      621027000.0,
@@ -814,12 +808,6 @@
      4505054000.0,
      4201206000.0,
      3782252000.0
-    ],
-    [
-     5016777000.0,
-     4505054000.0,
-     4201206000.0,
-     3782252000.0
     ]
    ],
    "index": [
@@ -831,7 +819,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -869,7 +856,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -931,12 +917,6 @@
      1819786000.0
     ],
     [
-     844018000.0,
-     758793000.0,
-     681596000.0,
-     589340000.0
-    ],
-    [
      780828000.0,
      693532000.0,
      621027000.0,
@@ -1163,12 +1143,6 @@
      4505054000.0,
      4201206000.0,
      3782252000.0
-    ],
-    [
-     5016777000.0,
-     4505054000.0,
-     4201206000.0,
-     3782252000.0
     ]
    ],
    "index": [
@@ -1180,7 +1154,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1218,12 +1191,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:06:56Z",
+ "fetched_at": "2026-12-10T01:58:06Z",
  "key": "statements|yahoo|AMRUTANJAN|annual|v1",
  "version": "v1"
 }

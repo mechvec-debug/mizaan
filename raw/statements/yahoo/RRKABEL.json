@@ -744,12 +744,6 @@
      45837210000.0
     ],
     [
-     8180782000.0,
-     5341166000.0,
-     5231037000.0,
-     3560462000.0
-    ],
-    [
      7258142000.0,
      4636180000.0,
      4576177000.0,
@@ -982,12 +976,6 @@
      75178343000.0,
      65176205000.0,
      55368898000.0
-    ],
-    [
-     95870018000.0,
-     75178343000.0,
-     65176205000.0,
-     55368898000.0
     ]
    ],
    "index": [
@@ -999,7 +987,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1038,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1100,12 +1086,6 @@
      45837210000.0
     ],
     [
-     8180782000.0,
-     5341166000.0,
-     5231037000.0,
-     3560462000.0
-    ],
-    [
      7258142000.0,
      4636180000.0,
      4576177000.0,
@@ -1338,12 +1318,6 @@
      75178343000.0,
      65176205000.0,
      55368898000.0
-    ],
-    [
-     95870018000.0,
-     75178343000.0,
-     65176205000.0,
-     55368898000.0
     ]
    ],
    "index": [
@@ -1355,7 +1329,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1394,12 +1367,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:27:56Z",
+ "fetched_at": "2026-12-10T04:19:12Z",
  "key": "statements|yahoo|RRKABEL|annual|v1",
  "version": "v1"
 }

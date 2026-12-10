@@ -752,12 +752,6 @@
      12022600000.0
     ],
     [
-     6415000000.0,
-     3154000000.0,
-     631900000.0,
-     1171900000.0
-    ],
-    [
      4357100000.0,
      1422900000.0,
      -400500000.0,
@@ -972,12 +966,6 @@
      22392300000.0,
      14013300000.0,
      20259500000.0
-    ],
-    [
-     20116900000.0,
-     22392300000.0,
-     14013300000.0,
-     20259500000.0
     ]
    ],
    "index": [
@@ -989,7 +977,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1025,7 +1012,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,12 +1073,6 @@
      12022600000.0
     ],
     [
-     6415000000.0,
-     3154000000.0,
-     631900000.0,
-     1171900000.0
-    ],
-    [
      4357100000.0,
      1422900000.0,
      -400500000.0,
@@ -1307,12 +1287,6 @@
      22392300000.0,
      14013300000.0,
      20259500000.0
-    ],
-    [
-     20116900000.0,
-     22392300000.0,
-     14013300000.0,
-     20259500000.0
     ]
    ],
    "index": [
@@ -1324,7 +1298,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1360,12 +1333,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:48:50Z",
+ "fetched_at": "2026-12-10T04:40:06Z",
  "key": "statements|yahoo|SUNCLAY|annual|v1",
  "version": "v1"
 }

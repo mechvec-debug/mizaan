@@ -753,13 +753,6 @@
      null
     ],
     [
-     3101820000.0,
-     2700690000.0,
-     2573770000.0,
-     2294650000.0,
-     null
-    ],
-    [
      2310580000.0,
      2029960000.0,
      1969870000.0,
@@ -1024,13 +1017,6 @@
      18251880000.0,
      16513170000.0,
      null
-    ],
-    [
-     23898180000.0,
-     20714570000.0,
-     18251880000.0,
-     16513170000.0,
-     null
     ]
    ],
    "index": [
@@ -1042,7 +1028,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     3101820000.0,
-     2700690000.0,
-     2573770000.0,
-     2294650000.0,
-     null
-    ],
-    [
      2310580000.0,
      2029960000.0,
      1969870000.0,
@@ -1422,13 +1399,6 @@
      18251880000.0,
      16513170000.0,
      null
-    ],
-    [
-     23898180000.0,
-     20714570000.0,
-     18251880000.0,
-     16513170000.0,
-     null
     ]
    ],
    "index": [
@@ -1440,7 +1410,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1478,12 +1447,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:26:36Z",
+ "fetched_at": "2026-12-10T04:17:52Z",
  "key": "statements|yahoo|ROSSARI|annual|v1",
  "version": "v1"
 }

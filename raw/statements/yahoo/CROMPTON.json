@@ -729,13 +729,6 @@
      null
     ],
     [
-     1146900000.0,
-     9568300000.0,
-     7804600000.0,
-     8370400000.0,
-     null
-    ],
-    [
      -571300000.0,
      8040000000.0,
      6516400000.0,
@@ -1007,13 +1000,6 @@
      72737200000.0,
      68325500000.0,
      null
-    ],
-    [
-     80562000000.0,
-     78267500000.0,
-     72737200000.0,
-     68325500000.0,
-     null
     ]
    ],
    "index": [
@@ -1025,7 +1011,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     1146900000.0,
-     9568300000.0,
-     7804600000.0,
-     8370400000.0,
-     null
-    ],
-    [
      -571300000.0,
      8040000000.0,
      6516400000.0,
@@ -1413,13 +1390,6 @@
      72737200000.0,
      68325500000.0,
      null
-    ],
-    [
-     80562000000.0,
-     78267500000.0,
-     72737200000.0,
-     68325500000.0,
-     null
     ]
    ],
    "index": [
@@ -1431,7 +1401,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1470,12 +1439,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:37:16Z",
+ "fetched_at": "2026-12-10T02:28:26Z",
  "key": "statements|yahoo|CROMPTON|annual|v1",
  "version": "v1"
 }

@@ -720,12 +720,6 @@
      35297260000.0
     ],
     [
-     3933000000.0,
-     3247500000.0,
-     1584450000.0,
-     -1619010000.0
-    ],
-    [
      -138940000.0,
      -798170000.0,
      -2124280000.0,
@@ -964,12 +958,6 @@
      74680710000.0,
      63255110000.0,
      52621900000.0
-    ],
-    [
-     83105500000.0,
-     74680710000.0,
-     63255110000.0,
-     52621900000.0
     ]
    ],
    "index": [
@@ -981,7 +969,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1021,7 +1008,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1083,12 +1069,6 @@
      35297260000.0
     ],
     [
-     3933000000.0,
-     3247500000.0,
-     1584450000.0,
-     -1619010000.0
-    ],
-    [
      -138940000.0,
      -798170000.0,
      -2124280000.0,
@@ -1327,12 +1307,6 @@
      74680710000.0,
      63255110000.0,
      52621900000.0
-    ],
-    [
-     83105500000.0,
-     74680710000.0,
-     63255110000.0,
-     52621900000.0
     ]
    ],
    "index": [
@@ -1344,7 +1318,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1384,12 +1357,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:53:32Z",
+ "fetched_at": "2026-12-10T02:44:42Z",
  "key": "statements|yahoo|FIRSTCRY|annual|v1",
  "version": "v1"
 }

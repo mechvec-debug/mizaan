@@ -641,13 +641,6 @@
      null
     ],
     [
-     710220000.0,
-     503061000.0,
-     406953000.0,
-     373496000.0,
-     null
-    ],
-    [
      474575000.0,
      294239000.0,
      226448000.0,
@@ -912,13 +905,6 @@
      1533517000.0,
      1333590000.0,
      null
-    ],
-    [
-     2517360000.0,
-     1775847000.0,
-     1533517000.0,
-     1333590000.0,
-     null
     ]
    ],
    "index": [
@@ -930,7 +916,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -968,7 +953,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1039,13 +1023,6 @@
      null
     ],
     [
-     710220000.0,
-     503061000.0,
-     406953000.0,
-     373496000.0,
-     null
-    ],
-    [
      474575000.0,
      294239000.0,
      226448000.0,
@@ -1310,13 +1287,6 @@
      1533517000.0,
      1333590000.0,
      null
-    ],
-    [
-     2517360000.0,
-     1775847000.0,
-     1533517000.0,
-     1333590000.0,
-     null
     ]
    ],
    "index": [
@@ -1328,7 +1298,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1366,12 +1335,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:30:26Z",
+ "fetched_at": "2026-12-10T04:21:42Z",
  "key": "statements|yahoo|SAKAR|annual|v1",
  "version": "v1"
 }

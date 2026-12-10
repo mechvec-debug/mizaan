@@ -657,13 +657,6 @@
      null
     ],
     [
-     4105723000.0,
-     3387701000.0,
-     2951911000.0,
-     2123177000.0,
-     null
-    ],
-    [
      3435413000.0,
      2938248000.0,
      2599003000.0,
@@ -907,13 +900,6 @@
      34838512000.0,
      30479806000.0,
      null
-    ],
-    [
-     40581041000.0,
-     38970982000.0,
-     34838512000.0,
-     30479806000.0,
-     null
     ]
    ],
    "index": [
@@ -925,7 +911,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -960,7 +945,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1031,13 +1015,6 @@
      null
     ],
     [
-     4105723000.0,
-     3387701000.0,
-     2951911000.0,
-     2123177000.0,
-     null
-    ],
-    [
      3435413000.0,
      2938248000.0,
      2599003000.0,
@@ -1281,13 +1258,6 @@
      34838512000.0,
      30479806000.0,
      null
-    ],
-    [
-     40581041000.0,
-     38970982000.0,
-     34838512000.0,
-     30479806000.0,
-     null
     ]
    ],
    "index": [
@@ -1299,7 +1269,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1334,12 +1303,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:02:20Z",
+ "fetched_at": "2026-12-10T02:53:30Z",
  "key": "statements|yahoo|GOODLUCK|annual|v1",
  "version": "v1"
 }

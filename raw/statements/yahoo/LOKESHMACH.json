@@ -689,13 +689,6 @@
      null
     ],
     [
-     380482000.0,
-     287725000.0,
-     405601000.0,
-     330453000.0,
-     null
-    ],
-    [
      224334000.0,
      149018000.0,
      305887000.0,
@@ -960,13 +953,6 @@
      2935399000.0,
      2403024000.0,
      null
-    ],
-    [
-     2085644000.0,
-     2283216000.0,
-     2935399000.0,
-     2403024000.0,
-     null
     ]
    ],
    "index": [
@@ -978,7 +964,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     380482000.0,
-     287725000.0,
-     405601000.0,
-     330453000.0,
-     null
-    ],
-    [
      224334000.0,
      149018000.0,
      305887000.0,
@@ -1358,13 +1335,6 @@
      2935399000.0,
      2403024000.0,
      null
-    ],
-    [
-     2085644000.0,
-     2283216000.0,
-     2935399000.0,
-     2403024000.0,
-     null
     ]
    ],
    "index": [
@@ -1376,7 +1346,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:42:24Z",
+ "fetched_at": "2026-12-10T03:33:40Z",
  "key": "statements|yahoo|LOKESHMACH|annual|v1",
  "version": "v1"
 }

@@ -736,12 +736,6 @@
      53093800000.0
     ],
     [
-     74602100000.0,
-     64417800000.0,
-     54844400000.0,
-     46918900000.0
-    ],
-    [
      50816300000.0,
      45575100000.0,
      36595500000.0,
@@ -968,12 +962,6 @@
      152827700000.0,
      130013300000.0,
      161652400000.0
-    ],
-    [
-     174889300000.0,
-     152827700000.0,
-     130013300000.0,
-     161652400000.0
     ]
    ],
    "index": [
@@ -985,7 +973,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1023,7 +1010,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1085,12 +1071,6 @@
      53093800000.0
     ],
     [
-     74602100000.0,
-     64417800000.0,
-     54844400000.0,
-     46918900000.0
-    ],
-    [
      50816300000.0,
      45575100000.0,
      36595500000.0,
@@ -1317,12 +1297,6 @@
      152827700000.0,
      130013300000.0,
      161652400000.0
-    ],
-    [
-     174889300000.0,
-     152827700000.0,
-     130013300000.0,
-     161652400000.0
     ]
    ],
    "index": [
@@ -1334,7 +1308,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1372,12 +1345,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:01:24Z",
+ "fetched_at": "2026-12-10T03:52:40Z",
  "key": "statements|yahoo|NLCINDIA|annual|v1",
  "version": "v1"
 }

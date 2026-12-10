@@ -673,13 +673,6 @@
      null
     ],
     [
-     1642400000.0,
-     1237500000.0,
-     912000000.0,
-     754100000.0,
-     null
-    ],
-    [
      1463200000.0,
      1031900000.0,
      761100000.0,
@@ -958,13 +951,6 @@
      7167000000.0,
      6462100000.0,
      null
-    ],
-    [
-     10529200000.0,
-     8319400000.0,
-     7167000000.0,
-     6462100000.0,
-     null
     ]
    ],
    "index": [
@@ -976,7 +962,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     1642400000.0,
-     1237500000.0,
-     912000000.0,
-     754100000.0,
-     null
-    ],
-    [
      1463200000.0,
      1031900000.0,
      761100000.0,
@@ -1372,13 +1349,6 @@
      7167000000.0,
      6462100000.0,
      null
-    ],
-    [
-     10529200000.0,
-     8319400000.0,
-     7167000000.0,
-     6462100000.0,
-     null
     ]
    ],
    "index": [
@@ -1390,7 +1360,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:17:50Z",
+ "fetched_at": "2026-12-10T03:09:06Z",
  "key": "statements|yahoo|INDNIPPON|annual|v1",
  "version": "v1"
 }

@@ -728,12 +728,6 @@
      62068700000.0
     ],
     [
-     9450900000.0,
-     9531500000.0,
-     7059000000.0,
-     6871400000.0
-    ],
-    [
      7663000000.0,
      8247800000.0,
      6082900000.0,
@@ -960,12 +954,6 @@
      118526900000.0,
      95756500000.0,
      78984800000.0
-    ],
-    [
-     122500200000.0,
-     118526900000.0,
-     95756500000.0,
-     78984800000.0
     ]
    ],
    "index": [
@@ -977,7 +965,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1015,7 +1002,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1077,12 +1063,6 @@
      62068700000.0
     ],
     [
-     9450900000.0,
-     9531500000.0,
-     7059000000.0,
-     6871400000.0
-    ],
-    [
      7663000000.0,
      8247800000.0,
      6082900000.0,
@@ -1309,12 +1289,6 @@
      118526900000.0,
      95756500000.0,
      78984800000.0
-    ],
-    [
-     122500200000.0,
-     118526900000.0,
-     95756500000.0,
-     78984800000.0
     ]
    ],
    "index": [
@@ -1326,7 +1300,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1364,12 +1337,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:25:54Z",
+ "fetched_at": "2026-12-10T02:17:04Z",
  "key": "statements|yahoo|BLUESTARCO|annual|v1",
  "version": "v1"
 }

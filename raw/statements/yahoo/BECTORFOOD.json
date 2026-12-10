@@ -729,13 +729,6 @@
      null
     ],
     [
-     2887840000.0,
-     2805230000.0,
-     2615170000.0,
-     1868920000.0,
-     null
-    ],
-    [
      1991300000.0,
      2046510000.0,
      2001210000.0,
@@ -986,13 +979,6 @@
      15891160000.0,
      13257520000.0,
      null
-    ],
-    [
-     20009830000.0,
-     18193860000.0,
-     15891160000.0,
-     13257520000.0,
-     null
     ]
    ],
    "index": [
@@ -1004,7 +990,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     2887840000.0,
-     2805230000.0,
-     2615170000.0,
-     1868920000.0,
-     null
-    ],
-    [
      1991300000.0,
      2046510000.0,
      2001210000.0,
@@ -1368,13 +1345,6 @@
      15891160000.0,
      13257520000.0,
      null
-    ],
-    [
-     20009830000.0,
-     18193860000.0,
-     15891160000.0,
-     13257520000.0,
-     null
     ]
    ],
    "index": [
@@ -1386,7 +1356,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:20:22Z",
+ "fetched_at": "2026-12-10T02:11:32Z",
  "key": "statements|yahoo|BECTORFOOD|annual|v1",
  "version": "v1"
 }

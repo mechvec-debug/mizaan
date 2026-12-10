@@ -657,13 +657,6 @@
      null
     ],
     [
-     -334380000.0,
-     26770000.0,
-     365000000.0,
-     264660000.0,
-     null
-    ],
-    [
      -521640000.0,
      -184770000.0,
      249220000.0,
@@ -893,13 +886,6 @@
      1500480000.0,
      1524610000.0,
      null
-    ],
-    [
-     1511980000.0,
-     1472810000.0,
-     1500480000.0,
-     1524610000.0,
-     null
     ]
    ],
    "index": [
@@ -911,7 +897,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -944,7 +929,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1015,13 +999,6 @@
      null
     ],
     [
-     -334380000.0,
-     26770000.0,
-     365000000.0,
-     264660000.0,
-     null
-    ],
-    [
      -521640000.0,
      -184770000.0,
      249220000.0,
@@ -1251,13 +1228,6 @@
      1500480000.0,
      1524610000.0,
      null
-    ],
-    [
-     1511980000.0,
-     1472810000.0,
-     1500480000.0,
-     1524610000.0,
-     null
     ]
    ],
    "index": [
@@ -1269,7 +1239,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1302,12 +1271,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:19:02Z",
+ "fetched_at": "2026-12-10T04:10:18Z",
  "key": "statements|yahoo|QUADFUTURE|annual|v1",
  "version": "v1"
 }

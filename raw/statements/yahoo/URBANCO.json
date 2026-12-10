@@ -648,12 +648,6 @@
      3800220000.0
     ],
     [
-     -1173900000.0,
-     760200000.0,
-     -467280000.0,
-     -2745990000.0
-    ],
-    [
      -1626000000.0,
      390200000.0,
      -835270000.0,
@@ -880,12 +874,6 @@
      11444700000.0,
      8280180000.0,
      6365970000.0
-    ],
-    [
-     15555400000.0,
-     11444700000.0,
-     8280180000.0,
-     6365970000.0
     ]
    ],
    "index": [
@@ -897,7 +885,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -935,7 +922,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -997,12 +983,6 @@
      3800220000.0
     ],
     [
-     -1173900000.0,
-     760200000.0,
-     -467280000.0,
-     -2745990000.0
-    ],
-    [
      -1626000000.0,
      390200000.0,
      -835270000.0,
@@ -1229,12 +1209,6 @@
      11444700000.0,
      8280180000.0,
      6365970000.0
-    ],
-    [
-     15555400000.0,
-     11444700000.0,
-     8280180000.0,
-     6365970000.0
     ]
    ],
    "index": [
@@ -1246,7 +1220,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1284,12 +1257,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:04:36Z",
+ "fetched_at": "2026-12-10T04:55:52Z",
  "key": "statements|yahoo|URBANCO|annual|v1",
  "version": "v1"
 }

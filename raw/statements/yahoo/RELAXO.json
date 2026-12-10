@@ -681,13 +681,6 @@
      null
     ],
     [
-     4201200000.0,
-     4088400000.0,
-     4354500000.0,
-     3542000000.0,
-     null
-    ],
-    [
      2629200000.0,
      2504100000.0,
      2879600000.0,
@@ -931,13 +924,6 @@
      28936000000.0,
      27641400000.0,
      null
-    ],
-    [
-     26902100000.0,
-     27761500000.0,
-     28936000000.0,
-     27641400000.0,
-     null
     ]
    ],
    "index": [
@@ -949,7 +935,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     4201200000.0,
-     4088400000.0,
-     4354500000.0,
-     3542000000.0,
-     null
-    ],
-    [
      2629200000.0,
      2504100000.0,
      2879600000.0,
@@ -1305,13 +1282,6 @@
      28936000000.0,
      27641400000.0,
      null
-    ],
-    [
-     26902100000.0,
-     27761500000.0,
-     28936000000.0,
-     27641400000.0,
-     null
     ]
    ],
    "index": [
@@ -1323,7 +1293,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1358,12 +1327,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:24:06Z",
+ "fetched_at": "2026-12-10T04:15:22Z",
  "key": "statements|yahoo|RELAXO|annual|v1",
  "version": "v1"
 }

@@ -625,13 +625,6 @@
      null
     ],
     [
-     293844000.0,
-     282409000.0,
-     263247000.0,
-     194227000.0,
-     null
-    ],
-    [
      247237000.0,
      219430000.0,
      202340000.0,
@@ -896,13 +889,6 @@
      1210628000.0,
      1125699000.0,
      null
-    ],
-    [
-     1908694000.0,
-     1460889000.0,
-     1210628000.0,
-     1125699000.0,
-     null
     ]
    ],
    "index": [
@@ -914,7 +900,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -952,7 +937,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1023,13 +1007,6 @@
      null
     ],
     [
-     293844000.0,
-     282409000.0,
-     263247000.0,
-     194227000.0,
-     null
-    ],
-    [
      247237000.0,
      219430000.0,
      202340000.0,
@@ -1294,13 +1271,6 @@
      1210628000.0,
      1125699000.0,
      null
-    ],
-    [
-     1908694000.0,
-     1460889000.0,
-     1210628000.0,
-     1125699000.0,
-     null
     ]
    ],
    "index": [
@@ -1312,7 +1282,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1350,12 +1319,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:22:38Z",
+ "fetched_at": "2026-12-10T03:13:54Z",
  "key": "statements|yahoo|IRISDOREME|annual|v1",
  "version": "v1"
 }

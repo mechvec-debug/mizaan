@@ -681,13 +681,6 @@
      null
     ],
     [
-     637964000.0,
-     580408000.0,
-     462518000.0,
-     384113000.0,
-     null
-    ],
-    [
      480413000.0,
      413206000.0,
      305392000.0,
@@ -938,13 +931,6 @@
      3205854000.0,
      3816143000.0,
      null
-    ],
-    [
-     5721739000.0,
-     4258570000.0,
-     3205854000.0,
-     3816143000.0,
-     null
     ]
    ],
    "index": [
@@ -956,7 +942,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -992,7 +977,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,13 +1047,6 @@
      null
     ],
     [
-     637964000.0,
-     580408000.0,
-     462518000.0,
-     384113000.0,
-     null
-    ],
-    [
      480413000.0,
      413206000.0,
      305392000.0,
@@ -1320,13 +1297,6 @@
      3205854000.0,
      3816143000.0,
      null
-    ],
-    [
-     5721739000.0,
-     4258570000.0,
-     3205854000.0,
-     3816143000.0,
-     null
     ]
    ],
    "index": [
@@ -1338,7 +1308,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1374,12 +1343,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:42:44Z",
+ "fetched_at": "2026-12-10T02:33:54Z",
  "key": "statements|yahoo|DMCC|annual|v1",
  "version": "v1"
 }

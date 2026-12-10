@@ -744,12 +744,6 @@
      2360339000.0
     ],
     [
-     2377400000.0,
-     1587000000.0,
-     1072851000.0,
-     550625000.0
-    ],
-    [
      2155500000.0,
      1490400000.0,
      1032395000.0,
@@ -958,12 +952,6 @@
      8409000000.0,
      6219507000.0,
      3104957000.0
-    ],
-    [
-     12938400000.0,
-     8409000000.0,
-     6219507000.0,
-     3104957000.0
     ]
    ],
    "index": [
@@ -975,7 +963,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1010,7 +997,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1072,12 +1058,6 @@
      2360339000.0
     ],
     [
-     2377400000.0,
-     1587000000.0,
-     1072851000.0,
-     550625000.0
-    ],
-    [
      2155500000.0,
      1490400000.0,
      1032395000.0,
@@ -1286,12 +1266,6 @@
      8409000000.0,
      6219507000.0,
      3104957000.0
-    ],
-    [
-     12938400000.0,
-     8409000000.0,
-     6219507000.0,
-     3104957000.0
     ]
    ],
    "index": [
@@ -1303,7 +1277,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1338,12 +1311,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:41:44Z",
+ "fetched_at": "2026-12-10T03:33:00Z",
  "key": "statements|yahoo|LLOYDSENGG|annual|v1",
  "version": "v1"
 }

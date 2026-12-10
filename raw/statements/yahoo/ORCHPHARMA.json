@@ -680,12 +680,6 @@
      3971760000.0
     ],
     [
-     626594000.0,
-     1763342000.0,
-     1415368000.0,
-     1422594000.0
-    ],
-    [
      194131000.0,
      1343153000.0,
      1082997000.0,
@@ -918,12 +912,6 @@
      13886881000.0,
      8190663000.0,
      6658984000.0
-    ],
-    [
-     12171742000.0,
-     13886881000.0,
-     8190663000.0,
-     6658984000.0
     ]
    ],
    "index": [
@@ -935,7 +923,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -974,7 +961,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1036,12 +1022,6 @@
      3971760000.0
     ],
     [
-     626594000.0,
-     1763342000.0,
-     1415368000.0,
-     1422594000.0
-    ],
-    [
      194131000.0,
      1343153000.0,
      1082997000.0,
@@ -1274,12 +1254,6 @@
      13886881000.0,
      8190663000.0,
      6658984000.0
-    ],
-    [
-     12171742000.0,
-     13886881000.0,
-     8190663000.0,
-     6658984000.0
     ]
    ],
    "index": [
@@ -1291,7 +1265,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1330,12 +1303,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:06:04Z",
+ "fetched_at": "2026-12-10T03:57:20Z",
  "key": "statements|yahoo|ORCHPHARMA|annual|v1",
  "version": "v1"
 }

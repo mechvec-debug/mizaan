@@ -712,12 +712,6 @@
      5991815000.0
     ],
     [
-     2430248000.0,
-     2347367000.0,
-     2214654000.0,
-     1736313000.0
-    ],
-    [
      2185789000.0,
      2123481000.0,
      2003422000.0,
@@ -944,12 +938,6 @@
      10879088000.0,
      10266530000.0,
      9369019000.0
-    ],
-    [
-     11796598000.0,
-     10879088000.0,
-     10266530000.0,
-     9369019000.0
     ]
    ],
    "index": [
@@ -961,7 +949,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -999,7 +986,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1061,12 +1047,6 @@
      5991815000.0
     ],
     [
-     2430248000.0,
-     2347367000.0,
-     2214654000.0,
-     1736313000.0
-    ],
-    [
      2185789000.0,
      2123481000.0,
      2003422000.0,
@@ -1293,12 +1273,6 @@
      10879088000.0,
      10266530000.0,
      9369019000.0
-    ],
-    [
-     11796598000.0,
-     10879088000.0,
-     10266530000.0,
-     9369019000.0
     ]
    ],
    "index": [
@@ -1310,7 +1284,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1348,12 +1321,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:03:50Z",
+ "fetched_at": "2026-12-10T02:55:00Z",
  "key": "statements|yahoo|GRAUWEIL|annual|v1",
  "version": "v1"
 }

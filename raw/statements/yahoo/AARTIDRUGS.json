@@ -713,13 +713,6 @@
      null
     ],
     [
-     3115872000.0,
-     3034208000.0,
-     3204901000.0,
-     3077995000.0,
-     null
-    ],
-    [
      2446165000.0,
      2476440000.0,
      2690428000.0,
@@ -977,13 +970,6 @@
      25088708000.0,
      27055678000.0,
      null
-    ],
-    [
-     25212770000.0,
-     23689276000.0,
-     25088708000.0,
-     27055678000.0,
-     null
     ]
    ],
    "index": [
@@ -995,7 +981,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     3115872000.0,
-     3034208000.0,
-     3204901000.0,
-     3077995000.0,
-     null
-    ],
-    [
      2446165000.0,
      2476440000.0,
      2690428000.0,
@@ -1367,13 +1344,6 @@
      25088708000.0,
      27055678000.0,
      null
-    ],
-    [
-     25212770000.0,
-     23689276000.0,
-     25088708000.0,
-     27055678000.0,
-     null
     ]
    ],
    "index": [
@@ -1385,7 +1355,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T09:58:46Z",
+ "fetched_at": "2026-12-10T01:49:56Z",
  "key": "statements|yahoo|AARTIDRUGS|annual|v1",
  "version": "v1"
 }

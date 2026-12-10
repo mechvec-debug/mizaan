@@ -784,12 +784,6 @@
      147820520000.0
     ],
     [
-     32403410000.0,
-     34781780000.0,
-     45134510000.0,
-     33627330000.0
-    ],
-    [
      16973260000.0,
      19798060000.0,
      30356210000.0,
@@ -1022,12 +1016,6 @@
      257809730000.0,
      250203610000.0,
      241223240000.0
-    ],
-    [
-     282144670000.0,
-     257809730000.0,
-     250203610000.0,
-     241223240000.0
     ]
    ],
    "index": [
@@ -1039,7 +1027,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1078,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1140,12 +1126,6 @@
      147820520000.0
     ],
     [
-     32403410000.0,
-     34781780000.0,
-     45134510000.0,
-     33627330000.0
-    ],
-    [
      16973260000.0,
      19798060000.0,
      30356210000.0,
@@ -1378,12 +1358,6 @@
      257809730000.0,
      250203610000.0,
      241223240000.0
-    ],
-    [
-     282144670000.0,
-     257809730000.0,
-     250203610000.0,
-     241223240000.0
     ]
    ],
    "index": [
@@ -1395,7 +1369,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1434,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:09:26Z",
+ "fetched_at": "2026-12-10T02:00:36Z",
  "key": "statements|yahoo|APOLLOTYRE|annual|v1",
  "version": "v1"
 }

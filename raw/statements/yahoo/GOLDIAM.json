@@ -689,13 +689,6 @@
      null
     ],
     [
-     2484488000.0,
-     1825501000.0,
-     1282222000.0,
-     1250942000.0,
-     null
-    ],
-    [
      2338895000.0,
      1734844000.0,
      1221225000.0,
@@ -974,13 +967,6 @@
      6028698000.0,
      5331843000.0,
      null
-    ],
-    [
-     9768569000.0,
-     7809782000.0,
-     6028698000.0,
-     5331843000.0,
-     null
     ]
    ],
    "index": [
@@ -992,7 +978,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     2484488000.0,
-     1825501000.0,
-     1282222000.0,
-     1250942000.0,
-     null
-    ],
-    [
      2338895000.0,
      1734844000.0,
      1221225000.0,
@@ -1388,13 +1365,6 @@
      6028698000.0,
      5331843000.0,
      null
-    ],
-    [
-     9768569000.0,
-     7809782000.0,
-     6028698000.0,
-     5331843000.0,
-     null
     ]
    ],
    "index": [
@@ -1406,7 +1376,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:02:10Z",
+ "fetched_at": "2026-12-10T02:53:20Z",
  "key": "statements|yahoo|GOLDIAM|annual|v1",
  "version": "v1"
 }

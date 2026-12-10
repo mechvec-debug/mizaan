@@ -744,12 +744,6 @@
      22232930000.0
     ],
     [
-     8304800000.0,
-     7020100000.0,
-     5149400000.0,
-     3013830000.0
-    ],
-    [
      7641100000.0,
      6455300000.0,
      4646300000.0,
@@ -976,12 +970,6 @@
      52122400000.0,
      40092300000.0,
      30861370000.0
-    ],
-    [
-     67799500000.0,
-     52122400000.0,
-     40092300000.0,
-     30861370000.0
     ]
    ],
    "index": [
@@ -993,7 +981,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1031,7 +1018,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1093,12 +1079,6 @@
      22232930000.0
     ],
     [
-     8304800000.0,
-     7020100000.0,
-     5149400000.0,
-     3013830000.0
-    ],
-    [
      7641100000.0,
      6455300000.0,
      4646300000.0,
@@ -1325,12 +1305,6 @@
      52122400000.0,
      40092300000.0,
      30861370000.0
-    ],
-    [
-     67799500000.0,
-     52122400000.0,
-     40092300000.0,
-     30861370000.0
     ]
    ],
    "index": [
@@ -1342,7 +1316,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1380,12 +1353,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:00:52Z",
+ "fetched_at": "2026-12-10T04:52:08Z",
  "key": "statements|yahoo|TRANSRAILL|annual|v1",
  "version": "v1"
 }

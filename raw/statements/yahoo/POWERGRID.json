@@ -753,13 +753,6 @@
      13174400000.0
     ],
     [
-     398827300000.0,
-     410410700000.0,
-     411255900000.0,
-     392501000000.0,
-     null
-    ],
-    [
      268420800000.0,
      281278700000.0,
      278580900000.0,
@@ -1021,13 +1014,6 @@
     [
      447654300000.0,
      440729200000.0,
-     442027500000.0,
-     440052200000.0,
-     null
-    ],
-    [
-     447654300000.0,
-     440729200000.0,
      458431000000.0,
      440052200000.0,
      null
@@ -1042,7 +1028,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      13174400000.0
     ],
     [
-     398827300000.0,
-     410410700000.0,
-     411255900000.0,
-     392501000000.0,
-     null
-    ],
-    [
      268420800000.0,
      281278700000.0,
      278580900000.0,
@@ -1419,13 +1396,6 @@
     [
      447654300000.0,
      440729200000.0,
-     442027500000.0,
-     440052200000.0,
-     null
-    ],
-    [
-     447654300000.0,
-     440729200000.0,
      458431000000.0,
      440052200000.0,
      null
@@ -1440,7 +1410,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1478,12 +1447,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:13:58Z",
+ "fetched_at": "2026-12-10T04:05:14Z",
  "key": "statements|yahoo|POWERGRID|annual|v1",
  "version": "v1"
 }

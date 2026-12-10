@@ -696,12 +696,6 @@
      13979231000.0
     ],
     [
-     2377038000.0,
-     2267958000.0,
-     1703401000.0,
-     1212142000.0
-    ],
-    [
      2022079000.0,
      1976424000.0,
      1410864000.0,
@@ -934,12 +928,6 @@
      19943348000.0,
      19563839000.0,
      17973018000.0
-    ],
-    [
-     21366182000.0,
-     19943348000.0,
-     19563839000.0,
-     17973018000.0
     ]
    ],
    "index": [
@@ -951,7 +939,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -990,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1052,12 +1038,6 @@
      13979231000.0
     ],
     [
-     2377038000.0,
-     2267958000.0,
-     1703401000.0,
-     1212142000.0
-    ],
-    [
      2022079000.0,
      1976424000.0,
      1410864000.0,
@@ -1290,12 +1270,6 @@
      19943348000.0,
      19563839000.0,
      17973018000.0
-    ],
-    [
-     21366182000.0,
-     19943348000.0,
-     19563839000.0,
-     17973018000.0
     ]
    ],
    "index": [
@@ -1307,7 +1281,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1346,12 +1319,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:20:44Z",
+ "fetched_at": "2026-12-10T03:12:00Z",
  "key": "statements|yahoo|INSECTICID|annual|v1",
  "version": "v1"
 }

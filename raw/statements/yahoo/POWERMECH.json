@@ -745,13 +745,6 @@
      null
     ],
     [
-     7215800000.0,
-     6227300000.0,
-     4985100000.0,
-     3932900000.0,
-     null
-    ],
-    [
      6470500000.0,
      5669300000.0,
      4544700000.0,
@@ -1009,13 +1002,6 @@
      42058000000.0,
      36004400000.0,
      null
-    ],
-    [
-     60499000000.0,
-     52202400000.0,
-     42058000000.0,
-     36004400000.0,
-     null
     ]
    ],
    "index": [
@@ -1027,7 +1013,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     7215800000.0,
-     6227300000.0,
-     4985100000.0,
-     3932900000.0,
-     null
-    ],
-    [
      6470500000.0,
      5669300000.0,
      4544700000.0,
@@ -1399,13 +1376,6 @@
      42058000000.0,
      36004400000.0,
      null
-    ],
-    [
-     60499000000.0,
-     52202400000.0,
-     42058000000.0,
-     36004400000.0,
-     null
     ]
    ],
    "index": [
@@ -1417,7 +1387,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:14:18Z",
+ "fetched_at": "2026-12-10T04:05:34Z",
  "key": "statements|yahoo|POWERMECH|annual|v1",
  "version": "v1"
 }

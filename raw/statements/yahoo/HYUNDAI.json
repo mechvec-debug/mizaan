@@ -656,12 +656,6 @@
      450981630000.0
     ],
     [
-     95475210000.0,
-     98238070000.0,
-     106058840000.0,
-     86778420000.0
-    ],
-    [
      73495250000.0,
      77185490000.0,
      83979530000.0,
@@ -870,12 +864,6 @@
      679423780000.0,
      685897860000.0,
      591027880000.0
-    ],
-    [
-     693911620000.0,
-     679423780000.0,
-     685897860000.0,
-     591027880000.0
     ]
    ],
    "index": [
@@ -887,7 +875,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -922,7 +909,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -984,12 +970,6 @@
      450981630000.0
     ],
     [
-     95475210000.0,
-     98238070000.0,
-     106058840000.0,
-     86778420000.0
-    ],
-    [
      73495250000.0,
      77185490000.0,
      83979530000.0,
@@ -1198,12 +1178,6 @@
      679423780000.0,
      685897860000.0,
      591027880000.0
-    ],
-    [
-     693911620000.0,
-     679423780000.0,
-     685897860000.0,
-     591027880000.0
     ]
    ],
    "index": [
@@ -1215,7 +1189,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1250,12 +1223,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:14:10Z",
+ "fetched_at": "2026-12-10T03:05:26Z",
  "key": "statements|yahoo|HYUNDAI|annual|v1",
  "version": "v1"
 }

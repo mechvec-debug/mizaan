@@ -729,13 +729,6 @@
      null
     ],
     [
-     3407899000.0,
-     1076844000.0,
-     754084000.0,
-     1280656000.0,
-     null
-    ],
-    [
      3169232000.0,
      898778000.0,
      616747000.0,
@@ -1014,13 +1007,6 @@
      2120901000.0,
      6065323000.0,
      null
-    ],
-    [
-     11783144000.0,
-     3722721000.0,
-     2120901000.0,
-     6065323000.0,
-     null
     ]
    ],
    "index": [
@@ -1032,7 +1018,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1072,7 +1057,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1143,13 +1127,6 @@
      null
     ],
     [
-     3407899000.0,
-     1076844000.0,
-     754084000.0,
-     1280656000.0,
-     null
-    ],
-    [
      3169232000.0,
      898778000.0,
      616747000.0,
@@ -1428,13 +1405,6 @@
      2120901000.0,
      6065323000.0,
      null
-    ],
-    [
-     11783144000.0,
-     3722721000.0,
-     2120901000.0,
-     6065323000.0,
-     null
     ]
    ],
    "index": [
@@ -1446,7 +1416,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:44:28Z",
+ "fetched_at": "2026-12-10T03:35:44Z",
  "key": "statements|yahoo|MAHLIFE|annual|v1",
  "version": "v1"
 }

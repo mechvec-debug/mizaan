@@ -752,12 +752,6 @@
      9071400000.0
     ],
     [
-     736100000.0,
-     1010400000.0,
-     886700000.0,
-     1667100000.0
-    ],
-    [
      -245200000.0,
      444300000.0,
      625600000.0,
@@ -1002,12 +996,6 @@
      14022800000.0,
      12485700000.0,
      13112500000.0
-    ],
-    [
-     15865500000.0,
-     14022800000.0,
-     12485700000.0,
-     13112500000.0
     ]
    ],
    "index": [
@@ -1019,7 +1007,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1060,7 +1047,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1122,12 +1108,6 @@
      9071400000.0
     ],
     [
-     736100000.0,
-     1010400000.0,
-     886700000.0,
-     1667100000.0
-    ],
-    [
      -245200000.0,
      444300000.0,
      625600000.0,
@@ -1372,12 +1352,6 @@
      14022800000.0,
      12485700000.0,
      13112500000.0
-    ],
-    [
-     15865500000.0,
-     14022800000.0,
-     12485700000.0,
-     13112500000.0
     ]
    ],
    "index": [
@@ -1389,7 +1363,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1403,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:08:58Z",
+ "fetched_at": "2026-12-10T03:00:08Z",
  "key": "statements|yahoo|HERANBA|annual|v1",
  "version": "v1"
 }

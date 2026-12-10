@@ -689,13 +689,6 @@
      null
     ],
     [
-     3141667000.0,
-     1938962000.0,
-     1299906000.0,
-     536911000.0,
-     null
-    ],
-    [
      2797635000.0,
      1627178000.0,
      958311000.0,
@@ -946,13 +939,6 @@
      5854802000.0,
      2302362000.0,
      null
-    ],
-    [
-     16063733000.0,
-     8703613000.0,
-     5854802000.0,
-     2302362000.0,
-     null
     ]
    ],
    "index": [
@@ -964,7 +950,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     3141667000.0,
-     1938962000.0,
-     1299906000.0,
-     536911000.0,
-     null
-    ],
-    [
      2797635000.0,
      1627178000.0,
      958311000.0,
@@ -1328,13 +1305,6 @@
      5854802000.0,
      2302362000.0,
      null
-    ],
-    [
-     16063733000.0,
-     8703613000.0,
-     5854802000.0,
-     2302362000.0,
-     null
     ]
    ],
    "index": [
@@ -1346,7 +1316,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:37:04Z",
+ "fetched_at": "2026-12-10T03:28:20Z",
  "key": "statements|yahoo|KRISHANA|annual|v1",
  "version": "v1"
 }

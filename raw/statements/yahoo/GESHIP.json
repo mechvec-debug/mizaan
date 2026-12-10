@@ -696,12 +696,6 @@
      29789700000.0
     ],
     [
-     40406600000.0,
-     34929600000.0,
-     36660300000.0,
-     35434500000.0
-    ],
-    [
      31516000000.0,
      26797300000.0,
      29399600000.0,
@@ -904,12 +898,6 @@
      52860100000.0,
      51756200000.0,
      56602700000.0
-    ],
-    [
-     53849300000.0,
-     52860100000.0,
-     51756200000.0,
-     56602700000.0
     ]
    ],
    "index": [
@@ -921,7 +909,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -955,7 +942,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1017,12 +1003,6 @@
      29789700000.0
     ],
     [
-     40406600000.0,
-     34929600000.0,
-     36660300000.0,
-     35434500000.0
-    ],
-    [
      31516000000.0,
      26797300000.0,
      29399600000.0,
@@ -1225,12 +1205,6 @@
      52860100000.0,
      51756200000.0,
      56602700000.0
-    ],
-    [
-     53849300000.0,
-     52860100000.0,
-     51756200000.0,
-     56602700000.0
     ]
    ],
    "index": [
@@ -1242,7 +1216,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1276,12 +1249,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:57:46Z",
+ "fetched_at": "2026-12-10T02:48:56Z",
  "key": "statements|yahoo|GESHIP|annual|v1",
  "version": "v1"
 }

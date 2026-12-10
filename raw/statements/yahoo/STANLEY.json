@@ -649,13 +649,6 @@
      null
     ],
     [
-     945000000.0,
-     985000000.0,
-     958000000.0,
-     889000000.0,
-     null
-    ],
-    [
      427000000.0,
      541000000.0,
      577000000.0,
@@ -920,13 +913,6 @@
      4310000000.0,
      4177980000.0,
      null
-    ],
-    [
-     4186000000.0,
-     4236000000.0,
-     4310000000.0,
-     4177980000.0,
-     null
     ]
    ],
    "index": [
@@ -938,7 +924,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -976,7 +961,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1047,13 +1031,6 @@
      null
     ],
     [
-     945000000.0,
-     985000000.0,
-     958000000.0,
-     889000000.0,
-     null
-    ],
-    [
      427000000.0,
      541000000.0,
      577000000.0,
@@ -1318,13 +1295,6 @@
      4310000000.0,
      4177980000.0,
      null
-    ],
-    [
-     4186000000.0,
-     4236000000.0,
-     4310000000.0,
-     4177980000.0,
-     null
     ]
    ],
    "index": [
@@ -1336,7 +1306,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1374,12 +1343,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:46:00Z",
+ "fetched_at": "2026-12-10T04:37:16Z",
  "key": "statements|yahoo|STANLEY|annual|v1",
  "version": "v1"
 }

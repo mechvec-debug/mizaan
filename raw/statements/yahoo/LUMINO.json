@@ -656,12 +656,6 @@
      6229010000.0
     ],
     [
-     2872200000.0,
-     2511070000.0,
-     1623770000.0,
-     523690000.0
-    ],
-    [
      2708030000.0,
      2347810000.0,
      1521630000.0,
@@ -888,12 +882,6 @@
      19127170000.0,
      14039450000.0,
      7575760000.0
-    ],
-    [
-     20360490000.0,
-     19127170000.0,
-     14039450000.0,
-     7575760000.0
     ]
    ],
    "index": [
@@ -905,7 +893,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -943,7 +930,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1005,12 +991,6 @@
      6229010000.0
     ],
     [
-     2872200000.0,
-     2511070000.0,
-     1623770000.0,
-     523690000.0
-    ],
-    [
      2708030000.0,
      2347810000.0,
      1521630000.0,
@@ -1237,12 +1217,6 @@
      19127170000.0,
      14039450000.0,
      7575760000.0
-    ],
-    [
-     20360490000.0,
-     19127170000.0,
-     14039450000.0,
-     7575760000.0
     ]
    ],
    "index": [
@@ -1254,7 +1228,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1292,12 +1265,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:20:32Z",
+ "fetched_at": "2026-12-10T05:11:48Z",
  "key": "statements|yahoo|LUMINO|annual|v1",
  "version": "v1"
 }

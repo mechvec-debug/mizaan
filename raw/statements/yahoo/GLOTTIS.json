@@ -547,12 +547,6 @@
      4381330000.0
     ],
     [
-     563263000.0,
-     798230000.0,
-     425720000.0,
-     339630000.0
-    ],
-    [
      538180000.0,
      782020000.0,
      418350000.0,
@@ -743,12 +737,6 @@
      9411730000.0,
      4971770000.0,
      4782730000.0
-    ],
-    [
-     7225881000.0,
-     9411730000.0,
-     4971770000.0,
-     4782730000.0
     ]
    ],
    "index": [
@@ -760,7 +748,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -792,7 +779,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -854,12 +840,6 @@
      4381330000.0
     ],
     [
-     563263000.0,
-     798230000.0,
-     425720000.0,
-     339630000.0
-    ],
-    [
      538180000.0,
      782020000.0,
      418350000.0,
@@ -1050,12 +1030,6 @@
      9411730000.0,
      4971770000.0,
      4782730000.0
-    ],
-    [
-     7225881000.0,
-     9411730000.0,
-     4971770000.0,
-     4782730000.0
     ]
    ],
    "index": [
@@ -1067,7 +1041,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1099,12 +1072,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:59:36Z",
+ "fetched_at": "2026-12-10T02:50:46Z",
  "key": "statements|yahoo|GLOTTIS|annual|v1",
  "version": "v1"
 }

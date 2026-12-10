@@ -705,13 +705,6 @@
      null
     ],
     [
-     2842255000.0,
-     2830001000.0,
-     2304922000.0,
-     2563497000.0,
-     null
-    ],
-    [
      1897291000.0,
      1933649000.0,
      1446068000.0,
@@ -990,13 +983,6 @@
      23169977000.0,
      21573750000.0,
      null
-    ],
-    [
-     24380002000.0,
-     24569390000.0,
-     23169977000.0,
-     21573750000.0,
-     null
     ]
    ],
    "index": [
@@ -1008,7 +994,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     2842255000.0,
-     2830001000.0,
-     2304922000.0,
-     2563497000.0,
-     null
-    ],
-    [
      1897291000.0,
      1933649000.0,
      1446068000.0,
@@ -1404,13 +1381,6 @@
      23169977000.0,
      21573750000.0,
      null
-    ],
-    [
-     24380002000.0,
-     24569390000.0,
-     23169977000.0,
-     21573750000.0,
-     null
     ]
    ],
    "index": [
@@ -1422,7 +1392,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:44:50Z",
+ "fetched_at": "2026-12-10T04:36:06Z",
  "key": "statements|yahoo|SPORTKING|annual|v1",
  "version": "v1"
 }

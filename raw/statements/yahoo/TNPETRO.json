@@ -721,13 +721,6 @@
      null
     ],
     [
-     1684954000.0,
-     1074104000.0,
-     924075000.0,
-     1505197000.0,
-     null
-    ],
-    [
      1425121000.0,
      821496000.0,
      697830000.0,
@@ -985,13 +978,6 @@
      16652073000.0,
      21466265000.0,
      null
-    ],
-    [
-     14640611000.0,
-     18232748000.0,
-     16652073000.0,
-     21466265000.0,
-     null
     ]
    ],
    "index": [
@@ -1003,7 +989,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     1684954000.0,
-     1074104000.0,
-     924075000.0,
-     1505197000.0,
-     null
-    ],
-    [
      1425121000.0,
      821496000.0,
      697830000.0,
@@ -1375,13 +1352,6 @@
      16652073000.0,
      21466265000.0,
      null
-    ],
-    [
-     14640611000.0,
-     18232748000.0,
-     16652073000.0,
-     21466265000.0,
-     null
     ]
    ],
    "index": [
@@ -1393,7 +1363,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:00:02Z",
+ "fetched_at": "2026-12-10T04:51:18Z",
  "key": "statements|yahoo|TNPETRO|annual|v1",
  "version": "v1"
 }

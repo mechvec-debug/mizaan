@@ -688,12 +688,6 @@
      13174400000.0
     ],
     [
-     6243000000.0,
-     5745900000.0,
-     5186600000.0,
-     5191500000.0
-    ],
-    [
      5516900000.0,
      4994700000.0,
      4287500000.0,
@@ -926,12 +920,6 @@
      34478200000.0,
      30492400000.0,
      25582000000.0
-    ],
-    [
-     36943800000.0,
-     34478200000.0,
-     30492400000.0,
-     25582000000.0
     ]
    ],
    "index": [
@@ -943,7 +931,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -982,7 +969,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1044,12 +1030,6 @@
      13174400000.0
     ],
     [
-     6243000000.0,
-     5745900000.0,
-     5186600000.0,
-     5191500000.0
-    ],
-    [
      5516900000.0,
      4994700000.0,
      4287500000.0,
@@ -1282,12 +1262,6 @@
      34478200000.0,
      30492400000.0,
      25582000000.0
-    ],
-    [
-     36943800000.0,
-     34478200000.0,
-     30492400000.0,
-     25582000000.0
     ]
    ],
    "index": [
@@ -1299,7 +1273,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1338,12 +1311,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:48:02Z",
+ "fetched_at": "2026-12-10T03:39:18Z",
  "key": "statements|yahoo|MASTEK|annual|v1",
  "version": "v1"
 }

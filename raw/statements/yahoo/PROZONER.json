@@ -680,12 +680,6 @@
      711170000.0
     ],
     [
-     883937000.0,
-     577711000.0,
-     691686000.0,
-     1118976000.0
-    ],
-    [
      653489000.0,
      347856000.0,
      453733000.0,
@@ -912,12 +906,6 @@
      1787252000.0,
      1845127000.0,
      1731727000.0
-    ],
-    [
-     1952218000.0,
-     1787252000.0,
-     1845127000.0,
-     1731727000.0
     ]
    ],
    "index": [
@@ -929,7 +917,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -967,7 +954,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1029,12 +1015,6 @@
      711170000.0
     ],
     [
-     883937000.0,
-     577711000.0,
-     691686000.0,
-     1118976000.0
-    ],
-    [
      653489000.0,
      347856000.0,
      453733000.0,
@@ -1261,12 +1241,6 @@
      1787252000.0,
      1845127000.0,
      1731727000.0
-    ],
-    [
-     1952218000.0,
-     1787252000.0,
-     1845127000.0,
-     1731727000.0
     ]
    ],
    "index": [
@@ -1278,7 +1252,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1316,12 +1289,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:17:12Z",
+ "fetched_at": "2026-12-10T04:08:28Z",
  "key": "statements|yahoo|PROZONER|annual|v1",
  "version": "v1"
 }

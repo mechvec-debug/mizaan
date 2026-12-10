@@ -599,10 +599,6 @@
      2659610000.0
     ],
     [
-     1882180000.0,
-     2131770000.0
-    ],
-    [
      1572000000.0,
      1886170000.0
     ],
@@ -761,10 +757,6 @@
     [
      6431040000.0,
      6235430000.0
-    ],
-    [
-     6431040000.0,
-     6235430000.0
     ]
    ],
    "index": [
@@ -776,7 +768,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -816,7 +807,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -860,10 +850,6 @@
      2659610000.0
     ],
     [
-     1882180000.0,
-     2131770000.0
-    ],
-    [
      1572000000.0,
      1886170000.0
     ],
@@ -1022,10 +1008,6 @@
     [
      6431040000.0,
      6235430000.0
-    ],
-    [
-     6431040000.0,
-     6235430000.0
     ]
    ],
    "index": [
@@ -1037,7 +1019,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1077,12 +1058,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:51:16Z",
+ "fetched_at": "2026-12-10T03:42:32Z",
  "key": "statements|yahoo|MIDWESTLTD|annual|v1",
  "version": "v1"
 }

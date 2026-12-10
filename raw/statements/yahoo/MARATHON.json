@@ -697,13 +697,6 @@
      null
     ],
     [
-     2576032000.0,
-     2659687000.0,
-     2740696000.0,
-     2774064000.0,
-     null
-    ],
-    [
      2559905000.0,
      2623248000.0,
      2711030000.0,
@@ -954,13 +947,6 @@
      7046150000.0,
      6984978000.0,
      null
-    ],
-    [
-     4832487000.0,
-     5546749000.0,
-     7046150000.0,
-     6984978000.0,
-     null
     ]
    ],
    "index": [
@@ -972,7 +958,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +993,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,13 +1063,6 @@
      null
     ],
     [
-     2576032000.0,
-     2659687000.0,
-     2740696000.0,
-     2774064000.0,
-     null
-    ],
-    [
      2559905000.0,
      2623248000.0,
      2711030000.0,
@@ -1336,13 +1313,6 @@
      7046150000.0,
      6984978000.0,
      null
-    ],
-    [
-     4832487000.0,
-     5546749000.0,
-     7046150000.0,
-     6984978000.0,
-     null
     ]
    ],
    "index": [
@@ -1354,7 +1324,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:47:12Z",
+ "fetched_at": "2026-12-10T03:38:28Z",
  "key": "statements|yahoo|MARATHON|annual|v1",
  "version": "v1"
 }

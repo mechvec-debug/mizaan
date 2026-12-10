@@ -680,12 +680,6 @@
      18308500000.0
     ],
     [
-     2218300000.0,
-     2099100000.0,
-     1743200000.0,
-     1741100000.0
-    ],
-    [
      1447700000.0,
      1308500000.0,
      1153000000.0,
@@ -912,12 +906,6 @@
      30513100000.0,
      27718800000.0,
      24891600000.0
-    ],
-    [
-     32770200000.0,
-     30513100000.0,
-     27718800000.0,
-     24891600000.0
     ]
    ],
    "index": [
@@ -929,7 +917,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -967,7 +954,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1029,12 +1015,6 @@
      18308500000.0
     ],
     [
-     2218300000.0,
-     2099100000.0,
-     1743200000.0,
-     1741100000.0
-    ],
-    [
      1447700000.0,
      1308500000.0,
      1153000000.0,
@@ -1261,12 +1241,6 @@
      30513100000.0,
      27718800000.0,
      24891600000.0
-    ],
-    [
-     32770200000.0,
-     30513100000.0,
-     27718800000.0,
-     24891600000.0
     ]
    ],
    "index": [
@@ -1278,7 +1252,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1316,12 +1289,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:06:44Z",
+ "fetched_at": "2026-12-10T03:58:00Z",
  "key": "statements|yahoo|ORIENTELEC|annual|v1",
  "version": "v1"
 }

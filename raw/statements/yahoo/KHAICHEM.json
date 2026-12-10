@@ -689,13 +689,6 @@
      null
     ],
     [
-     1086770000.0,
-     221104000.0,
-     -319300000.0,
-     766999000.0,
-     null
-    ],
-    [
      988009000.0,
      115010000.0,
      -434480000.0,
@@ -967,13 +960,6 @@
      5346994000.0,
      8864836000.0,
      null
-    ],
-    [
-     10007977000.0,
-     7193017000.0,
-     5346994000.0,
-     8864836000.0,
-     null
     ]
    ],
    "index": [
@@ -985,7 +971,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     1086770000.0,
-     221104000.0,
-     -319300000.0,
-     766999000.0,
-     null
-    ],
-    [
      988009000.0,
      115010000.0,
      -434480000.0,
@@ -1373,13 +1350,6 @@
      5346994000.0,
      8864836000.0,
      null
-    ],
-    [
-     10007977000.0,
-     7193017000.0,
-     5346994000.0,
-     8864836000.0,
-     null
     ]
    ],
    "index": [
@@ -1391,7 +1361,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:33:02Z",
+ "fetched_at": "2026-12-10T03:24:18Z",
  "key": "statements|yahoo|KHAICHEM|annual|v1",
  "version": "v1"
 }

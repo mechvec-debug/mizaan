@@ -609,13 +609,6 @@
      null
     ],
     [
-     265442000.0,
-     215470000.0,
-     205895000.0,
-     165135000.0,
-     null
-    ],
-    [
      177320000.0,
      136799000.0,
      135888000.0,
@@ -866,13 +859,6 @@
      7821249000.0,
      6455966000.0,
      null
-    ],
-    [
-     8807207000.0,
-     8005283000.0,
-     7821249000.0,
-     6455966000.0,
-     null
     ]
    ],
    "index": [
@@ -884,7 +870,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -920,7 +905,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -991,13 +975,6 @@
      null
     ],
     [
-     265442000.0,
-     215470000.0,
-     205895000.0,
-     165135000.0,
-     null
-    ],
-    [
      177320000.0,
      136799000.0,
      135888000.0,
@@ -1248,13 +1225,6 @@
      7821249000.0,
      6455966000.0,
      null
-    ],
-    [
-     8807207000.0,
-     8005283000.0,
-     7821249000.0,
-     6455966000.0,
-     null
     ]
    ],
    "index": [
@@ -1266,7 +1236,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1302,12 +1271,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:44:18Z",
+ "fetched_at": "2026-12-10T03:35:34Z",
  "key": "statements|yahoo|MAHASTEEL|annual|v1",
  "version": "v1"
 }

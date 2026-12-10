@@ -737,13 +737,6 @@
      null
     ],
     [
-     3295082000.0,
-     4386446000.0,
-     1963143000.0,
-     804638000.0,
-     null
-    ],
-    [
      3051213000.0,
      4232309000.0,
      1866129000.0,
@@ -1015,13 +1008,6 @@
      4398520000.0,
      2188462000.0,
      null
-    ],
-    [
-     6876900000.0,
-     9736416000.0,
-     4398520000.0,
-     2188462000.0,
-     null
     ]
    ],
    "index": [
@@ -1033,7 +1019,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1072,7 +1057,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1143,13 +1127,6 @@
      null
     ],
     [
-     3295082000.0,
-     4386446000.0,
-     1963143000.0,
-     804638000.0,
-     null
-    ],
-    [
      3051213000.0,
      4232309000.0,
      1866129000.0,
@@ -1421,13 +1398,6 @@
      4398520000.0,
      2188462000.0,
      null
-    ],
-    [
-     6876900000.0,
-     9736416000.0,
-     4398520000.0,
-     2188462000.0,
-     null
     ]
    ],
    "index": [
@@ -1439,7 +1409,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1478,12 +1447,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:16:00Z",
+ "fetched_at": "2026-12-10T05:07:22Z",
  "key": "statements|yahoo|ZENTEC|annual|v1",
  "version": "v1"
 }

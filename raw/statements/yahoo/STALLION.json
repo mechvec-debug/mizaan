@@ -609,13 +609,6 @@
      null
     ],
     [
-     608109000.0,
-     485048000.0,
-     261417000.0,
-     154943000.0,
-     null
-    ],
-    [
      593322000.0,
      473388000.0,
      250311000.0,
@@ -873,13 +866,6 @@
      2331630000.0,
      2253814000.0,
      null
-    ],
-    [
-     4306153000.0,
-     3773651000.0,
-     2331630000.0,
-     2253814000.0,
-     null
     ]
    ],
    "index": [
@@ -891,7 +877,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -928,7 +913,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -999,13 +983,6 @@
      null
     ],
     [
-     608109000.0,
-     485048000.0,
-     261417000.0,
-     154943000.0,
-     null
-    ],
-    [
      593322000.0,
      473388000.0,
      250311000.0,
@@ -1263,13 +1240,6 @@
      2331630000.0,
      2253814000.0,
      null
-    ],
-    [
-     4306153000.0,
-     3773651000.0,
-     2331630000.0,
-     2253814000.0,
-     null
     ]
    ],
    "index": [
@@ -1281,7 +1251,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1318,12 +1287,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:45:50Z",
+ "fetched_at": "2026-12-10T04:37:06Z",
  "key": "statements|yahoo|STALLION|annual|v1",
  "version": "v1"
 }

@@ -617,12 +617,6 @@
      56146000000.0
     ],
     [
-     34052500000.0,
-     32009300000.0,
-     25168000000.0,
-     14872800000.0
-    ],
-    [
      33085800000.0,
      30857300000.0,
      24336700000.0,
@@ -843,12 +837,6 @@
      111960400000.0,
      90680100000.0,
      75840300000.0
-    ],
-    [
-     129730700000.0,
-     111960400000.0,
-     90680100000.0,
-     75840300000.0
     ]
    ],
    "index": [
@@ -860,7 +848,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -897,7 +884,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -959,12 +945,6 @@
      56146000000.0
     ],
     [
-     34052500000.0,
-     32009300000.0,
-     25168000000.0,
-     14872800000.0
-    ],
-    [
      33085800000.0,
      30857300000.0,
      24336700000.0,
@@ -1185,12 +1165,6 @@
      111960400000.0,
      90680100000.0,
      75840300000.0
-    ],
-    [
-     129730700000.0,
-     111960400000.0,
-     90680100000.0,
-     75840300000.0
     ]
    ],
    "index": [
@@ -1202,7 +1176,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1239,12 +1212,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:49:02Z",
+ "fetched_at": "2026-12-10T03:40:18Z",
  "key": "statements|yahoo|MAZDOCK|annual|v1",
  "version": "v1"
 }

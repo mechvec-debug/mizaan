@@ -713,13 +713,6 @@
      null
     ],
     [
-     2127760000.0,
-     1886370000.0,
-     1692220000.0,
-     1591830000.0,
-     null
-    ],
-    [
      1649160000.0,
      1453410000.0,
      1314680000.0,
@@ -977,13 +970,6 @@
      10314580000.0,
      10274090000.0,
      null
-    ],
-    [
-     14956450000.0,
-     13213740000.0,
-     10314580000.0,
-     10274090000.0,
-     null
     ]
    ],
    "index": [
@@ -995,7 +981,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     2127760000.0,
-     1886370000.0,
-     1692220000.0,
-     1591830000.0,
-     null
-    ],
-    [
      1649160000.0,
      1453410000.0,
      1314680000.0,
@@ -1367,13 +1344,6 @@
      10314580000.0,
      10274090000.0,
      null
-    ],
-    [
-     14956450000.0,
-     13213740000.0,
-     10314580000.0,
-     10274090000.0,
-     null
     ]
    ],
    "index": [
@@ -1385,7 +1355,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:44:00Z",
+ "fetched_at": "2026-12-10T04:35:16Z",
  "key": "statements|yahoo|SPAL|annual|v1",
  "version": "v1"
 }

@@ -713,13 +713,6 @@
      null
     ],
     [
-     7231489000.0,
-     5319798000.0,
-     3697932000.0,
-     2446087000.0,
-     null
-    ],
-    [
      6742899000.0,
      5015203000.0,
      3517292000.0,
@@ -963,13 +956,6 @@
      14832966000.0,
      9569427000.0,
      null
-    ],
-    [
-     25116000000.0,
-     20599742000.0,
-     14832966000.0,
-     9569427000.0,
-     null
     ]
    ],
    "index": [
@@ -981,7 +967,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     7231489000.0,
-     5319798000.0,
-     3697932000.0,
-     2446087000.0,
-     null
-    ],
-    [
      6742899000.0,
      5015203000.0,
      3517292000.0,
@@ -1337,13 +1314,6 @@
      14832966000.0,
      9569427000.0,
      null
-    ],
-    [
-     25116000000.0,
-     20599742000.0,
-     14832966000.0,
-     9569427000.0,
-     null
     ]
    ],
    "index": [
@@ -1355,7 +1325,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:07:06Z",
+ "fetched_at": "2026-12-10T01:58:16Z",
  "key": "statements|yahoo|ANANTRAJ|annual|v1",
  "version": "v1"
 }

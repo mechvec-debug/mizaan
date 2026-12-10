@@ -752,12 +752,6 @@
      68163200000.0
     ],
     [
-     37633800000.0,
-     32235000000.0,
-     27508400000.0,
-     20406200000.0
-    ],
-    [
      33743900000.0,
      28730500000.0,
      24305400000.0,
@@ -984,12 +978,6 @@
      130927600000.0,
      123370700000.0,
      117516200000.0
-    ],
-    [
-     145512600000.0,
-     130927600000.0,
-     123370700000.0,
-     117516200000.0
     ]
    ],
    "index": [
@@ -1001,7 +989,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1039,7 +1026,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1101,12 +1087,6 @@
      68163200000.0
     ],
     [
-     37633800000.0,
-     32235000000.0,
-     27508400000.0,
-     20406200000.0
-    ],
-    [
      33743900000.0,
      28730500000.0,
      24305400000.0,
@@ -1333,12 +1313,6 @@
      130927600000.0,
      123370700000.0,
      117516200000.0
-    ],
-    [
-     145512600000.0,
-     130927600000.0,
-     123370700000.0,
-     117516200000.0
     ]
    ],
    "index": [
@@ -1350,7 +1324,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1388,12 +1361,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:11:28Z",
+ "fetched_at": "2026-12-10T04:02:44Z",
  "key": "statements|yahoo|PIDILITIND|annual|v1",
  "version": "v1"
 }

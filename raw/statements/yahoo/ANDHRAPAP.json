@@ -696,12 +696,6 @@
      10515877000.0
     ],
     [
-     1498263000.0,
-     2205964000.0,
-     5253940000.0,
-     7708760000.0
-    ],
-    [
      425158000.0,
      1322760000.0,
      4595218000.0,
@@ -934,12 +928,6 @@
      15222685000.0,
      17832579000.0,
      20830562000.0
-    ],
-    [
-     16929832000.0,
-     15222685000.0,
-     17832579000.0,
-     20830562000.0
     ]
    ],
    "index": [
@@ -951,7 +939,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -990,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1052,12 +1038,6 @@
      10515877000.0
     ],
     [
-     1498263000.0,
-     2205964000.0,
-     5253940000.0,
-     7708760000.0
-    ],
-    [
      425158000.0,
      1322760000.0,
      4595218000.0,
@@ -1290,12 +1270,6 @@
      15222685000.0,
      17832579000.0,
      20830562000.0
-    ],
-    [
-     16929832000.0,
-     15222685000.0,
-     17832579000.0,
-     20830562000.0
     ]
    ],
    "index": [
@@ -1307,7 +1281,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1346,12 +1319,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:07:16Z",
+ "fetched_at": "2026-12-10T01:58:26Z",
  "key": "statements|yahoo|ANDHRAPAP|annual|v1",
  "version": "v1"
 }

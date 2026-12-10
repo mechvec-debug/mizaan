@@ -713,13 +713,6 @@
      null
     ],
     [
-     518748000.0,
-     471877000.0,
-     365927000.0,
-     289737000.0,
-     null
-    ],
-    [
      486548000.0,
      441650000.0,
      346635000.0,
@@ -991,13 +984,6 @@
      2579370000.0,
      2301084000.0,
      null
-    ],
-    [
-     3857669000.0,
-     3506467000.0,
-     2579370000.0,
-     2301084000.0,
-     null
     ]
    ],
    "index": [
@@ -1009,7 +995,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     518748000.0,
-     471877000.0,
-     365927000.0,
-     289737000.0,
-     null
-    ],
-    [
      486548000.0,
      441650000.0,
      346635000.0,
@@ -1397,13 +1374,6 @@
      2579370000.0,
      2301084000.0,
      null
-    ],
-    [
-     3857669000.0,
-     3506467000.0,
-     2579370000.0,
-     2301084000.0,
-     null
     ]
    ],
    "index": [
@@ -1415,7 +1385,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:16:52Z",
+ "fetched_at": "2026-12-10T04:08:08Z",
  "key": "statements|yahoo|PROSTARM|annual|v1",
  "version": "v1"
 }

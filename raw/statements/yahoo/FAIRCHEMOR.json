@@ -640,12 +640,6 @@
      5330326000.0
     ],
     [
-     220398000.0,
-     441209000.0,
-     681137000.0,
-     730068000.0
-    ],
-    [
      110166000.0,
      335867000.0,
      588353000.0,
@@ -860,12 +854,6 @@
      5362926000.0,
      6183073000.0,
      6463380000.0
-    ],
-    [
-     4587277000.0,
-     5362926000.0,
-     6183073000.0,
-     6463380000.0
     ]
    ],
    "index": [
@@ -877,7 +865,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -913,7 +900,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -975,12 +961,6 @@
      5330326000.0
     ],
     [
-     220398000.0,
-     441209000.0,
-     681137000.0,
-     730068000.0
-    ],
-    [
      110166000.0,
      335867000.0,
      588353000.0,
@@ -1195,12 +1175,6 @@
      5362926000.0,
      6183073000.0,
      6463380000.0
-    ],
-    [
-     4587277000.0,
-     5362926000.0,
-     6183073000.0,
-     6463380000.0
     ]
    ],
    "index": [
@@ -1212,7 +1186,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1248,12 +1221,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:52:12Z",
+ "fetched_at": "2026-12-10T02:43:22Z",
  "key": "statements|yahoo|FAIRCHEMOR|annual|v1",
  "version": "v1"
 }

@@ -672,12 +672,6 @@
      6367510000.0
     ],
     [
-     795373000.0,
-     255555000.0,
-     519518000.0,
-     301433000.0
-    ],
-    [
      687380000.0,
      194462000.0,
      449928000.0,
@@ -892,12 +886,6 @@
      6338891000.0,
      6807519000.0,
      7421231000.0
-    ],
-    [
-     11308142000.0,
-     6338891000.0,
-     6807519000.0,
-     7421231000.0
     ]
    ],
    "index": [
@@ -909,7 +897,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -945,7 +932,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1007,12 +993,6 @@
      6367510000.0
     ],
     [
-     795373000.0,
-     255555000.0,
-     519518000.0,
-     301433000.0
-    ],
-    [
      687380000.0,
      194462000.0,
      449928000.0,
@@ -1227,12 +1207,6 @@
      6338891000.0,
      6807519000.0,
      7421231000.0
-    ],
-    [
-     11308142000.0,
-     6338891000.0,
-     6807519000.0,
-     7421231000.0
     ]
    ],
    "index": [
@@ -1244,7 +1218,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1280,12 +1253,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:45:38Z",
+ "fetched_at": "2026-12-10T03:36:54Z",
  "key": "statements|yahoo|MANAKSTEEL|annual|v1",
  "version": "v1"
 }

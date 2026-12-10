@@ -681,13 +681,6 @@
      null
     ],
     [
-     415101000.0,
-     356322000.0,
-     490062000.0,
-     612075000.0,
-     null
-    ],
-    [
      406531000.0,
      347813000.0,
      476784000.0,
@@ -931,13 +924,6 @@
      1127023000.0,
      1265199000.0,
      null
-    ],
-    [
-     1638152000.0,
-     1329682000.0,
-     1127023000.0,
-     1265199000.0,
-     null
     ]
    ],
    "index": [
@@ -949,7 +935,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     415101000.0,
-     356322000.0,
-     490062000.0,
-     612075000.0,
-     null
-    ],
-    [
      406531000.0,
      347813000.0,
      476784000.0,
@@ -1305,13 +1282,6 @@
      1127023000.0,
      1265199000.0,
      null
-    ],
-    [
-     1638152000.0,
-     1329682000.0,
-     1127023000.0,
-     1265199000.0,
-     null
     ]
    ],
    "index": [
@@ -1323,7 +1293,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1358,12 +1327,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:46:04Z",
+ "fetched_at": "2026-12-10T02:37:14Z",
  "key": "statements|yahoo|ELDEHSG|annual|v1",
  "version": "v1"
 }

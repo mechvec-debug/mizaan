@@ -681,13 +681,6 @@
      null
     ],
     [
-     1606540000.0,
-     1139121000.0,
-     832474000.0,
-     1828579000.0,
-     null
-    ],
-    [
      1103029000.0,
      662948000.0,
      374215000.0,
@@ -959,13 +952,6 @@
      14642180000.0,
      17637633000.0,
      null
-    ],
-    [
-     14035803000.0,
-     15248847000.0,
-     14642180000.0,
-     17637633000.0,
-     null
     ]
    ],
    "index": [
@@ -977,7 +963,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     1606540000.0,
-     1139121000.0,
-     832474000.0,
-     1828579000.0,
-     null
-    ],
-    [
      1103029000.0,
      662948000.0,
      374215000.0,
@@ -1365,13 +1342,6 @@
      14642180000.0,
      17637633000.0,
      null
-    ],
-    [
-     14035803000.0,
-     15248847000.0,
-     14642180000.0,
-     17637633000.0,
-     null
     ]
    ],
    "index": [
@@ -1383,7 +1353,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:55:44Z",
+ "fetched_at": "2026-12-10T03:47:00Z",
  "key": "statements|yahoo|NAHARINDUS|annual|v1",
  "version": "v1"
 }

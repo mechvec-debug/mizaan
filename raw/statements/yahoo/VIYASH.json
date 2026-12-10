@@ -744,12 +744,6 @@
      8985120000.0
     ],
     [
-     6464290000.0,
-     3312280000.0,
-     533170000.0,
-     -522460000.0
-    ],
-    [
      4127850000.0,
      925160000.0,
      -82230000.0,
@@ -988,12 +982,6 @@
      29633990000.0,
      13663000000.0,
      14182750000.0
-    ],
-    [
-     33569610000.0,
-     29633990000.0,
-     13663000000.0,
-     14182750000.0
     ]
    ],
    "index": [
@@ -1005,7 +993,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1045,7 +1032,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1107,12 +1093,6 @@
      8985120000.0
     ],
     [
-     6464290000.0,
-     3312280000.0,
-     533170000.0,
-     -522460000.0
-    ],
-    [
      4127850000.0,
      925160000.0,
      -82230000.0,
@@ -1351,12 +1331,6 @@
      29633990000.0,
      13663000000.0,
      14182750000.0
-    ],
-    [
-     33569610000.0,
-     29633990000.0,
-     13663000000.0,
-     14182750000.0
     ]
    ],
    "index": [
@@ -1368,7 +1342,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1408,12 +1381,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:09:44Z",
+ "fetched_at": "2026-12-10T05:01:06Z",
  "key": "statements|yahoo|VIYASH|annual|v1",
  "version": "v1"
 }

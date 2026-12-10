@@ -672,12 +672,6 @@
      247187000.0
     ],
     [
-     357402000.0,
-     242467000.0,
-     235646000.0,
-     206077000.0
-    ],
-    [
      129118000.0,
      79108000.0,
      101204000.0,
@@ -904,12 +898,6 @@
      952499000.0,
      787759000.0,
      654048000.0
-    ],
-    [
-     1329021000.0,
-     952499000.0,
-     787759000.0,
-     654048000.0
     ]
    ],
    "index": [
@@ -921,7 +909,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -959,7 +946,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1021,12 +1007,6 @@
      247187000.0
     ],
     [
-     357402000.0,
-     242467000.0,
-     235646000.0,
-     206077000.0
-    ],
-    [
      129118000.0,
      79108000.0,
      101204000.0,
@@ -1253,12 +1233,6 @@
      952499000.0,
      787759000.0,
      654048000.0
-    ],
-    [
-     1329021000.0,
-     952499000.0,
-     787759000.0,
-     654048000.0
     ]
    ],
    "index": [
@@ -1270,7 +1244,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1308,12 +1281,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:42:30Z",
+ "fetched_at": "2026-12-10T04:33:46Z",
  "key": "statements|yahoo|SOFTTECH|annual|v1",
  "version": "v1"
 }

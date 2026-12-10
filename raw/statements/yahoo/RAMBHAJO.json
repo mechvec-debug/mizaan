@@ -519,12 +519,6 @@
      335496000.0
     ],
     [
-     489912000.0,
-     370291000.0,
-     189230000.0,
-     127736000.0
-    ],
-    [
      478274000.0,
      364016000.0,
      185488000.0,
@@ -745,12 +739,6 @@
      1249373000.0,
      694426000.0,
      466041000.0
-    ],
-    [
-     1670156000.0,
-     1249373000.0,
-     694426000.0,
-     466041000.0
     ]
    ],
    "index": [
@@ -762,7 +750,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -799,7 +786,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -861,12 +847,6 @@
      335496000.0
     ],
     [
-     489912000.0,
-     370291000.0,
-     189230000.0,
-     127736000.0
-    ],
-    [
      478274000.0,
      364016000.0,
      185488000.0,
@@ -1087,12 +1067,6 @@
      1249373000.0,
      694426000.0,
      466041000.0
-    ],
-    [
-     1670156000.0,
-     1249373000.0,
-     694426000.0,
-     466041000.0
     ]
    ],
    "index": [
@@ -1104,7 +1078,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1141,12 +1114,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:21:14Z",
+ "fetched_at": "2026-12-10T05:12:30Z",
  "key": "statements|yahoo|RAMBHAJO|annual|v1",
  "version": "v1"
 }

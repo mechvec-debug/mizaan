@@ -696,12 +696,6 @@
      18940633000.0
     ],
     [
-     2878961000.0,
-     1690374000.0,
-     1714200000.0,
-     1753728000.0
-    ],
-    [
      1931927000.0,
      849120000.0,
      870893000.0,
@@ -928,12 +922,6 @@
      21044807000.0,
      21118579000.0,
      21461463000.0
-    ],
-    [
-     22338275000.0,
-     21044807000.0,
-     21118579000.0,
-     21461463000.0
     ]
    ],
    "index": [
@@ -945,7 +933,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -983,7 +970,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1045,12 +1031,6 @@
      18940633000.0
     ],
     [
-     2878961000.0,
-     1690374000.0,
-     1714200000.0,
-     1753728000.0
-    ],
-    [
      1931927000.0,
      849120000.0,
      870893000.0,
@@ -1277,12 +1257,6 @@
      21044807000.0,
      21118579000.0,
      21461463000.0
-    ],
-    [
-     22338275000.0,
-     21044807000.0,
-     21118579000.0,
-     21461463000.0
     ]
    ],
    "index": [
@@ -1294,7 +1268,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1332,12 +1305,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:25:08Z",
+ "fetched_at": "2026-12-10T03:16:24Z",
  "key": "statements|yahoo|JAYBARMARU|annual|v1",
  "version": "v1"
 }

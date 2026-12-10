@@ -729,13 +729,6 @@
      null
     ],
     [
-     677940000.0,
-     788480000.0,
-     323460000.0,
-     362610000.0,
-     null
-    ],
-    [
      583500000.0,
      707170000.0,
      306830000.0,
@@ -993,13 +986,6 @@
      2087020000.0,
      2367140000.0,
      null
-    ],
-    [
-     2872250000.0,
-     2687160000.0,
-     2087020000.0,
-     2367140000.0,
-     null
     ]
    ],
    "index": [
@@ -1011,7 +997,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     677940000.0,
-     788480000.0,
-     323460000.0,
-     362610000.0,
-     null
-    ],
-    [
      583500000.0,
      707170000.0,
      306830000.0,
@@ -1383,13 +1360,6 @@
      2087020000.0,
      2367140000.0,
      null
-    ],
-    [
-     2872250000.0,
-     2687160000.0,
-     2087020000.0,
-     2367140000.0,
-     null
     ]
    ],
    "index": [
@@ -1401,7 +1371,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:23:48Z",
+ "fetched_at": "2026-12-10T03:15:04Z",
  "key": "statements|yahoo|JAGSNPHARM|annual|v1",
  "version": "v1"
 }

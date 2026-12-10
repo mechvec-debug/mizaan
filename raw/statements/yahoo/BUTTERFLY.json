@@ -704,12 +704,6 @@
      6681067000.0
     ],
     [
-     869566000.0,
-     720372000.0,
-     294927000.0,
-     1029035000.0
-    ],
-    [
      630068000.0,
      489429000.0,
      114300000.0,
@@ -936,12 +930,6 @@
      8535100000.0,
      9194555000.0,
      10419105000.0
-    ],
-    [
-     9312206000.0,
-     8535100000.0,
-     9194555000.0,
-     10419105000.0
     ]
    ],
    "index": [
@@ -953,7 +941,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -991,7 +978,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1053,12 +1039,6 @@
      6681067000.0
     ],
     [
-     869566000.0,
-     720372000.0,
-     294927000.0,
-     1029035000.0
-    ],
-    [
      630068000.0,
      489429000.0,
      114300000.0,
@@ -1285,12 +1265,6 @@
      8535100000.0,
      9194555000.0,
      10419105000.0
-    ],
-    [
-     9312206000.0,
-     8535100000.0,
-     9194555000.0,
-     10419105000.0
     ]
    ],
    "index": [
@@ -1302,7 +1276,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1340,12 +1313,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:28:28Z",
+ "fetched_at": "2026-12-10T02:19:38Z",
  "key": "statements|yahoo|BUTTERFLY|annual|v1",
  "version": "v1"
 }

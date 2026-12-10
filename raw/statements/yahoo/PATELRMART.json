@@ -589,12 +589,6 @@
      8688894000.0
     ],
     [
-     831253000.0,
-     620593000.0,
-     555389000.0,
-     431251000.0
-    ],
-    [
      647661000.0,
      503343000.0,
      454993000.0,
@@ -809,12 +803,6 @@
      8132193000.0,
      8034470000.0,
      10081880000.0
-    ],
-    [
-     10368434000.0,
-     8132193000.0,
-     8034470000.0,
-     10081880000.0
     ]
    ],
    "index": [
@@ -826,7 +814,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -862,7 +849,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -924,12 +910,6 @@
      8688894000.0
     ],
     [
-     831253000.0,
-     620593000.0,
-     555389000.0,
-     431251000.0
-    ],
-    [
      647661000.0,
      503343000.0,
      454993000.0,
@@ -1144,12 +1124,6 @@
      8132193000.0,
      8034470000.0,
      10081880000.0
-    ],
-    [
-     10368434000.0,
-     8132193000.0,
-     8034470000.0,
-     10081880000.0
     ]
    ],
    "index": [
@@ -1161,7 +1135,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1197,12 +1170,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:09:24Z",
+ "fetched_at": "2026-12-10T04:00:40Z",
  "key": "statements|yahoo|PATELRMART|annual|v1",
  "version": "v1"
 }

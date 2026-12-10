@@ -664,12 +664,6 @@
      10663280000.0
     ],
     [
-     4218260000.0,
-     3876910000.0,
-     3353170000.0,
-     2966560000.0
-    ],
-    [
      3634900000.0,
      3333670000.0,
      2856390000.0,
@@ -866,12 +860,6 @@
      25200560000.0,
      22316990000.0,
      18082700000.0
-    ],
-    [
-     26796310000.0,
-     25200560000.0,
-     22316990000.0,
-     18082700000.0
     ]
    ],
    "index": [
@@ -883,7 +871,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -916,7 +903,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -978,12 +964,6 @@
      10663280000.0
     ],
     [
-     4218260000.0,
-     3876910000.0,
-     3353170000.0,
-     2966560000.0
-    ],
-    [
      3634900000.0,
      3333670000.0,
      2856390000.0,
@@ -1180,12 +1160,6 @@
      25200560000.0,
      22316990000.0,
      18082700000.0
-    ],
-    [
-     26796310000.0,
-     25200560000.0,
-     22316990000.0,
-     18082700000.0
     ]
    ],
    "index": [
@@ -1197,7 +1171,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1230,12 +1203,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:38:14Z",
+ "fetched_at": "2026-12-10T03:29:30Z",
  "key": "statements|yahoo|KSB|annual|v1",
  "version": "v1"
 }

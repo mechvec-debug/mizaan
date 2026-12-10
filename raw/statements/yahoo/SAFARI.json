@@ -721,13 +721,6 @@
      null
     ],
     [
-     2954900000.0,
-     2534100000.0,
-     2909300000.0,
-     2063200000.0,
-     null
-    ],
-    [
      2248700000.0,
      1943500000.0,
      2391400000.0,
@@ -985,13 +978,6 @@
      15469900000.0,
      12084300000.0,
      null
-    ],
-    [
-     20400400000.0,
-     17678300000.0,
-     15469900000.0,
-     12084300000.0,
-     null
     ]
    ],
    "index": [
@@ -1003,7 +989,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     2954900000.0,
-     2534100000.0,
-     2909300000.0,
-     2063200000.0,
-     null
-    ],
-    [
      2248700000.0,
      1943500000.0,
      2391400000.0,
@@ -1375,13 +1352,6 @@
      15469900000.0,
      12084300000.0,
      null
-    ],
-    [
-     20400400000.0,
-     17678300000.0,
-     15469900000.0,
-     12084300000.0,
-     null
     ]
    ],
    "index": [
@@ -1393,7 +1363,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:29:36Z",
+ "fetched_at": "2026-12-10T04:20:52Z",
  "key": "statements|yahoo|SAFARI|annual|v1",
  "version": "v1"
 }

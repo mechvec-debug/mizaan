@@ -753,13 +753,6 @@
      null
     ],
     [
-     83144700000.0,
-     66340700000.0,
-     55486300000.0,
-     41507400000.0,
-     null
-    ],
-    [
      70418300000.0,
      55885100000.0,
      45735100000.0,
@@ -1017,13 +1010,6 @@
      326684600000.0,
      274336800000.0,
      null
-    ],
-    [
-     476516300000.0,
-     368874400000.0,
-     326684600000.0,
-     274336800000.0,
-     null
     ]
    ],
    "index": [
@@ -1035,7 +1021,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1072,7 +1057,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1143,13 +1127,6 @@
      null
     ],
     [
-     83144700000.0,
-     66340700000.0,
-     55486300000.0,
-     41507400000.0,
-     null
-    ],
-    [
      70418300000.0,
      55885100000.0,
      45735100000.0,
@@ -1407,13 +1384,6 @@
      326684600000.0,
      274336800000.0,
      null
-    ],
-    [
-     476516300000.0,
-     368874400000.0,
-     326684600000.0,
-     274336800000.0,
-     null
     ]
    ],
    "index": [
@@ -1425,7 +1395,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:02:06Z",
+ "fetched_at": "2026-12-10T04:53:22Z",
  "key": "statements|yahoo|TVSMOTOR|annual|v1",
  "version": "v1"
 }

@@ -737,13 +737,6 @@
      null
     ],
     [
-     -1039070000.0,
-     -111003000.0,
-     1254799000.0,
-     662472000.0,
-     null
-    ],
-    [
      -2202099000.0,
      -669950000.0,
      1069295000.0,
@@ -1022,13 +1015,6 @@
      10195984000.0,
      7079305000.0,
      null
-    ],
-    [
-     11517253000.0,
-     8676063000.0,
-     10195984000.0,
-     7079305000.0,
-     null
     ]
    ],
    "index": [
@@ -1040,7 +1026,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     -1039070000.0,
-     -111003000.0,
-     1254799000.0,
-     662472000.0,
-     null
-    ],
-    [
      -2202099000.0,
      -669950000.0,
      1069295000.0,
@@ -1436,13 +1413,6 @@
      10195984000.0,
      7079305000.0,
      null
-    ],
-    [
-     11517253000.0,
-     8676063000.0,
-     10195984000.0,
-     7079305000.0,
-     null
     ]
    ],
    "index": [
@@ -1454,7 +1424,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1494,12 +1463,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:51:22Z",
+ "fetched_at": "2026-12-10T02:42:32Z",
  "key": "statements|yahoo|EXICOM|annual|v1",
  "version": "v1"
 }

@@ -768,12 +768,6 @@
      5191739000.0
     ],
     [
-     9532700000.0,
-     5209500000.0,
-     1959222000.0,
-     833674000.0
-    ],
-    [
      8978600000.0,
      4863400000.0,
      1746708000.0,
@@ -1000,12 +994,6 @@
      24001800000.0,
      11872181000.0,
      8049028000.0
-    ],
-    [
-     47004400000.0,
-     24001800000.0,
-     11872181000.0,
-     8049028000.0
     ]
    ],
    "index": [
@@ -1017,7 +1005,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1055,7 +1042,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1117,12 +1103,6 @@
      5191739000.0
     ],
     [
-     9532700000.0,
-     5209500000.0,
-     1959222000.0,
-     833674000.0
-    ],
-    [
      8978600000.0,
      4863400000.0,
      1746708000.0,
@@ -1349,12 +1329,6 @@
      24001800000.0,
      11872181000.0,
      8049028000.0
-    ],
-    [
-     47004400000.0,
-     24001800000.0,
-     11872181000.0,
-     8049028000.0
     ]
    ],
    "index": [
@@ -1366,7 +1340,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1404,12 +1377,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:57:36Z",
+ "fetched_at": "2026-12-10T02:48:46Z",
  "key": "statements|yahoo|GENUSPOWER|annual|v1",
  "version": "v1"
 }

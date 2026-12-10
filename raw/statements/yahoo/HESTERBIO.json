@@ -720,12 +720,6 @@
      858190000.0
     ],
     [
-     1021330000.0,
-     647130000.0,
-     582460000.0,
-     659980000.0
-    ],
-    [
      832520000.0,
      479110000.0,
      410720000.0,
@@ -946,12 +940,6 @@
      3111020000.0,
      3045460000.0,
      2660910000.0
-    ],
-    [
-     3325990000.0,
-     3111020000.0,
-     3045460000.0,
-     2660910000.0
     ]
    ],
    "index": [
@@ -963,7 +951,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +987,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1062,12 +1048,6 @@
      858190000.0
     ],
     [
-     1021330000.0,
-     647130000.0,
-     582460000.0,
-     659980000.0
-    ],
-    [
      832520000.0,
      479110000.0,
      410720000.0,
@@ -1288,12 +1268,6 @@
      3111020000.0,
      3045460000.0,
      2660910000.0
-    ],
-    [
-     3325990000.0,
-     3111020000.0,
-     3045460000.0,
-     2660910000.0
     ]
    ],
    "index": [
@@ -1305,7 +1279,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1342,12 +1315,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:09:28Z",
+ "fetched_at": "2026-12-10T03:00:38Z",
  "key": "statements|yahoo|HESTERBIO|annual|v1",
  "version": "v1"
 }

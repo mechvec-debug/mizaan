@@ -697,13 +697,6 @@
      null
     ],
     [
-     11473340000.0,
-     10778250000.0,
-     9138940000.0,
-     7022460000.0,
-     null
-    ],
-    [
      8595970000.0,
      8234290000.0,
      6936700000.0,
@@ -968,13 +961,6 @@
      30819490000.0,
      25679140000.0,
      null
-    ],
-    [
-     43083730000.0,
-     34127420000.0,
-     30819490000.0,
-     25679140000.0,
-     null
     ]
    ],
    "index": [
@@ -986,7 +972,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     11473340000.0,
-     10778250000.0,
-     9138940000.0,
-     7022460000.0,
-     null
-    ],
-    [
      8595970000.0,
      8234290000.0,
      6936700000.0,
@@ -1366,13 +1343,6 @@
      30819490000.0,
      25679140000.0,
      null
-    ],
-    [
-     43083730000.0,
-     34127420000.0,
-     30819490000.0,
-     25679140000.0,
-     null
     ]
    ],
    "index": [
@@ -1384,7 +1354,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:43:20Z",
+ "fetched_at": "2026-12-10T04:34:36Z",
  "key": "statements|yahoo|SONACOMS|annual|v1",
  "version": "v1"
 }

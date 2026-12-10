@@ -712,12 +712,6 @@
      22005500000.0
     ],
     [
-     2269900000.0,
-     1818600000.0,
-     5836900000.0,
-     1738800000.0
-    ],
-    [
      1748300000.0,
      1343800000.0,
      5303400000.0,
@@ -956,12 +950,6 @@
      24505300000.0,
      24813200000.0,
      29165000000.0
-    ],
-    [
-     23890400000.0,
-     24505300000.0,
-     24813200000.0,
-     29165000000.0
     ]
    ],
    "index": [
@@ -973,7 +961,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1013,7 +1000,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1075,12 +1061,6 @@
      22005500000.0
     ],
     [
-     2269900000.0,
-     1818600000.0,
-     5836900000.0,
-     1738800000.0
-    ],
-    [
      1748300000.0,
      1343800000.0,
      5303400000.0,
@@ -1319,12 +1299,6 @@
      24505300000.0,
      24813200000.0,
      29165000000.0
-    ],
-    [
-     23890400000.0,
-     24505300000.0,
-     24813200000.0,
-     29165000000.0
     ]
    ],
    "index": [
@@ -1336,7 +1310,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1376,12 +1349,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:14:00Z",
+ "fetched_at": "2026-12-10T03:05:16Z",
  "key": "statements|yahoo|HUHTAMAKI|annual|v1",
  "version": "v1"
 }

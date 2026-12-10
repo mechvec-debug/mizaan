@@ -729,13 +729,6 @@
      null
     ],
     [
-     1149120000.0,
-     1469540000.0,
-     2307740000.0,
-     1405430000.0,
-     null
-    ],
-    [
      475750000.0,
      834880000.0,
      1757010000.0,
@@ -993,13 +986,6 @@
      10837720000.0,
      11403170000.0,
      null
-    ],
-    [
-     8885640000.0,
-     9068070000.0,
-     10837720000.0,
-     11403170000.0,
-     null
     ]
    ],
    "index": [
@@ -1011,7 +997,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     1149120000.0,
-     1469540000.0,
-     2307740000.0,
-     1405430000.0,
-     null
-    ],
-    [
      475750000.0,
      834880000.0,
      1757010000.0,
@@ -1383,13 +1360,6 @@
      10837720000.0,
      11403170000.0,
      null
-    ],
-    [
-     8885640000.0,
-     9068070000.0,
-     10837720000.0,
-     11403170000.0,
-     null
     ]
    ],
    "index": [
@@ -1401,7 +1371,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:12:22Z",
+ "fetched_at": "2026-12-10T03:03:38Z",
  "key": "statements|yahoo|HITECHGEAR|annual|v1",
  "version": "v1"
 }

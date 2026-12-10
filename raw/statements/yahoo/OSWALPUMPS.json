@@ -713,13 +713,6 @@
      null
     ],
     [
-     5329440000.0,
-     4208140000.0,
-     1519040000.0,
-     599390000.0,
-     null
-    ],
-    [
      5164890000.0,
      4080230000.0,
      1433070000.0,
@@ -984,13 +977,6 @@
      7448600000.0,
      3698270000.0,
      null
-    ],
-    [
-     20412790000.0,
-     14093370000.0,
-     7448600000.0,
-     3698270000.0,
-     null
     ]
    ],
    "index": [
@@ -1002,7 +988,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     5329440000.0,
-     4208140000.0,
-     1519040000.0,
-     599390000.0,
-     null
-    ],
-    [
      5164890000.0,
      4080230000.0,
      1433070000.0,
@@ -1382,13 +1359,6 @@
      7448600000.0,
      3698270000.0,
      null
-    ],
-    [
-     20412790000.0,
-     14093370000.0,
-     7448600000.0,
-     3698270000.0,
-     null
     ]
    ],
    "index": [
@@ -1400,7 +1370,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:07:14Z",
+ "fetched_at": "2026-12-10T03:58:30Z",
  "key": "statements|yahoo|OSWALPUMPS|annual|v1",
  "version": "v1"
 }

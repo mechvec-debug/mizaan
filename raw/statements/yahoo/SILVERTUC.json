@@ -697,13 +697,6 @@
      null
     ],
     [
-     617105000.0,
-     399530000.0,
-     275660000.0,
-     190855000.0,
-     null
-    ],
-    [
      531528000.0,
      329027000.0,
      225965000.0,
@@ -954,13 +947,6 @@
      2243029000.0,
      1637830000.0,
      null
-    ],
-    [
-     3419935000.0,
-     2883801000.0,
-     2243029000.0,
-     1637830000.0,
-     null
     ]
    ],
    "index": [
@@ -972,7 +958,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +993,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,13 +1063,6 @@
      null
     ],
     [
-     617105000.0,
-     399530000.0,
-     275660000.0,
-     190855000.0,
-     null
-    ],
-    [
      531528000.0,
      329027000.0,
      225965000.0,
@@ -1336,13 +1313,6 @@
      2243029000.0,
      1637830000.0,
      null
-    ],
-    [
-     3419935000.0,
-     2883801000.0,
-     2243029000.0,
-     1637830000.0,
-     null
     ]
    ],
    "index": [
@@ -1354,7 +1324,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:39:56Z",
+ "fetched_at": "2026-12-10T04:31:12Z",
  "key": "statements|yahoo|SILVERTUC|annual|v1",
  "version": "v1"
 }

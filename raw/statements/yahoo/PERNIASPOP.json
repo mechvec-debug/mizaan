@@ -540,12 +540,6 @@
      2147540000.0
     ],
     [
-     -951020000.0,
-     -854950000.0,
-     285230000.0,
-     118950000.0
-    ],
-    [
      -1958510000.0,
      -1388470000.0,
      -100580000.0,
@@ -772,12 +766,6 @@
      4899090000.0,
      5043730000.0,
      3691930000.0
-    ],
-    [
-     5578380000.0,
-     4899090000.0,
-     5043730000.0,
-     3691930000.0
     ]
    ],
    "index": [
@@ -789,7 +777,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -827,7 +814,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -889,12 +875,6 @@
      2147540000.0
     ],
     [
-     -951020000.0,
-     -854950000.0,
-     285230000.0,
-     118950000.0
-    ],
-    [
      -1958510000.0,
      -1388470000.0,
      -100580000.0,
@@ -1121,12 +1101,6 @@
      4899090000.0,
      5043730000.0,
      3691930000.0
-    ],
-    [
-     5578380000.0,
-     4899090000.0,
-     5043730000.0,
-     3691930000.0
     ]
    ],
    "index": [
@@ -1138,7 +1112,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1176,12 +1149,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:21:03Z",
+ "fetched_at": "2026-12-10T05:12:19Z",
  "key": "statements|yahoo|PERNIASPOP|annual|v1",
  "version": "v1"
 }

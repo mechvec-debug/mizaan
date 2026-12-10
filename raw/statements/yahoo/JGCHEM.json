@@ -689,13 +689,6 @@
      null
     ],
     [
-     977520000.0,
-     959030000.0,
-     509440000.0,
-     846820000.0,
-     null
-    ],
-    [
      925490000.0,
      905220000.0,
      464180000.0,
@@ -967,13 +960,6 @@
      6676710000.0,
      7845520000.0,
      null
-    ],
-    [
-     9647390000.0,
-     8476610000.0,
-     6676710000.0,
-     7845520000.0,
-     null
     ]
    ],
    "index": [
@@ -985,7 +971,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     977520000.0,
-     959030000.0,
-     509440000.0,
-     846820000.0,
-     null
-    ],
-    [
      925490000.0,
      905220000.0,
      464180000.0,
@@ -1373,13 +1350,6 @@
      6676710000.0,
      7845520000.0,
      null
-    ],
-    [
-     9647390000.0,
-     8476610000.0,
-     6676710000.0,
-     7845520000.0,
-     null
     ]
    ],
    "index": [
@@ -1391,7 +1361,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:25:48Z",
+ "fetched_at": "2026-12-10T03:17:04Z",
  "key": "statements|yahoo|JGCHEM|annual|v1",
  "version": "v1"
 }

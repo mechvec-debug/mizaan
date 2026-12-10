@@ -777,13 +777,6 @@
      null
     ],
     [
-     10622200000.0,
-     9719600000.0,
-     9401000000.0,
-     8923100000.0,
-     null
-    ],
-    [
      8262200000.0,
      7480500000.0,
      7267700000.0,
@@ -1041,13 +1034,6 @@
      54931800000.0,
      54901000000.0,
      null
-    ],
-    [
-     61031900000.0,
-     57757900000.0,
-     54931800000.0,
-     54901000000.0,
-     null
     ]
    ],
    "index": [
@@ -1059,7 +1045,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1096,7 +1081,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1167,13 +1151,6 @@
      null
     ],
     [
-     10622200000.0,
-     9719600000.0,
-     9401000000.0,
-     8923100000.0,
-     null
-    ],
-    [
      8262200000.0,
      7480500000.0,
      7267700000.0,
@@ -1431,13 +1408,6 @@
      54931800000.0,
      54901000000.0,
      null
-    ],
-    [
-     61031900000.0,
-     57757900000.0,
-     54931800000.0,
-     54901000000.0,
-     null
     ]
    ],
    "index": [
@@ -1449,7 +1419,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:49:00Z",
+ "fetched_at": "2026-12-10T04:40:16Z",
  "key": "statements|yahoo|SUNDRMFAST|annual|v1",
  "version": "v1"
 }

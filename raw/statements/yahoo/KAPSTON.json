@@ -681,13 +681,6 @@
      null
     ],
     [
-     454582000.0,
-     317500000.0,
-     237523000.0,
-     154598000.0,
-     null
-    ],
-    [
      415698000.0,
      272553000.0,
      201352000.0,
@@ -945,13 +938,6 @@
      5191540000.0,
      3968518000.0,
      null
-    ],
-    [
-     8293692000.0,
-     6885141000.0,
-     5191540000.0,
-     3968518000.0,
-     null
     ]
    ],
    "index": [
@@ -963,7 +949,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     454582000.0,
-     317500000.0,
-     237523000.0,
-     154598000.0,
-     null
-    ],
-    [
      415698000.0,
      272553000.0,
      201352000.0,
@@ -1335,13 +1312,6 @@
      5191540000.0,
      3968518000.0,
      null
-    ],
-    [
-     8293692000.0,
-     6885141000.0,
-     5191540000.0,
-     3968518000.0,
-     null
     ]
    ],
    "index": [
@@ -1353,7 +1323,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:31:52Z",
+ "fetched_at": "2026-12-10T03:23:08Z",
  "key": "statements|yahoo|KAPSTON|annual|v1",
  "version": "v1"
 }

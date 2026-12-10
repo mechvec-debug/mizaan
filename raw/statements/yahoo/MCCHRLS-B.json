@@ -625,13 +625,6 @@
      null
     ],
     [
-     357960000.0,
-     -197760000.0,
-     54770000.0,
-     831760000.0,
-     null
-    ],
-    [
      151720000.0,
      -219390000.0,
      35170000.0,
@@ -889,13 +882,6 @@
      112110000.0,
      108270000.0,
      null
-    ],
-    [
-     86130000.0,
-     96510000.0,
-     112110000.0,
-     108270000.0,
-     null
     ]
    ],
    "index": [
@@ -907,7 +893,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -944,7 +929,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1015,13 +999,6 @@
      null
     ],
     [
-     357960000.0,
-     -197760000.0,
-     54770000.0,
-     831760000.0,
-     null
-    ],
-    [
      151720000.0,
      -219390000.0,
      35170000.0,
@@ -1279,13 +1256,6 @@
      112110000.0,
      108270000.0,
      null
-    ],
-    [
-     86130000.0,
-     96510000.0,
-     112110000.0,
-     108270000.0,
-     null
     ]
    ],
    "index": [
@@ -1297,7 +1267,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1334,12 +1303,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:20:44Z",
+ "fetched_at": "2026-12-10T05:12:00Z",
  "key": "statements|yahoo|MCCHRLS-B|annual|v1",
  "version": "v1"
 }

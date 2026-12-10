@@ -697,13 +697,6 @@
      null
     ],
     [
-     1634253000.0,
-     1686004000.0,
-     1116340000.0,
-     939864000.0,
-     null
-    ],
-    [
      1510371000.0,
      1579736000.0,
      1037948000.0,
@@ -947,13 +940,6 @@
      1471222000.0,
      1183419000.0,
      null
-    ],
-    [
-     2299712000.0,
-     2111813000.0,
-     1471222000.0,
-     1183419000.0,
-     null
     ]
    ],
    "index": [
@@ -965,7 +951,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     1634253000.0,
-     1686004000.0,
-     1116340000.0,
-     939864000.0,
-     null
-    ],
-    [
      1510371000.0,
      1579736000.0,
      1037948000.0,
@@ -1321,13 +1298,6 @@
      1471222000.0,
      1183419000.0,
      null
-    ],
-    [
-     2299712000.0,
-     2111813000.0,
-     1471222000.0,
-     1183419000.0,
-     null
     ]
    ],
    "index": [
@@ -1339,7 +1309,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1374,12 +1343,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:04:56Z",
+ "fetched_at": "2026-12-10T01:56:06Z",
  "key": "statements|yahoo|ALEMBICLTD|annual|v1",
  "version": "v1"
 }

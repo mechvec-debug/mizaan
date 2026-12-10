@@ -769,13 +769,6 @@
      null
     ],
     [
-     5530000000.0,
-     10250000000.0,
-     3759800000.0,
-     3650800000.0,
-     null
-    ],
-    [
      4740000000.0,
      9590000000.0,
      3105400000.0,
@@ -1047,13 +1040,6 @@
      17235000000.0,
      16968300000.0,
      null
-    ],
-    [
-     17210000000.0,
-     17860000000.0,
-     17235000000.0,
-     16968300000.0,
-     null
     ]
    ],
    "index": [
@@ -1065,7 +1051,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1104,7 +1089,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1175,13 +1159,6 @@
      null
     ],
     [
-     5530000000.0,
-     10250000000.0,
-     3759800000.0,
-     3650800000.0,
-     null
-    ],
-    [
      4740000000.0,
      9590000000.0,
      3105400000.0,
@@ -1453,13 +1430,6 @@
      17235000000.0,
      16968300000.0,
      null
-    ],
-    [
-     17210000000.0,
-     17860000000.0,
-     17235000000.0,
-     16968300000.0,
-     null
     ]
    ],
    "index": [
@@ -1471,7 +1441,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1510,12 +1479,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:57:04Z",
+ "fetched_at": "2026-12-10T03:48:20Z",
  "key": "statements|yahoo|NAVNETEDUL|annual|v1",
  "version": "v1"
 }

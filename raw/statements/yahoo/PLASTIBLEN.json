@@ -712,12 +712,6 @@
      5985694000.0
     ],
     [
-     660518000.0,
-     614086000.0,
-     627287000.0,
-     550375000.0
-    ],
-    [
      509590000.0,
      461851000.0,
      473300000.0,
@@ -926,12 +920,6 @@
      7797089000.0,
      8021616000.0,
      7674092000.0
-    ],
-    [
-     7879353000.0,
-     7797089000.0,
-     8021616000.0,
-     7674092000.0
     ]
    ],
    "index": [
@@ -943,7 +931,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -978,7 +965,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1040,12 +1026,6 @@
      5985694000.0
     ],
     [
-     660518000.0,
-     614086000.0,
-     627287000.0,
-     550375000.0
-    ],
-    [
      509590000.0,
      461851000.0,
      473300000.0,
@@ -1254,12 +1234,6 @@
      7797089000.0,
      8021616000.0,
      7674092000.0
-    ],
-    [
-     7879353000.0,
-     7797089000.0,
-     8021616000.0,
-     7674092000.0
     ]
    ],
    "index": [
@@ -1271,7 +1245,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1306,12 +1279,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:12:18Z",
+ "fetched_at": "2026-12-10T04:03:34Z",
  "key": "statements|yahoo|PLASTIBLEN|annual|v1",
  "version": "v1"
 }

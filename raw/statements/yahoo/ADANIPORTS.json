@@ -817,13 +817,6 @@
      null
     ],
     [
-     241173100000.0,
-     200952300000.0,
-     166937000000.0,
-     114686600000.0,
-     null
-    ],
-    [
      185999300000.0,
      157163000000.0,
      128052400000.0,
@@ -1081,13 +1074,6 @@
      267105600000.0,
      208519100000.0,
      null
-    ],
-    [
-     387357700000.0,
-     304753300000.0,
-     267105600000.0,
-     208519100000.0,
-     null
     ]
    ],
    "index": [
@@ -1099,7 +1085,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1136,7 +1121,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1207,13 +1191,6 @@
      null
     ],
     [
-     241173100000.0,
-     200952300000.0,
-     166937000000.0,
-     114686600000.0,
-     null
-    ],
-    [
      185999300000.0,
      157163000000.0,
      128052400000.0,
@@ -1471,13 +1448,6 @@
      267105600000.0,
      208519100000.0,
      null
-    ],
-    [
-     387357700000.0,
-     304753300000.0,
-     267105600000.0,
-     208519100000.0,
-     null
     ]
    ],
    "index": [
@@ -1489,7 +1459,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1526,12 +1495,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:00:56Z",
+ "fetched_at": "2026-12-10T01:52:06Z",
  "key": "statements|yahoo|ADANIPORTS|annual|v1",
  "version": "v1"
 }

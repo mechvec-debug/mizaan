@@ -729,13 +729,6 @@
      null
     ],
     [
-     2192726000.0,
-     1950643000.0,
-     2337927000.0,
-     1918403000.0,
-     null
-    ],
-    [
      1199086000.0,
      1124858000.0,
      1523489000.0,
@@ -1014,13 +1007,6 @@
      22280695000.0,
      20251288000.0,
      null
-    ],
-    [
-     26451624000.0,
-     23806911000.0,
-     22280695000.0,
-     20251288000.0,
-     null
     ]
    ],
    "index": [
@@ -1032,7 +1018,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1072,7 +1057,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1143,13 +1127,6 @@
      null
     ],
     [
-     2192726000.0,
-     1950643000.0,
-     2337927000.0,
-     1918403000.0,
-     null
-    ],
-    [
      1199086000.0,
      1124858000.0,
      1523489000.0,
@@ -1428,13 +1405,6 @@
      22280695000.0,
      20251288000.0,
      null
-    ],
-    [
-     26451624000.0,
-     23806911000.0,
-     22280695000.0,
-     20251288000.0,
-     null
     ]
    ],
    "index": [
@@ -1446,7 +1416,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:29:02Z",
+ "fetched_at": "2026-12-10T03:20:18Z",
  "key": "statements|yahoo|JTEKTINDIA|annual|v1",
  "version": "v1"
 }

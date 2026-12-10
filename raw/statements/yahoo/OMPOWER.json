@@ -505,12 +505,6 @@
      863308000.0
     ],
     [
-     570257000.0,
-     357928000.0,
-     145150000.0,
-     125704000.0
-    ],
-    [
      562683000.0,
      346022000.0,
      131922000.0,
@@ -719,12 +713,6 @@
      2787564000.0,
      1821530000.0,
      1201728000.0
-    ],
-    [
-     4490786000.0,
-     2787564000.0,
-     1821530000.0,
-     1201728000.0
     ]
    ],
    "index": [
@@ -736,7 +724,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -771,7 +758,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -833,12 +819,6 @@
      863308000.0
     ],
     [
-     570257000.0,
-     357928000.0,
-     145150000.0,
-     125704000.0
-    ],
-    [
      562683000.0,
      346022000.0,
      131922000.0,
@@ -1047,12 +1027,6 @@
      2787564000.0,
      1821530000.0,
      1201728000.0
-    ],
-    [
-     4490786000.0,
-     2787564000.0,
-     1821530000.0,
-     1201728000.0
     ]
    ],
    "index": [
@@ -1064,7 +1038,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1099,12 +1072,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:04:54Z",
+ "fetched_at": "2026-12-10T03:56:10Z",
  "key": "statements|yahoo|OMPOWER|annual|v1",
  "version": "v1"
 }

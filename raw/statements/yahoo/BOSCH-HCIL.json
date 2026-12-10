@@ -681,13 +681,6 @@
      null
     ],
     [
-     685800000.0,
-     1574300000.0,
-     -180100000.0,
-     -224000000.0,
-     null
-    ],
-    [
      110200000.0,
      879000000.0,
      -823600000.0,
@@ -945,13 +938,6 @@
      18989300000.0,
      23530500000.0,
      null
-    ],
-    [
-     26706300000.0,
-     27280800000.0,
-     18989300000.0,
-     23530500000.0,
-     null
     ]
    ],
    "index": [
@@ -963,7 +949,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     685800000.0,
-     1574300000.0,
-     -180100000.0,
-     -224000000.0,
-     null
-    ],
-    [
      110200000.0,
      879000000.0,
      -823600000.0,
@@ -1335,13 +1312,6 @@
      18989300000.0,
      23530500000.0,
      null
-    ],
-    [
-     26706300000.0,
-     27280800000.0,
-     18989300000.0,
-     23530500000.0,
-     null
     ]
    ],
    "index": [
@@ -1353,7 +1323,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:27:28Z",
+ "fetched_at": "2026-12-10T02:18:38Z",
  "key": "statements|yahoo|BOSCH-HCIL|annual|v1",
  "version": "v1"
 }

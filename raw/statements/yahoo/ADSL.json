@@ -713,13 +713,6 @@
      null
     ],
     [
-     722900000.0,
-     973300000.0,
-     838200000.0,
-     933800000.0,
-     null
-    ],
-    [
      523600000.0,
      676900000.0,
      674600000.0,
@@ -998,13 +991,6 @@
      6867400000.0,
      6600700000.0,
      null
-    ],
-    [
-     9669200000.0,
-     8060600000.0,
-     6867400000.0,
-     6600700000.0,
-     null
     ]
    ],
    "index": [
@@ -1016,7 +1002,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1056,7 +1041,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1127,13 +1111,6 @@
      null
     ],
     [
-     722900000.0,
-     973300000.0,
-     838200000.0,
-     933800000.0,
-     null
-    ],
-    [
      523600000.0,
      676900000.0,
      674600000.0,
@@ -1412,13 +1389,6 @@
      6867400000.0,
      6600700000.0,
      null
-    ],
-    [
-     9669200000.0,
-     8060600000.0,
-     6867400000.0,
-     6600700000.0,
-     null
     ]
    ],
    "index": [
@@ -1430,7 +1400,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1470,12 +1439,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:01:36Z",
+ "fetched_at": "2026-12-10T01:52:47Z",
  "key": "statements|yahoo|ADSL|annual|v1",
  "version": "v1"
 }

@@ -745,13 +745,6 @@
      null
     ],
     [
-     2416500000.0,
-     1794600000.0,
-     2761890000.0,
-     3227550000.0,
-     null
-    ],
-    [
      2117800000.0,
      1535600000.0,
      2560610000.0,
@@ -1030,13 +1023,6 @@
      41106040000.0,
      40759480000.0,
      null
-    ],
-    [
-     42309900000.0,
-     38930900000.0,
-     41106040000.0,
-     40759480000.0,
-     null
     ]
    ],
    "index": [
@@ -1048,7 +1034,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     2416500000.0,
-     1794600000.0,
-     2761890000.0,
-     3227550000.0,
-     null
-    ],
-    [
      2117800000.0,
      1535600000.0,
      2560610000.0,
@@ -1444,13 +1421,6 @@
      41106040000.0,
      40759480000.0,
      null
-    ],
-    [
-     42309900000.0,
-     38930900000.0,
-     41106040000.0,
-     40759480000.0,
-     null
     ]
    ],
    "index": [
@@ -1462,7 +1432,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1502,12 +1471,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:55:36Z",
+ "fetched_at": "2026-12-10T02:46:46Z",
  "key": "statements|yahoo|GANDHAR|annual|v1",
  "version": "v1"
 }

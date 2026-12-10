@@ -696,12 +696,6 @@
      10688506000.0
     ],
     [
-     2265145000.0,
-     2158455000.0,
-     2184729000.0,
-     1663910000.0
-    ],
-    [
      1618706000.0,
      1557097000.0,
      1549055000.0,
@@ -934,12 +928,6 @@
      24821390000.0,
      21746173000.0,
      16587882000.0
-    ],
-    [
-     27378526000.0,
-     24821390000.0,
-     21746173000.0,
-     16587882000.0
     ]
    ],
    "index": [
@@ -951,7 +939,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -990,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1052,12 +1038,6 @@
      10688506000.0
     ],
     [
-     2265145000.0,
-     2158455000.0,
-     2184729000.0,
-     1663910000.0
-    ],
-    [
      1618706000.0,
      1557097000.0,
      1549055000.0,
@@ -1290,12 +1270,6 @@
      24821390000.0,
      21746173000.0,
      16587882000.0
-    ],
-    [
-     27378526000.0,
-     24821390000.0,
-     21746173000.0,
-     16587882000.0
     ]
    ],
    "index": [
@@ -1307,7 +1281,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1346,12 +1319,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:04:40Z",
+ "fetched_at": "2026-12-10T02:55:50Z",
  "key": "statements|yahoo|GREENPLY|annual|v1",
  "version": "v1"
 }

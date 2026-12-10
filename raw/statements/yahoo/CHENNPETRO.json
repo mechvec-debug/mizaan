@@ -712,12 +712,6 @@
      693294700000.0
     ],
     [
-     48924600000.0,
-     10995700000.0,
-     45225400000.0,
-     57096300000.0
-    ],
-    [
      42824900000.0,
      4931800000.0,
      39169100000.0,
@@ -926,12 +920,6 @@
      592690100000.0,
      663204200000.0,
      766275700000.0
-    ],
-    [
-     635507500000.0,
-     592690100000.0,
-     663204200000.0,
-     766275700000.0
     ]
    ],
    "index": [
@@ -943,7 +931,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -978,7 +965,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1040,12 +1026,6 @@
      693294700000.0
     ],
     [
-     48924600000.0,
-     10995700000.0,
-     45225400000.0,
-     57096300000.0
-    ],
-    [
      42824900000.0,
      4931800000.0,
      39169100000.0,
@@ -1254,12 +1234,6 @@
      592690100000.0,
      663204200000.0,
      766275700000.0
-    ],
-    [
-     635507500000.0,
-     592690100000.0,
-     663204200000.0,
-     766275700000.0
     ]
    ],
    "index": [
@@ -1271,7 +1245,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1306,12 +1279,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:33:08Z",
+ "fetched_at": "2026-12-10T02:24:18Z",
  "key": "statements|yahoo|CHENNPETRO|annual|v1",
  "version": "v1"
 }

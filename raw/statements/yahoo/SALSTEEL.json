@@ -665,13 +665,6 @@
      null
     ],
     [
-     304264000.0,
-     194285000.0,
-     229942000.0,
-     228764000.0,
-     null
-    ],
-    [
      195631000.0,
      88575000.0,
      133715000.0,
@@ -936,13 +929,6 @@
      5765191000.0,
      4956573000.0,
      null
-    ],
-    [
-     2074043000.0,
-     5441157000.0,
-     5765191000.0,
-     4956573000.0,
-     null
     ]
    ],
    "index": [
@@ -954,7 +940,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -992,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,13 +1047,6 @@
      null
     ],
     [
-     304264000.0,
-     194285000.0,
-     229942000.0,
-     228764000.0,
-     null
-    ],
-    [
      195631000.0,
      88575000.0,
      133715000.0,
@@ -1334,13 +1311,6 @@
      5765191000.0,
      4956573000.0,
      null
-    ],
-    [
-     2074043000.0,
-     5441157000.0,
-     5765191000.0,
-     4956573000.0,
-     null
     ]
    ],
    "index": [
@@ -1352,7 +1322,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:30:46Z",
+ "fetched_at": "2026-12-10T04:22:02Z",
  "key": "statements|yahoo|SALSTEEL|annual|v1",
  "version": "v1"
 }

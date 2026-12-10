@@ -752,12 +752,6 @@
      5093215000.0
     ],
     [
-     5596701000.0,
-     5471464000.0,
-     4188930000.0,
-     3032013000.0
-    ],
-    [
      4441535000.0,
      4639641000.0,
      3549665000.0,
@@ -990,12 +984,6 @@
      16550227000.0,
      13656937000.0,
      11086582000.0
-    ],
-    [
-     18594829000.0,
-     16550227000.0,
-     13656937000.0,
-     11086582000.0
     ]
    ],
    "index": [
@@ -1007,7 +995,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1046,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1108,12 +1094,6 @@
      5093215000.0
     ],
     [
-     5596701000.0,
-     5471464000.0,
-     4188930000.0,
-     3032013000.0
-    ],
-    [
      4441535000.0,
      4639641000.0,
      3549665000.0,
@@ -1346,12 +1326,6 @@
      16550227000.0,
      13656937000.0,
      11086582000.0
-    ],
-    [
-     18594829000.0,
-     16550227000.0,
-     13656937000.0,
-     11086582000.0
     ]
    ],
    "index": [
@@ -1363,7 +1337,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1402,12 +1375,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:13:38Z",
+ "fetched_at": "2026-12-10T04:04:54Z",
  "key": "statements|yahoo|POLYMED|annual|v1",
  "version": "v1"
 }

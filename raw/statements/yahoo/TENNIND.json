@@ -596,12 +596,6 @@
      36569530000.0
     ],
     [
-     9572500000.0,
-     8562540000.0,
-     6818610000.0,
-     6302220000.0
-    ],
-    [
      8490850000.0,
      7530820000.0,
      5782680000.0,
@@ -828,12 +822,6 @@
      48698970000.0,
      54493660000.0,
      47987030000.0
-    ],
-    [
-     53812190000.0,
-     48698970000.0,
-     54493660000.0,
-     47987030000.0
     ]
    ],
    "index": [
@@ -845,7 +833,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -883,7 +870,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -945,12 +931,6 @@
      36569530000.0
     ],
     [
-     9572500000.0,
-     8562540000.0,
-     6818610000.0,
-     6302220000.0
-    ],
-    [
      8490850000.0,
      7530820000.0,
      5782680000.0,
@@ -1177,12 +1157,6 @@
      48698970000.0,
      54493660000.0,
      47987030000.0
-    ],
-    [
-     53812190000.0,
-     48698970000.0,
-     54493660000.0,
-     47987030000.0
     ]
    ],
    "index": [
@@ -1194,7 +1168,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1232,12 +1205,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:57:12Z",
+ "fetched_at": "2026-12-10T04:48:28Z",
  "key": "statements|yahoo|TENNIND|annual|v1",
  "version": "v1"
 }

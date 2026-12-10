@@ -705,13 +705,6 @@
      null
     ],
     [
-     25255100000.0,
-     29775900000.0,
-     26924400000.0,
-     20480900000.0,
-     null
-    ],
-    [
      17505500000.0,
      22969300000.0,
      20417200000.0,
@@ -969,13 +962,6 @@
      93043700000.0,
      96461600000.0,
      null
-    ],
-    [
-     107296100000.0,
-     103572400000.0,
-     93043700000.0,
-     96461600000.0,
-     null
     ]
    ],
    "index": [
@@ -987,7 +973,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     25255100000.0,
-     29775900000.0,
-     26924400000.0,
-     20480900000.0,
-     null
-    ],
-    [
      17505500000.0,
      22969300000.0,
      20417200000.0,
@@ -1359,13 +1336,6 @@
      93043700000.0,
      96461600000.0,
      null
-    ],
-    [
-     107296100000.0,
-     103572400000.0,
-     93043700000.0,
-     96461600000.0,
-     null
     ]
    ],
    "index": [
@@ -1377,7 +1347,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:18:42Z",
+ "fetched_at": "2026-12-10T02:09:52Z",
  "key": "statements|yahoo|BALKRISIND|annual|v1",
  "version": "v1"
 }

@@ -575,12 +575,6 @@
      6258530000.0
     ],
     [
-     2426240000.0,
-     2231340000.0,
-     1979970000.0,
-     1920880000.0
-    ],
-    [
      2165400000.0,
      2038150000.0,
      1777160000.0,
@@ -801,12 +795,6 @@
      5780700000.0,
      7310030000.0,
      8269970000.0
-    ],
-    [
-     7007500000.0,
-     5780700000.0,
-     7310030000.0,
-     8269970000.0
     ]
    ],
    "index": [
@@ -818,7 +806,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -855,7 +842,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -917,12 +903,6 @@
      6258530000.0
     ],
     [
-     2426240000.0,
-     2231340000.0,
-     1979970000.0,
-     1920880000.0
-    ],
-    [
      2165400000.0,
      2038150000.0,
      1777160000.0,
@@ -1143,12 +1123,6 @@
      5780700000.0,
      7310030000.0,
      8269970000.0
-    ],
-    [
-     7007500000.0,
-     5780700000.0,
-     7310030000.0,
-     8269970000.0
     ]
    ],
    "index": [
@@ -1160,7 +1134,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1197,12 +1170,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:38:22Z",
+ "fetched_at": "2026-12-10T04:29:38Z",
  "key": "statements|yahoo|SHREEJISPG|annual|v1",
  "version": "v1"
 }

@@ -776,12 +776,6 @@
      39945769000.0
     ],
     [
-     20978606000.0,
-     15474880000.0,
-     13085113000.0,
-     12378041000.0
-    ],
-    [
      16484330000.0,
      11618732000.0,
      9660138000.0,
@@ -1026,12 +1020,6 @@
      77238922000.0,
      68350867000.0,
      62131549000.0
-    ],
-    [
-     90480789000.0,
-     77238922000.0,
-     68350867000.0,
-     62131549000.0
     ]
    ],
    "index": [
@@ -1043,7 +1031,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1084,7 +1071,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1146,12 +1132,6 @@
      39945769000.0
     ],
     [
-     20978606000.0,
-     15474880000.0,
-     13085113000.0,
-     12378041000.0
-    ],
-    [
      16484330000.0,
      11618732000.0,
      9660138000.0,
@@ -1396,12 +1376,6 @@
      77238922000.0,
      68350867000.0,
      62131549000.0
-    ],
-    [
-     90480789000.0,
-     77238922000.0,
-     68350867000.0,
-     62131549000.0
     ]
    ],
    "index": [
@@ -1413,7 +1387,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1427,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:54:02Z",
+ "fetched_at": "2026-12-10T02:45:12Z",
  "key": "statements|yahoo|FORTIS|annual|v1",
  "version": "v1"
 }

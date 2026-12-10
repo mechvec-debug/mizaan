@@ -633,13 +633,6 @@
      null
     ],
     [
-     190527000.0,
-     162531000.0,
-     133889000.0,
-     161198000.0,
-     null
-    ],
-    [
      113298000.0,
      118830000.0,
      99342000.0,
@@ -890,13 +883,6 @@
      985912000.0,
      833435000.0,
      null
-    ],
-    [
-     1490710000.0,
-     1030155000.0,
-     985912000.0,
-     833435000.0,
-     null
     ]
    ],
    "index": [
@@ -908,7 +894,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -944,7 +929,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1015,13 +999,6 @@
      null
     ],
     [
-     190527000.0,
-     162531000.0,
-     133889000.0,
-     161198000.0,
-     null
-    ],
-    [
      113298000.0,
      118830000.0,
      99342000.0,
@@ -1272,13 +1249,6 @@
      985912000.0,
      833435000.0,
      null
-    ],
-    [
-     1490710000.0,
-     1030155000.0,
-     985912000.0,
-     833435000.0,
-     null
     ]
    ],
    "index": [
@@ -1290,7 +1260,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1326,12 +1295,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:59:22Z",
+ "fetched_at": "2026-12-10T04:50:38Z",
  "key": "statements|yahoo|TIRUPATIFL|annual|v1",
  "version": "v1"
 }

@@ -633,13 +633,6 @@
      null
     ],
     [
-     452648000.0,
-     440814000.0,
-     501156000.0,
-     888995000.0,
-     null
-    ],
-    [
      372260000.0,
      355516000.0,
      417524000.0,
@@ -897,13 +890,6 @@
      4368055000.0,
      4569168000.0,
      null
-    ],
-    [
-     5034250000.0,
-     4601010000.0,
-     4368055000.0,
-     4569168000.0,
-     null
     ]
    ],
    "index": [
@@ -915,7 +901,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -952,7 +937,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1023,13 +1007,6 @@
      null
     ],
     [
-     452648000.0,
-     440814000.0,
-     501156000.0,
-     888995000.0,
-     null
-    ],
-    [
      372260000.0,
      355516000.0,
      417524000.0,
@@ -1287,13 +1264,6 @@
      4368055000.0,
      4569168000.0,
      null
-    ],
-    [
-     5034250000.0,
-     4601010000.0,
-     4368055000.0,
-     4569168000.0,
-     null
     ]
    ],
    "index": [
@@ -1305,7 +1275,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1342,12 +1311,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:09:36Z",
+ "fetched_at": "2026-12-10T02:00:46Z",
  "key": "statements|yahoo|APTECHT|annual|v1",
  "version": "v1"
 }

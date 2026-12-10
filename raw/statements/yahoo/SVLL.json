@@ -713,13 +713,6 @@
      null
     ],
     [
-     600150000.0,
-     390069000.0,
-     339218000.0,
-     271798000.0,
-     null
-    ],
-    [
      242388000.0,
      147537000.0,
      144425000.0,
@@ -970,13 +963,6 @@
      1230660000.0,
      1005090000.0,
      null
-    ],
-    [
-     2239873000.0,
-     1461128000.0,
-     1230660000.0,
-     1005090000.0,
-     null
     ]
    ],
    "index": [
@@ -988,7 +974,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     600150000.0,
-     390069000.0,
-     339218000.0,
-     271798000.0,
-     null
-    ],
-    [
      242388000.0,
      147537000.0,
      144425000.0,
@@ -1352,13 +1329,6 @@
      1230660000.0,
      1005090000.0,
      null
-    ],
-    [
-     2239873000.0,
-     1461128000.0,
-     1230660000.0,
-     1005090000.0,
-     null
     ]
    ],
    "index": [
@@ -1370,7 +1340,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1406,12 +1375,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:51:20Z",
+ "fetched_at": "2026-12-10T04:42:36Z",
  "key": "statements|yahoo|SVLL|annual|v1",
  "version": "v1"
 }

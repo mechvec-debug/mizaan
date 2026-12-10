@@ -617,13 +617,6 @@
      null
     ],
     [
-     3793208000.0,
-     2846482000.0,
-     5712819000.0,
-     16592666000.0,
-     null
-    ],
-    [
      3269228000.0,
      2392597000.0,
      5068462000.0,
@@ -874,13 +867,6 @@
      2806763507000.0,
      3396895055000.0,
      null
-    ],
-    [
-     7787160396000.0,
-     4230993223000.0,
-     2806763507000.0,
-     3396895055000.0,
-     null
     ]
    ],
    "index": [
@@ -892,7 +878,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -928,7 +913,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -999,13 +983,6 @@
      null
     ],
     [
-     3793208000.0,
-     2846482000.0,
-     5712819000.0,
-     16592666000.0,
-     null
-    ],
-    [
      3269228000.0,
      2392597000.0,
      5068462000.0,
@@ -1256,13 +1233,6 @@
      2806763507000.0,
      3396895055000.0,
      null
-    ],
-    [
-     7787160396000.0,
-     4230993223000.0,
-     2806763507000.0,
-     3396895055000.0,
-     null
     ]
    ],
    "index": [
@@ -1274,7 +1244,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1310,12 +1279,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:20:22Z",
+ "fetched_at": "2026-12-10T04:11:38Z",
  "key": "statements|yahoo|RAJESHEXPO|annual|v1",
  "version": "v1"
 }

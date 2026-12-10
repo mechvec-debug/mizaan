@@ -342,10 +342,6 @@
      13273600000.0
     ],
     [
-     4423300000.0,
-     4224000000.0
-    ],
-    [
      3881900000.0,
      3606700000.0
     ],
@@ -492,10 +488,6 @@
     [
      24928900000.0,
      23583200000.0
-    ],
-    [
-     24928900000.0,
-     23583200000.0
     ]
    ],
    "index": [
@@ -507,7 +499,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -544,7 +535,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -588,10 +578,6 @@
      13273600000.0
     ],
     [
-     4423300000.0,
-     4224000000.0
-    ],
-    [
      3881900000.0,
      3606700000.0
     ],
@@ -738,10 +724,6 @@
     [
      24928900000.0,
      23583200000.0
-    ],
-    [
-     24928900000.0,
-     23583200000.0
     ]
    ],
    "index": [
@@ -753,7 +735,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -790,12 +771,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:07:04Z",
+ "fetched_at": "2026-12-10T03:58:20Z",
  "key": "statements|yahoo|ORKLAINDIA|annual|v1",
  "version": "v1"
 }

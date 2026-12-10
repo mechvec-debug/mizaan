@@ -721,13 +721,6 @@
      null
     ],
     [
-     9350300000.0,
-     8230400000.0,
-     7543100000.0,
-     8237700000.0,
-     null
-    ],
-    [
      6497900000.0,
      6294500000.0,
      5767100000.0,
@@ -985,13 +978,6 @@
      43060100000.0,
      39831900000.0,
      null
-    ],
-    [
-     48828300000.0,
-     45397600000.0,
-     43060100000.0,
-     39831900000.0,
-     null
     ]
    ],
    "index": [
@@ -1003,7 +989,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     9350300000.0,
-     8230400000.0,
-     7543100000.0,
-     8237700000.0,
-     null
-    ],
-    [
      6497900000.0,
      6294500000.0,
      5767100000.0,
@@ -1375,13 +1352,6 @@
      43060100000.0,
      39831900000.0,
      null
-    ],
-    [
-     48828300000.0,
-     45397600000.0,
-     43060100000.0,
-     39831900000.0,
-     null
     ]
    ],
    "index": [
@@ -1393,7 +1363,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:11:50Z",
+ "fetched_at": "2026-12-10T02:03:00Z",
  "key": "statements|yahoo|ASAHIINDIA|annual|v1",
  "version": "v1"
 }

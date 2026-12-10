@@ -681,13 +681,6 @@
      null
     ],
     [
-     1277820000.0,
-     812460000.0,
-     1090580000.0,
-     953240000.0,
-     null
-    ],
-    [
      1038050000.0,
      588680000.0,
      887990000.0,
@@ -945,13 +938,6 @@
      4770770000.0,
      4208480000.0,
      null
-    ],
-    [
-     4114190000.0,
-     3743110000.0,
-     4770770000.0,
-     4208480000.0,
-     null
     ]
    ],
    "index": [
@@ -963,7 +949,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     1277820000.0,
-     812460000.0,
-     1090580000.0,
-     953240000.0,
-     null
-    ],
-    [
      1038050000.0,
      588680000.0,
      887990000.0,
@@ -1335,13 +1312,6 @@
      4770770000.0,
      4208480000.0,
      null
-    ],
-    [
-     4114190000.0,
-     3743110000.0,
-     4770770000.0,
-     4208480000.0,
-     null
     ]
    ],
    "index": [
@@ -1353,7 +1323,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:56:06Z",
+ "fetched_at": "2026-12-10T02:47:16Z",
  "key": "statements|yahoo|GANESHBE|annual|v1",
  "version": "v1"
 }

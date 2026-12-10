@@ -728,12 +728,6 @@
      23482500000.0
     ],
     [
-     18192600000.0,
-     13684700000.0,
-     16572000000.0,
-     8177900000.0
-    ],
-    [
      9352800000.0,
      4999600000.0,
      7385600000.0,
@@ -960,12 +954,6 @@
      101709400000.0,
      105386700000.0,
      102889800000.0
-    ],
-    [
-     111420400000.0,
-     101709400000.0,
-     105386700000.0,
-     102889800000.0
     ]
    ],
    "index": [
@@ -977,7 +965,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1015,7 +1002,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1077,12 +1063,6 @@
      23482500000.0
     ],
     [
-     18192600000.0,
-     13684700000.0,
-     16572000000.0,
-     8177900000.0
-    ],
-    [
      9352800000.0,
      4999600000.0,
      7385600000.0,
@@ -1309,12 +1289,6 @@
      101709400000.0,
      105386700000.0,
      102889800000.0
-    ],
-    [
-     111420400000.0,
-     101709400000.0,
-     105386700000.0,
-     102889800000.0
     ]
    ],
    "index": [
@@ -1326,7 +1300,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1364,12 +1337,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:03:14Z",
+ "fetched_at": "2026-12-10T03:54:30Z",
  "key": "statements|yahoo|NUVOCO|annual|v1",
  "version": "v1"
 }

@@ -697,13 +697,6 @@
      null
     ],
     [
-     3147300000.0,
-     2581900000.0,
-     2153400000.0,
-     2560700000.0,
-     null
-    ],
-    [
      2264300000.0,
      1827000000.0,
      1432300000.0,
@@ -975,13 +968,6 @@
      14482900000.0,
      14842500000.0,
      null
-    ],
-    [
-     17741200000.0,
-     15929600000.0,
-     14482900000.0,
-     14842500000.0,
-     null
     ]
    ],
    "index": [
@@ -993,7 +979,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     3147300000.0,
-     2581900000.0,
-     2153400000.0,
-     2560700000.0,
-     null
-    ],
-    [
      2264300000.0,
      1827000000.0,
      1432300000.0,
@@ -1381,13 +1358,6 @@
      14482900000.0,
      14842500000.0,
      null
-    ],
-    [
-     17741200000.0,
-     15929600000.0,
-     14482900000.0,
-     14842500000.0,
-     null
     ]
    ],
    "index": [
@@ -1399,7 +1369,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:28:48Z",
+ "fetched_at": "2026-12-10T02:19:58Z",
  "key": "statements|yahoo|CAMPUS|annual|v1",
  "version": "v1"
 }

@@ -713,13 +713,6 @@
      null
     ],
     [
-     1723622000.0,
-     1909641000.0,
-     1211561000.0,
-     562808000.0,
-     null
-    ],
-    [
      1660166000.0,
      1860431000.0,
      1166521000.0,
@@ -977,13 +970,6 @@
      3302356000.0,
      2457614000.0,
      null
-    ],
-    [
-     5592685000.0,
-     7067764000.0,
-     3302356000.0,
-     2457614000.0,
-     null
     ]
    ],
    "index": [
@@ -995,7 +981,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     1723622000.0,
-     1909641000.0,
-     1211561000.0,
-     562808000.0,
-     null
-    ],
-    [
      1660166000.0,
      1860431000.0,
      1166521000.0,
@@ -1367,13 +1344,6 @@
      3302356000.0,
      2457614000.0,
      null
-    ],
-    [
-     5592685000.0,
-     7067764000.0,
-     3302356000.0,
-     2457614000.0,
-     null
     ]
    ],
    "index": [
@@ -1385,7 +1355,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:11:40Z",
+ "fetched_at": "2026-12-10T02:02:50Z",
  "key": "statements|yahoo|ARVSMART|annual|v1",
  "version": "v1"
 }

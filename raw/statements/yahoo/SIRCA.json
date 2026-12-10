@@ -673,13 +673,6 @@
      null
     ],
     [
-     1026677000.0,
-     725820000.0,
-     750241000.0,
-     665333000.0,
-     null
-    ],
-    [
      919252000.0,
      656277000.0,
      690697000.0,
@@ -951,13 +944,6 @@
      3117203000.0,
      2677494000.0,
      null
-    ],
-    [
-     4924841000.0,
-     3736792000.0,
-     3117203000.0,
-     2677494000.0,
-     null
     ]
    ],
    "index": [
@@ -969,7 +955,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +993,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,13 +1063,6 @@
      null
     ],
     [
-     1026677000.0,
-     725820000.0,
-     750241000.0,
-     665333000.0,
-     null
-    ],
-    [
      919252000.0,
      656277000.0,
      690697000.0,
@@ -1357,13 +1334,6 @@
      3117203000.0,
      2677494000.0,
      null
-    ],
-    [
-     4924841000.0,
-     3736792000.0,
-     3117203000.0,
-     2677494000.0,
-     null
     ]
    ],
    "index": [
@@ -1375,7 +1345,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:40:16Z",
+ "fetched_at": "2026-12-10T04:31:32Z",
  "key": "statements|yahoo|SIRCA|annual|v1",
  "version": "v1"
 }

@@ -541,11 +541,6 @@
      34435490000.0
     ],
     [
-     28348690000.0,
-     24550310000.0,
-     15468570000.0
-    ],
-    [
      21140710000.0,
      18734570000.0,
      11498420000.0
@@ -734,11 +729,6 @@
      109356180000.0,
      92635560000.0,
      60793900000.0
-    ],
-    [
-     109356180000.0,
-     92635560000.0,
-     60793900000.0
     ]
    ],
    "index": [
@@ -750,7 +740,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -788,7 +777,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -841,11 +829,6 @@
      34435490000.0
     ],
     [
-     28348690000.0,
-     24550310000.0,
-     15468570000.0
-    ],
-    [
      21140710000.0,
      18734570000.0,
      11498420000.0
@@ -1034,11 +1017,6 @@
      109356180000.0,
      92635560000.0,
      60793900000.0
-    ],
-    [
-     109356180000.0,
-     92635560000.0,
-     60793900000.0
     ]
    ],
    "index": [
@@ -1050,7 +1028,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,12 +1065,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:20:38Z",
+ "fetched_at": "2026-12-10T05:11:55Z",
  "key": "statements|yahoo|MANIPALHOS|annual|v1",
  "version": "v1"
 }

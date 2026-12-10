@@ -761,13 +761,6 @@
      null
     ],
     [
-     230178500000.0,
-     237410000000.0,
-     278022700000.0,
-     140185400000.0,
-     null
-    ],
-    [
      184533200000.0,
      194321200000.0,
      238709400000.0,
@@ -1032,13 +1025,6 @@
      500510700000.0,
      380230300000.0,
      null
-    ],
-    [
-     541521600000.0,
-     561318200000.0,
-     500510700000.0,
-     380230300000.0,
-     null
     ]
    ],
    "index": [
@@ -1050,7 +1036,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     230178500000.0,
-     237410000000.0,
-     278022700000.0,
-     140185400000.0,
-     null
-    ],
-    [
      184533200000.0,
      194321200000.0,
      238709400000.0,
@@ -1430,13 +1407,6 @@
      500510700000.0,
      380230300000.0,
      null
-    ],
-    [
-     541521600000.0,
-     561318200000.0,
-     500510700000.0,
-     380230300000.0,
-     null
     ]
    ],
    "index": [
@@ -1448,7 +1418,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:01:06Z",
+ "fetched_at": "2026-12-10T01:52:16Z",
  "key": "statements|yahoo|ADANIPOWER|annual|v1",
  "version": "v1"
 }

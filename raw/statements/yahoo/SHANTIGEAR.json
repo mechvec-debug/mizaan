@@ -616,12 +616,6 @@
      2297700000.0
     ],
     [
-     1067300000.0,
-     1305500000.0,
-     1070000000.0,
-     908100000.0
-    ],
-    [
      906700000.0,
      1172500000.0,
      937900000.0,
@@ -830,12 +824,6 @@
      5990100000.0,
      5276300000.0,
      4359400000.0
-    ],
-    [
-     5128400000.0,
-     5990100000.0,
-     5276300000.0,
-     4359400000.0
     ]
    ],
    "index": [
@@ -847,7 +835,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Income",
@@ -882,7 +869,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -944,12 +930,6 @@
      2297700000.0
     ],
     [
-     1067300000.0,
-     1305500000.0,
-     1070000000.0,
-     908100000.0
-    ],
-    [
      906700000.0,
      1172500000.0,
      937900000.0,
@@ -1158,12 +1138,6 @@
      5990100000.0,
      5276300000.0,
      4359400000.0
-    ],
-    [
-     5128400000.0,
-     5990100000.0,
-     5276300000.0,
-     4359400000.0
     ]
    ],
    "index": [
@@ -1175,7 +1149,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Income",
@@ -1210,12 +1183,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:36:34Z",
+ "fetched_at": "2026-12-10T04:27:50Z",
  "key": "statements|yahoo|SHANTIGEAR|annual|v1",
  "version": "v1"
 }

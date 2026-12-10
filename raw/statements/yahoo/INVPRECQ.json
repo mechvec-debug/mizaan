@@ -696,12 +696,6 @@
      1301863000.0
     ],
     [
-     302025000.0,
-     224045000.0,
-     257084000.0,
-     206897000.0
-    ],
-    [
      216835000.0,
      142765000.0,
      178871000.0,
@@ -922,12 +916,6 @@
      1625483000.0,
      1676302000.0,
      1674595000.0
-    ],
-    [
-     1853951000.0,
-     1625483000.0,
-     1676302000.0,
-     1674595000.0
     ]
    ],
    "index": [
@@ -939,7 +927,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -976,7 +963,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1038,12 +1024,6 @@
      1301863000.0
     ],
     [
-     302025000.0,
-     224045000.0,
-     257084000.0,
-     206897000.0
-    ],
-    [
      216835000.0,
      142765000.0,
      178871000.0,
@@ -1264,12 +1244,6 @@
      1625483000.0,
      1676302000.0,
      1674595000.0
-    ],
-    [
-     1853951000.0,
-     1625483000.0,
-     1676302000.0,
-     1674595000.0
     ]
    ],
    "index": [
@@ -1281,7 +1255,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1318,12 +1291,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:19:32Z",
+ "fetched_at": "2026-12-10T05:10:49Z",
  "key": "statements|yahoo|INVPRECQ|annual|v1",
  "version": "v1"
 }

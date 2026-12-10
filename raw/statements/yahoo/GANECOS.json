@@ -721,13 +721,6 @@
      null
     ],
     [
-     1584709000.0,
-     2270029000.0,
-     1514522000.0,
-     1396035000.0,
-     null
-    ],
-    [
      936585000.0,
      1720340000.0,
      1027702000.0,
@@ -985,13 +978,6 @@
      10812377000.0,
      11638208000.0,
      null
-    ],
-    [
-     14280906000.0,
-     14214005000.0,
-     10812377000.0,
-     11638208000.0,
-     null
     ]
    ],
    "index": [
@@ -1003,7 +989,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     1584709000.0,
-     2270029000.0,
-     1514522000.0,
-     1396035000.0,
-     null
-    ],
-    [
      936585000.0,
      1720340000.0,
      1027702000.0,
@@ -1375,13 +1352,6 @@
      10812377000.0,
      11638208000.0,
      null
-    ],
-    [
-     14280906000.0,
-     14214005000.0,
-     10812377000.0,
-     11638208000.0,
-     null
     ]
    ],
    "index": [
@@ -1393,7 +1363,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:55:56Z",
+ "fetched_at": "2026-12-10T02:47:06Z",
  "key": "statements|yahoo|GANECOS|annual|v1",
  "version": "v1"
 }

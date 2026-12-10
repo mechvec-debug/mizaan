@@ -785,13 +785,6 @@
      null
     ],
     [
-     133253900000.0,
-     127210000000.0,
-     118909500000.0,
-     159046500000.0,
-     null
-    ],
-    [
      106134200000.0,
      104027700000.0,
      97619700000.0,
@@ -1028,13 +1021,6 @@
      324658100000.0,
      360839000000.0,
      null
-    ],
-    [
-     339434100000.0,
-     325096600000.0,
-     324658100000.0,
-     360839000000.0,
-     null
     ]
    ],
    "index": [
@@ -1046,7 +1032,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     133253900000.0,
-     127210000000.0,
-     118909500000.0,
-     159046500000.0,
-     null
-    ],
-    [
      106134200000.0,
      104027700000.0,
      97619700000.0,
@@ -1394,13 +1371,6 @@
      324658100000.0,
      360839000000.0,
      null
-    ],
-    [
-     339434100000.0,
-     325096600000.0,
-     324658100000.0,
-     360839000000.0,
-     null
     ]
    ],
    "index": [
@@ -1412,7 +1382,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:04:04Z",
+ "fetched_at": "2026-12-10T03:55:20Z",
  "key": "statements|yahoo|OIL|annual|v1",
  "version": "v1"
 }

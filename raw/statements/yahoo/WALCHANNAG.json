@@ -688,12 +688,6 @@
      2056000000.0
     ],
     [
-     236900000.0,
-     -418200000.0,
-     100100000.0,
-     795900000.0
-    ],
-    [
      126600000.0,
      -524600000.0,
      -47900000.0,
@@ -914,12 +908,6 @@
      2562400000.0,
      2991000000.0,
      3193600000.0
-    ],
-    [
-     2722700000.0,
-     2562400000.0,
-     2991000000.0,
-     3193600000.0
     ]
    ],
    "index": [
@@ -931,7 +919,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -968,7 +955,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1030,12 +1016,6 @@
      2056000000.0
     ],
     [
-     236900000.0,
-     -418200000.0,
-     100100000.0,
-     795900000.0
-    ],
-    [
      126600000.0,
      -524600000.0,
      -47900000.0,
@@ -1256,12 +1236,6 @@
      2562400000.0,
      2991000000.0,
      3193600000.0
-    ],
-    [
-     2722700000.0,
-     2562400000.0,
-     2991000000.0,
-     3193600000.0
     ]
    ],
    "index": [
@@ -1273,7 +1247,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1310,12 +1283,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:11:58Z",
+ "fetched_at": "2026-12-10T05:03:20Z",
  "key": "statements|yahoo|WALCHANNAG|annual|v1",
  "version": "v1"
 }

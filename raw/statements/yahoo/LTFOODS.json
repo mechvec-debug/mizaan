@@ -752,12 +752,6 @@
      46236200000.0
     ],
     [
-     12332760000.0,
-     10873063000.0,
-     10265828000.0,
-     7500165000.0
-    ],
-    [
      9883885000.0,
      9016246000.0,
      8736763000.0,
@@ -990,12 +984,6 @@
      86353585000.0,
      77395743000.0,
      68956106000.0
-    ],
-    [
-     108941158000.0,
-     86353585000.0,
-     77395743000.0,
-     68956106000.0
     ]
    ],
    "index": [
@@ -1007,7 +995,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1046,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1108,12 +1094,6 @@
      46236200000.0
     ],
     [
-     12332760000.0,
-     10873063000.0,
-     10265828000.0,
-     7500165000.0
-    ],
-    [
      9883885000.0,
      9016246000.0,
      8736763000.0,
@@ -1346,12 +1326,6 @@
      86353585000.0,
      77395743000.0,
      68956106000.0
-    ],
-    [
-     108941158000.0,
-     86353585000.0,
-     77395743000.0,
-     68956106000.0
     ]
    ],
    "index": [
@@ -1363,7 +1337,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1402,12 +1375,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:42:44Z",
+ "fetched_at": "2026-12-10T03:34:00Z",
  "key": "statements|yahoo|LTFOODS|annual|v1",
  "version": "v1"
 }

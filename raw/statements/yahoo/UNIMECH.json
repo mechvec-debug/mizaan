@@ -696,12 +696,6 @@
      456280000.0
     ],
     [
-     1122739000.0,
-     1163727000.0,
-     831434000.0,
-     353090000.0
-    ],
-    [
      860128000.0,
      1058103000.0,
      786788000.0,
@@ -916,12 +910,6 @@
      2413999000.0,
      2082219000.0,
      930060000.0
-    ],
-    [
-     2398316000.0,
-     2413999000.0,
-     2082219000.0,
-     930060000.0
     ]
    ],
    "index": [
@@ -933,7 +921,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -969,7 +956,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1031,12 +1017,6 @@
      456280000.0
     ],
     [
-     1122739000.0,
-     1163727000.0,
-     831434000.0,
-     353090000.0
-    ],
-    [
      860128000.0,
      1058103000.0,
      786788000.0,
@@ -1251,12 +1231,6 @@
      2413999000.0,
      2082219000.0,
      930060000.0
-    ],
-    [
-     2398316000.0,
-     2413999000.0,
-     2082219000.0,
-     930060000.0
     ]
    ],
    "index": [
@@ -1268,7 +1242,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1304,12 +1277,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:03:36Z",
+ "fetched_at": "2026-12-10T04:54:52Z",
  "key": "statements|yahoo|UNIMECH|annual|v1",
  "version": "v1"
 }

@@ -721,13 +721,6 @@
      null
     ],
     [
-     1756705000.0,
-     1639012000.0,
-     1858754000.0,
-     1044586000.0,
-     null
-    ],
-    [
      1429876000.0,
      1320231000.0,
      1589764000.0,
@@ -989,13 +982,6 @@
     [
      8205954000.0,
      7741361000.0,
-     7292759000.0,
-     6067916000.0,
-     null
-    ],
-    [
-     8205954000.0,
-     7741361000.0,
      7782668000.0,
      6067916000.0,
      null
@@ -1010,7 +996,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     1756705000.0,
-     1639012000.0,
-     1858754000.0,
-     1044586000.0,
-     null
-    ],
-    [
      1429876000.0,
      1320231000.0,
      1589764000.0,
@@ -1387,13 +1364,6 @@
     [
      8205954000.0,
      7741361000.0,
-     7292759000.0,
-     6067916000.0,
-     null
-    ],
-    [
-     8205954000.0,
-     7741361000.0,
      7782668000.0,
      6067916000.0,
      null
@@ -1408,7 +1378,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:53:04Z",
+ "fetched_at": "2026-12-10T04:44:20Z",
  "key": "statements|yahoo|TALBROAUTO|annual|v1",
  "version": "v1"
 }

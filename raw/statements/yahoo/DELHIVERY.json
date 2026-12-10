@@ -705,13 +705,6 @@
      null
     ],
     [
-     9795310000.0,
-     8173810000.0,
-     5648560000.0,
-     -1336010000.0,
-     null
-    ],
-    [
      2840920000.0,
      2824730000.0,
      -1566940000.0,
@@ -976,13 +969,6 @@
      81415380000.0,
      72253010000.0,
      null
-    ],
-    [
-     104883070000.0,
-     89319010000.0,
-     81415380000.0,
-     72253010000.0,
-     null
     ]
    ],
    "index": [
@@ -994,7 +980,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     9795310000.0,
-     8173810000.0,
-     5648560000.0,
-     -1336010000.0,
-     null
-    ],
-    [
      2840920000.0,
      2824730000.0,
      -1566940000.0,
@@ -1374,13 +1351,6 @@
      81415380000.0,
      72253010000.0,
      null
-    ],
-    [
-     104883070000.0,
-     89319010000.0,
-     81415380000.0,
-     72253010000.0,
-     null
     ]
    ],
    "index": [
@@ -1392,7 +1362,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:40:34Z",
+ "fetched_at": "2026-12-10T02:31:44Z",
  "key": "statements|yahoo|DELHIVERY|annual|v1",
  "version": "v1"
 }

@@ -729,13 +729,6 @@
      null
     ],
     [
-     3036708000.0,
-     2621764000.0,
-     1990109000.0,
-     1463778000.0,
-     null
-    ],
-    [
      2607440000.0,
      2321281000.0,
      1783786000.0,
@@ -1007,13 +1000,6 @@
      8874715000.0,
      6593316000.0,
      null
-    ],
-    [
-     14110851000.0,
-     11729671000.0,
-     8874715000.0,
-     6593316000.0,
-     null
     ]
    ],
    "index": [
@@ -1025,7 +1011,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     3036708000.0,
-     2621764000.0,
-     1990109000.0,
-     1463778000.0,
-     null
-    ],
-    [
      2607440000.0,
      2321281000.0,
      1783786000.0,
@@ -1413,13 +1390,6 @@
      8874715000.0,
      6593316000.0,
      null
-    ],
-    [
-     14110851000.0,
-     11729671000.0,
-     8874715000.0,
-     6593316000.0,
-     null
     ]
    ],
    "index": [
@@ -1431,7 +1401,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1470,12 +1439,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:14:58Z",
+ "fetched_at": "2026-12-10T02:06:08Z",
  "key": "statements|yahoo|AURIONPRO|annual|v1",
  "version": "v1"
 }

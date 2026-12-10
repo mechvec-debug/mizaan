@@ -705,13 +705,6 @@
      null
     ],
     [
-     356420000.0,
-     409509000.0,
-     624395000.0,
-     1126146000.0,
-     null
-    ],
-    [
      72225000.0,
      46196000.0,
      400887000.0,
@@ -980,13 +973,6 @@
     [
      3108366000.0,
      3341372000.0,
-     3272968000.0,
-     3311226000.0,
-     null
-    ],
-    [
-     3108366000.0,
-     3341372000.0,
      3270845000.0,
      3311226000.0,
      null
@@ -1001,7 +987,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     356420000.0,
-     409509000.0,
-     624395000.0,
-     1126146000.0,
-     null
-    ],
-    [
      72225000.0,
      46196000.0,
      400887000.0,
@@ -1386,13 +1363,6 @@
     [
      3108366000.0,
      3341372000.0,
-     3272968000.0,
-     3311226000.0,
-     null
-    ],
-    [
-     3108366000.0,
-     3341372000.0,
      3270845000.0,
      3311226000.0,
      null
@@ -1407,7 +1377,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:32:48Z",
+ "fetched_at": "2026-12-10T02:23:58Z",
  "key": "statements|yahoo|CHEMFAB|annual|v1",
  "version": "v1"
 }

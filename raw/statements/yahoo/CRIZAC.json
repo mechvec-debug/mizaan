@@ -689,13 +689,6 @@
      null
     ],
     [
-     3146458000.0,
-     2508563000.0,
-     2012160000.0,
-     1521580000.0,
-     null
-    ],
-    [
      2872830000.0,
      2052013000.0,
      1877830000.0,
@@ -960,13 +953,6 @@
      6348660000.0,
      4729740000.0,
      null
-    ],
-    [
-     10419697000.0,
-     8494910000.0,
-     6348660000.0,
-     4729740000.0,
-     null
     ]
    ],
    "index": [
@@ -978,7 +964,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     3146458000.0,
-     2508563000.0,
-     2012160000.0,
-     1521580000.0,
-     null
-    ],
-    [
      2872830000.0,
      2052013000.0,
      1877830000.0,
@@ -1358,13 +1335,6 @@
      6348660000.0,
      4729740000.0,
      null
-    ],
-    [
-     10419697000.0,
-     8494910000.0,
-     6348660000.0,
-     4729740000.0,
-     null
     ]
    ],
    "index": [
@@ -1376,7 +1346,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:37:06Z",
+ "fetched_at": "2026-12-10T02:28:16Z",
  "key": "statements|yahoo|CRIZAC|annual|v1",
  "version": "v1"
 }

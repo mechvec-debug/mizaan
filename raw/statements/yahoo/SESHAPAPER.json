@@ -713,13 +713,6 @@
      null
     ],
     [
-     1412000000.0,
-     1774100000.0,
-     3899500000.0,
-     5630500000.0,
-     null
-    ],
-    [
      961900000.0,
      1321300000.0,
      3461000000.0,
@@ -963,13 +956,6 @@
      17803400000.0,
      20517900000.0,
      null
-    ],
-    [
-     16905300000.0,
-     17306000000.0,
-     17803400000.0,
-     20517900000.0,
-     null
     ]
    ],
    "index": [
@@ -981,7 +967,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     1412000000.0,
-     1774100000.0,
-     3899500000.0,
-     5630500000.0,
-     null
-    ],
-    [
      961900000.0,
      1321300000.0,
      3461000000.0,
@@ -1337,13 +1314,6 @@
      17803400000.0,
      20517900000.0,
      null
-    ],
-    [
-     16905300000.0,
-     17306000000.0,
-     17803400000.0,
-     20517900000.0,
-     null
     ]
    ],
    "index": [
@@ -1355,7 +1325,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:35:00Z",
+ "fetched_at": "2026-12-10T04:26:16Z",
  "key": "statements|yahoo|SESHAPAPER|annual|v1",
  "version": "v1"
 }

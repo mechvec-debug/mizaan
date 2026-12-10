@@ -705,13 +705,6 @@
      null
     ],
     [
-     480592000.0,
-     405682000.0,
-     340580000.0,
-     222400000.0,
-     null
-    ],
-    [
      433647000.0,
      355013000.0,
      288955000.0,
@@ -983,13 +976,6 @@
      2944294000.0,
      2863000000.0,
      null
-    ],
-    [
-     3375946000.0,
-     3004926000.0,
-     2944294000.0,
-     2863000000.0,
-     null
     ]
    ],
    "index": [
@@ -1001,7 +987,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     480592000.0,
-     405682000.0,
-     340580000.0,
-     222400000.0,
-     null
-    ],
-    [
      433647000.0,
      355013000.0,
      288955000.0,
@@ -1389,13 +1366,6 @@
      2944294000.0,
      2863000000.0,
      null
-    ],
-    [
-     3375946000.0,
-     3004926000.0,
-     2944294000.0,
-     2863000000.0,
-     null
     ]
    ],
    "index": [
@@ -1407,7 +1377,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:16:12Z",
+ "fetched_at": "2026-12-10T04:07:28Z",
  "key": "statements|yahoo|PREMIERPOL|annual|v1",
  "version": "v1"
 }

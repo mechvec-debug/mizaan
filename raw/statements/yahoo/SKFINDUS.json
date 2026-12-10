@@ -301,10 +301,6 @@
      4119800000.0
     ],
     [
-     2528600000.0,
-     1738100000.0
-    ],
-    [
      2214800000.0,
      1645400000.0
     ],
@@ -407,10 +403,6 @@
     [
      33440200000.0,
      7206100000.0
-    ],
-    [
-     33440200000.0,
-     7206100000.0
     ]
    ],
    "index": [
@@ -422,7 +414,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -448,7 +439,6 @@
     "Depreciation Income Statement",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -492,10 +482,6 @@
      4119800000.0
     ],
     [
-     2528600000.0,
-     1738100000.0
-    ],
-    [
      2214800000.0,
      1645400000.0
     ],
@@ -598,10 +584,6 @@
     [
      33440200000.0,
      7206100000.0
-    ],
-    [
-     33440200000.0,
-     7206100000.0
     ]
    ],
    "index": [
@@ -613,7 +595,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -639,12 +620,11 @@
     "Depreciation Income Statement",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:41:16Z",
+ "fetched_at": "2026-12-10T04:32:32Z",
  "key": "statements|yahoo|SKFINDUS|annual|v1",
  "version": "v1"
 }

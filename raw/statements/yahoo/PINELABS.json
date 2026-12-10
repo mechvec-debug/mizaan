@@ -624,12 +624,6 @@
      3166210000.0
     ],
     [
-     4864900000.0,
-     2302200000.0,
-     286350000.0,
-     603440000.0
-    ],
-    [
      2163600000.0,
      -618700000.0,
      -3341380000.0,
@@ -856,12 +850,6 @@
      19048000000.0,
      14331190000.0,
      13537120000.0
-    ],
-    [
-     23962300000.0,
-     19048000000.0,
-     14331190000.0,
-     13537120000.0
     ]
    ],
    "index": [
@@ -873,7 +861,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -911,7 +898,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -973,12 +959,6 @@
      3166210000.0
     ],
     [
-     4864900000.0,
-     2302200000.0,
-     286350000.0,
-     603440000.0
-    ],
-    [
      2163600000.0,
      -618700000.0,
      -3341380000.0,
@@ -1205,12 +1185,6 @@
      19048000000.0,
      14331190000.0,
      13537120000.0
-    ],
-    [
-     23962300000.0,
-     19048000000.0,
-     14331190000.0,
-     13537120000.0
     ]
    ],
    "index": [
@@ -1222,7 +1196,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1260,12 +1233,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:11:48Z",
+ "fetched_at": "2026-12-10T04:03:04Z",
  "key": "statements|yahoo|PINELABS|annual|v1",
  "version": "v1"
 }

@@ -720,12 +720,6 @@
      19067330000.0
     ],
     [
-     1865150000.0,
-     3048010000.0,
-     2844780000.0,
-     2564630000.0
-    ],
-    [
      1098800000.0,
      1807760000.0,
      1768700000.0,
@@ -952,12 +946,6 @@
      29770320000.0,
      28360750000.0,
      27868210000.0
-    ],
-    [
-     27706790000.0,
-     29770320000.0,
-     28360750000.0,
-     27868210000.0
     ]
    ],
    "index": [
@@ -969,7 +957,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1007,7 +994,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1069,12 +1055,6 @@
      19067330000.0
     ],
     [
-     1865150000.0,
-     3048010000.0,
-     2844780000.0,
-     2564630000.0
-    ],
-    [
      1098800000.0,
      1807760000.0,
      1768700000.0,
@@ -1301,12 +1281,6 @@
      29770320000.0,
      28360750000.0,
      27868210000.0
-    ],
-    [
-     27706790000.0,
-     29770320000.0,
-     28360750000.0,
-     27868210000.0
     ]
    ],
    "index": [
@@ -1318,7 +1292,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1356,12 +1329,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:43:28Z",
+ "fetched_at": "2026-12-10T03:34:44Z",
  "key": "statements|yahoo|LXCHEM|annual|v1",
  "version": "v1"
 }

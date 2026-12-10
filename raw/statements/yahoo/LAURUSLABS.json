@@ -745,13 +745,6 @@
      null
     ],
     [
-     18229800000.0,
-     11209800000.0,
-     7927000000.0,
-     15559100000.0,
-     null
-    ],
-    [
      13429300000.0,
      6908800000.0,
      4081200000.0,
@@ -1023,13 +1016,6 @@
      50018000000.0,
      60142200000.0,
      null
-    ],
-    [
-     67212300000.0,
-     55078600000.0,
-     50018000000.0,
-     60142200000.0,
-     null
     ]
    ],
    "index": [
@@ -1041,7 +1027,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     18229800000.0,
-     11209800000.0,
-     7927000000.0,
-     15559100000.0,
-     null
-    ],
-    [
      13429300000.0,
      6908800000.0,
      4081200000.0,
@@ -1429,13 +1406,6 @@
      50018000000.0,
      60142200000.0,
      null
-    ],
-    [
-     67212300000.0,
-     55078600000.0,
-     50018000000.0,
-     60142200000.0,
-     null
     ]
    ],
    "index": [
@@ -1447,7 +1417,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:40:06Z",
+ "fetched_at": "2026-12-10T03:31:22Z",
  "key": "statements|yahoo|LAURUSLABS|annual|v1",
  "version": "v1"
 }

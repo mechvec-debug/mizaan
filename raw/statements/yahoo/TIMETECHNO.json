@@ -680,12 +680,6 @@
      31196737000.0
     ],
     [
-     8793902000.0,
-     7726650000.0,
-     6897089000.0,
-     5682435000.0
-    ],
-    [
      6960554000.0,
      6029944000.0,
      5171280000.0,
@@ -906,12 +900,6 @@
      54570411000.0,
      49925007000.0,
      42894428000.0
-    ],
-    [
-     61052049000.0,
-     54570411000.0,
-     49925007000.0,
-     42894428000.0
     ]
    ],
    "index": [
@@ -923,7 +911,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -960,7 +947,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1022,12 +1008,6 @@
      31196737000.0
     ],
     [
-     8793902000.0,
-     7726650000.0,
-     6897089000.0,
-     5682435000.0
-    ],
-    [
      6960554000.0,
      6029944000.0,
      5171280000.0,
@@ -1248,12 +1228,6 @@
      54570411000.0,
      49925007000.0,
      42894428000.0
-    ],
-    [
-     61052049000.0,
-     54570411000.0,
-     49925007000.0,
-     42894428000.0
     ]
    ],
    "index": [
@@ -1265,7 +1239,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1302,12 +1275,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:58:42Z",
+ "fetched_at": "2026-12-10T04:49:58Z",
  "key": "statements|yahoo|TIMETECHNO|annual|v1",
  "version": "v1"
 }

@@ -737,13 +737,6 @@
      null
     ],
     [
-     1425876000.0,
-     2615507000.0,
-     2133255000.0,
-     1513600000.0,
-     null
-    ],
-    [
      1323751000.0,
      2519322000.0,
      2067941000.0,
@@ -1008,13 +1001,6 @@
      7933108000.0,
      5381001000.0,
      null
-    ],
-    [
-     7327472000.0,
-     9724919000.0,
-     7933108000.0,
-     5381001000.0,
-     null
     ]
    ],
    "index": [
@@ -1026,7 +1012,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     1425876000.0,
-     2615507000.0,
-     2133255000.0,
-     1513600000.0,
-     null
-    ],
-    [
      1323751000.0,
      2519322000.0,
      2067941000.0,
@@ -1406,13 +1383,6 @@
      7933108000.0,
      5381001000.0,
      null
-    ],
-    [
-     7327472000.0,
-     9724919000.0,
-     7933108000.0,
-     5381001000.0,
-     null
     ]
    ],
    "index": [
@@ -1424,7 +1394,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:47:58Z",
+ "fetched_at": "2026-12-10T02:39:08Z",
  "key": "statements|yahoo|EMSLIMITED|annual|v1",
  "version": "v1"
 }

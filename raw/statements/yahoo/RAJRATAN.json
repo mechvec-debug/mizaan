@@ -681,13 +681,6 @@
      null
     ],
     [
-     1427600000.0,
-     1240500000.0,
-     1310700000.0,
-     1630300000.0,
-     null
-    ],
-    [
      1145600000.0,
      1009400000.0,
      1133500000.0,
@@ -949,13 +942,6 @@
     [
      11551600000.0,
      9342800000.0,
-     8892700000.0,
-     8949700000.0,
-     null
-    ],
-    [
-     11551600000.0,
-     9342800000.0,
      8904500000.0,
      8949700000.0,
      null
@@ -970,7 +956,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +993,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,13 +1063,6 @@
      null
     ],
     [
-     1427600000.0,
-     1240500000.0,
-     1310700000.0,
-     1630300000.0,
-     null
-    ],
-    [
      1145600000.0,
      1009400000.0,
      1133500000.0,
@@ -1347,13 +1324,6 @@
     [
      11551600000.0,
      9342800000.0,
-     8892700000.0,
-     8949700000.0,
-     null
-    ],
-    [
-     11551600000.0,
-     9342800000.0,
      8904500000.0,
      8949700000.0,
      null
@@ -1368,7 +1338,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1406,12 +1375,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:20:52Z",
+ "fetched_at": "2026-12-10T04:12:08Z",
  "key": "statements|yahoo|RAJRATAN|annual|v1",
  "version": "v1"
 }

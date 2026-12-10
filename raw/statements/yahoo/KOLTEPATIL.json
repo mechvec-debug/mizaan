@@ -659,12 +659,6 @@
      7722800000.0
     ],
     [
-     2273600000.0,
-     411800000.0,
-     2182500000.0,
-     1967100000.0
-    ],
-    [
      2091400000.0,
      203700000.0,
      2066900000.0,
@@ -891,12 +885,6 @@
      13714800000.0,
      14881700000.0,
      11174800000.0
-    ],
-    [
-     17173800000.0,
-     13714800000.0,
-     14881700000.0,
-     11174800000.0
     ]
    ],
    "index": [
@@ -908,7 +896,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -946,7 +933,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1008,12 +994,6 @@
      7722800000.0
     ],
     [
-     2273600000.0,
-     411800000.0,
-     2182500000.0,
-     1967100000.0
-    ],
-    [
      2091400000.0,
      203700000.0,
      2066900000.0,
@@ -1240,12 +1220,6 @@
      13714800000.0,
      14881700000.0,
      11174800000.0
-    ],
-    [
-     17173800000.0,
-     13714800000.0,
-     14881700000.0,
-     11174800000.0
     ]
    ],
    "index": [
@@ -1257,7 +1231,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1295,12 +1268,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:35:30Z",
+ "fetched_at": "2026-12-10T03:26:46Z",
  "key": "statements|yahoo|KOLTEPATIL|annual|v1",
  "version": "v1"
 }

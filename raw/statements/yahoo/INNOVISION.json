@@ -554,12 +554,6 @@
      2217290000.0
     ],
     [
-     611320000.0,
-     517510000.0,
-     181750000.0,
-     151520000.0
-    ],
-    [
      588810000.0,
      492290000.0,
      164280000.0,
@@ -786,12 +780,6 @@
      8931310000.0,
      5103260000.0,
      2555650000.0
-    ],
-    [
-     9807760000.0,
-     8931310000.0,
-     5103260000.0,
-     2555650000.0
     ]
    ],
    "index": [
@@ -803,7 +791,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -841,7 +828,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -903,12 +889,6 @@
      2217290000.0
     ],
     [
-     611320000.0,
-     517510000.0,
-     181750000.0,
-     151520000.0
-    ],
-    [
      588810000.0,
      492290000.0,
      164280000.0,
@@ -1135,12 +1115,6 @@
      8931310000.0,
      5103260000.0,
      2555650000.0
-    ],
-    [
-     9807760000.0,
-     8931310000.0,
-     5103260000.0,
-     2555650000.0
     ]
    ],
    "index": [
@@ -1152,7 +1126,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1190,12 +1163,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:20:04Z",
+ "fetched_at": "2026-12-10T03:11:20Z",
  "key": "statements|yahoo|INNOVISION|annual|v1",
  "version": "v1"
 }

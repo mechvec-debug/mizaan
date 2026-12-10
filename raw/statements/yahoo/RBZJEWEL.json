@@ -649,13 +649,6 @@
      null
     ],
     [
-     898456000.0,
-     643721000.0,
-     382207000.0,
-     386762000.0,
-     null
-    ],
-    [
      855256000.0,
      615288000.0,
      368551000.0,
@@ -927,13 +920,6 @@
      3274293000.0,
      2879278000.0,
      null
-    ],
-    [
-     6364802000.0,
-     5301152000.0,
-     3274293000.0,
-     2879278000.0,
-     null
     ]
    ],
    "index": [
@@ -945,7 +931,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     898456000.0,
-     643721000.0,
-     382207000.0,
-     386762000.0,
-     null
-    ],
-    [
      855256000.0,
      615288000.0,
      368551000.0,
@@ -1333,13 +1310,6 @@
      3274293000.0,
      2879278000.0,
      null
-    ],
-    [
-     6364802000.0,
-     5301152000.0,
-     3274293000.0,
-     2879278000.0,
-     null
     ]
    ],
    "index": [
@@ -1351,7 +1321,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:23:06Z",
+ "fetched_at": "2026-12-10T04:14:22Z",
  "key": "statements|yahoo|RBZJEWEL|annual|v1",
  "version": "v1"
 }

@@ -657,13 +657,6 @@
      null
     ],
     [
-     648979000.0,
-     462527000.0,
-     449631000.0,
-     531482000.0,
-     null
-    ],
-    [
      549199000.0,
      374419000.0,
      362510000.0,
@@ -918,13 +911,6 @@
     [
      2901671000.0,
      2368946000.0,
-     2084849000.0,
-     2147240000.0,
-     null
-    ],
-    [
-     2901671000.0,
-     2368946000.0,
      2107526000.0,
      2147240000.0,
      null
@@ -939,7 +925,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -976,7 +961,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1047,13 +1031,6 @@
      null
     ],
     [
-     648979000.0,
-     462527000.0,
-     449631000.0,
-     531482000.0,
-     null
-    ],
-    [
      549199000.0,
      374419000.0,
      362510000.0,
@@ -1308,13 +1285,6 @@
     [
      2901671000.0,
      2368946000.0,
-     2084849000.0,
-     2147240000.0,
-     null
-    ],
-    [
-     2901671000.0,
-     2368946000.0,
      2107526000.0,
      2147240000.0,
      null
@@ -1329,7 +1299,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1366,12 +1335,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:50:26Z",
+ "fetched_at": "2026-12-10T03:41:42Z",
  "key": "statements|yahoo|MENONBE|annual|v1",
  "version": "v1"
 }

@@ -753,13 +753,6 @@
      null
     ],
     [
-     52911000000.0,
-     43505000000.0,
-     31502000000.0,
-     18652000000.0,
-     null
-    ],
-    [
      50757000000.0,
      41923000000.0,
      30252000000.0,
@@ -1017,13 +1010,6 @@
      101977000000.0,
      93348000000.0,
      null
-    ],
-    [
-     162912000000.0,
-     136701000000.0,
-     101977000000.0,
-     93348000000.0,
-     null
     ]
    ],
    "index": [
@@ -1035,7 +1021,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1072,7 +1057,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1143,13 +1127,6 @@
      null
     ],
     [
-     52911000000.0,
-     43505000000.0,
-     31502000000.0,
-     18652000000.0,
-     null
-    ],
-    [
      50757000000.0,
      41923000000.0,
      30252000000.0,
@@ -1407,13 +1384,6 @@
      101977000000.0,
      93348000000.0,
      null
-    ],
-    [
-     162912000000.0,
-     136701000000.0,
-     101977000000.0,
-     93348000000.0,
-     null
     ]
    ],
    "index": [
@@ -1425,7 +1395,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:42:14Z",
+ "fetched_at": "2026-12-10T03:33:30Z",
  "key": "statements|yahoo|LODHA|annual|v1",
  "version": "v1"
 }

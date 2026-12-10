@@ -776,12 +776,6 @@
      1081660000000.0
     ],
     [
-     471510000000.0,
-     222490000000.0,
-     291830000000.0,
-     193890000000.0
-    ],
-    [
      375500000000.0,
      129400000000.0,
      210110000000.0,
@@ -1008,12 +1002,6 @@
      1665750000000.0,
      1725880000000.0,
      1636460000000.0
-    ],
-    [
-     1820370000000.0,
-     1665750000000.0,
-     1725880000000.0,
-     1636460000000.0
     ]
    ],
    "index": [
@@ -1025,7 +1013,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1063,7 +1050,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1125,12 +1111,6 @@
      1081660000000.0
     ],
     [
-     471510000000.0,
-     222490000000.0,
-     291830000000.0,
-     193890000000.0
-    ],
-    [
      375500000000.0,
      129400000000.0,
      210110000000.0,
@@ -1357,12 +1337,6 @@
      1665750000000.0,
      1725880000000.0,
      1636460000000.0
-    ],
-    [
-     1820370000000.0,
-     1665750000000.0,
-     1725880000000.0,
-     1636460000000.0
     ]
    ],
    "index": [
@@ -1374,7 +1348,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1412,12 +1385,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:28:52Z",
+ "fetched_at": "2026-12-10T03:20:08Z",
  "key": "statements|yahoo|JSWSTEEL|annual|v1",
  "version": "v1"
 }

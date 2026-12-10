@@ -368,12 +368,6 @@
      7220000.0
     ],
     [
-     16199350000.0,
-     12617730000.0,
-     null,
-     null
-    ],
-    [
      6524730000.0,
      4380430000.0,
      null,
@@ -594,12 +588,6 @@
      null,
      null,
      null
-    ],
-    [
-     24401800000.0,
-     null,
-     null,
-     null
     ]
    ],
    "index": [
@@ -611,7 +599,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -648,7 +635,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -710,12 +696,6 @@
      7220000.0
     ],
     [
-     16199350000.0,
-     12617730000.0,
-     null,
-     null
-    ],
-    [
      6524730000.0,
      4380430000.0,
      null,
@@ -936,12 +916,6 @@
      null,
      null,
      null
-    ],
-    [
-     24401800000.0,
-     null,
-     null,
-     null
     ]
    ],
    "index": [
@@ -953,7 +927,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -990,12 +963,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:13:22Z",
+ "fetched_at": "2026-12-10T05:04:44Z",
  "key": "statements|yahoo|WEWORK|annual|v1",
  "version": "v1"
 }

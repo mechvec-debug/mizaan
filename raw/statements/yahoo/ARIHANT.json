@@ -689,13 +689,6 @@
      null
     ],
     [
-     1082387000.0,
-     792737000.0,
-     437820000.0,
-     338103000.0,
-     null
-    ],
-    [
      1064267000.0,
      787626000.0,
      369420000.0,
@@ -946,13 +939,6 @@
      1240822000.0,
      642668000.0,
      null
-    ],
-    [
-     4119967000.0,
-     1987795000.0,
-     1240822000.0,
-     642668000.0,
-     null
     ]
    ],
    "index": [
@@ -964,7 +950,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     1082387000.0,
-     792737000.0,
-     437820000.0,
-     338103000.0,
-     null
-    ],
-    [
      1064267000.0,
      787626000.0,
      369420000.0,
@@ -1328,13 +1305,6 @@
      1240822000.0,
      642668000.0,
      null
-    ],
-    [
-     4119967000.0,
-     1987795000.0,
-     1240822000.0,
-     642668000.0,
-     null
     ]
    ],
    "index": [
@@ -1346,7 +1316,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:10:20Z",
+ "fetched_at": "2026-12-10T02:01:30Z",
  "key": "statements|yahoo|ARIHANT|annual|v1",
  "version": "v1"
 }

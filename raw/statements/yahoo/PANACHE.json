@@ -737,13 +737,6 @@
      null
     ],
     [
-     258790000.0,
-     112374000.0,
-     45692000.0,
-     63689000.0,
-     null
-    ],
-    [
      246187000.0,
      101545000.0,
      36854000.0,
@@ -1036,13 +1029,6 @@
      965425000.0,
      1117961000.0,
      null
-    ],
-    [
-     2429768000.0,
-     1161136000.0,
-     965425000.0,
-     1117961000.0,
-     null
     ]
    ],
    "index": [
@@ -1054,7 +1040,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1096,7 +1081,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1167,13 +1151,6 @@
      null
     ],
     [
-     258790000.0,
-     112374000.0,
-     45692000.0,
-     63689000.0,
-     null
-    ],
-    [
      246187000.0,
      101545000.0,
      36854000.0,
@@ -1466,13 +1443,6 @@
      965425000.0,
      1117961000.0,
      null
-    ],
-    [
-     2429768000.0,
-     1161136000.0,
-     965425000.0,
-     1117961000.0,
-     null
     ]
    ],
    "index": [
@@ -1484,7 +1454,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1526,12 +1495,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:07:44Z",
+ "fetched_at": "2026-12-10T03:59:00Z",
  "key": "statements|yahoo|PANACHE|annual|v1",
  "version": "v1"
 }

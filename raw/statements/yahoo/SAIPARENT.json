@@ -610,12 +610,6 @@
      579520000.0
     ],
     [
-     472170000.0,
-     400240000.0,
-     330980000.0,
-     187670000.0
-    ],
-    [
      303650000.0,
      318200000.0,
      236790000.0,
@@ -842,12 +836,6 @@
      1631050000.0,
      1537620000.0,
      967960000.0
-    ],
-    [
-     3809980000.0,
-     1631050000.0,
-     1537620000.0,
-     967960000.0
     ]
    ],
    "index": [
@@ -859,7 +847,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -897,7 +884,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -959,12 +945,6 @@
      579520000.0
     ],
     [
-     472170000.0,
-     400240000.0,
-     330980000.0,
-     187670000.0
-    ],
-    [
      303650000.0,
      318200000.0,
      236790000.0,
@@ -1191,12 +1171,6 @@
      1631050000.0,
      1537620000.0,
      967960000.0
-    ],
-    [
-     3809980000.0,
-     1631050000.0,
-     1537620000.0,
-     967960000.0
     ]
    ],
    "index": [
@@ -1208,7 +1182,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1246,12 +1219,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:30:16Z",
+ "fetched_at": "2026-12-10T04:21:32Z",
  "key": "statements|yahoo|SAIPARENT|annual|v1",
  "version": "v1"
 }

@@ -736,12 +736,6 @@
      5087522000.0
     ],
     [
-     3125354000.0,
-     3520957000.0,
-     3095662000.0,
-     2536804000.0
-    ],
-    [
      2780885000.0,
      3237526000.0,
      2836846000.0,
@@ -974,12 +968,6 @@
      15287086000.0,
      13182567000.0,
      12934822000.0
-    ],
-    [
-     15215894000.0,
-     15287086000.0,
-     13182567000.0,
-     12934822000.0
     ]
    ],
    "index": [
@@ -991,7 +979,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1030,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1092,12 +1078,6 @@
      5087522000.0
     ],
     [
-     3125354000.0,
-     3520957000.0,
-     3095662000.0,
-     2536804000.0
-    ],
-    [
      2780885000.0,
      3237526000.0,
      2836846000.0,
@@ -1330,12 +1310,6 @@
      15287086000.0,
      13182567000.0,
      12934822000.0
-    ],
-    [
-     15215894000.0,
-     15287086000.0,
-     13182567000.0,
-     12934822000.0
     ]
    ],
    "index": [
@@ -1347,7 +1321,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1386,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:56:36Z",
+ "fetched_at": "2026-12-10T02:47:46Z",
  "key": "statements|yahoo|GARFIBRES|annual|v1",
  "version": "v1"
 }

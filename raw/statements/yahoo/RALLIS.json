@@ -753,13 +753,6 @@
      null
     ],
     [
-     3777500000.0,
-     3196500000.0,
-     3274300000.0,
-     2316700000.0,
-     null
-    ],
-    [
      2606200000.0,
      1991600000.0,
      2133400000.0,
@@ -1031,13 +1024,6 @@
      26325400000.0,
      29549200000.0,
      null
-    ],
-    [
-     28722700000.0,
-     26398600000.0,
-     26325400000.0,
-     29549200000.0,
-     null
     ]
    ],
    "index": [
@@ -1049,7 +1035,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     3777500000.0,
-     3196500000.0,
-     3274300000.0,
-     2316700000.0,
-     null
-    ],
-    [
      2606200000.0,
      1991600000.0,
      2133400000.0,
@@ -1437,13 +1414,6 @@
      26325400000.0,
      29549200000.0,
      null
-    ],
-    [
-     28722700000.0,
-     26398600000.0,
-     26325400000.0,
-     29549200000.0,
-     null
     ]
    ],
    "index": [
@@ -1455,7 +1425,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1494,12 +1463,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:21:02Z",
+ "fetched_at": "2026-12-10T04:12:18Z",
  "key": "statements|yahoo|RALLIS|annual|v1",
  "version": "v1"
 }

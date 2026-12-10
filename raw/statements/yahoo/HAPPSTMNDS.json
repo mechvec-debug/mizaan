@@ -681,13 +681,6 @@
      null
     ],
     [
-     4697600000.0,
-     4436400000.0,
-     4352400000.0,
-     3736300000.0,
-     null
-    ],
-    [
      3815700000.0,
      3549400000.0,
      3769500000.0,
@@ -959,13 +952,6 @@
      16246600000.0,
      14292900000.0,
      null
-    ],
-    [
-     23151100000.0,
-     20608500000.0,
-     16246600000.0,
-     14292900000.0,
-     null
     ]
    ],
    "index": [
@@ -977,7 +963,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     4697600000.0,
-     4436400000.0,
-     4352400000.0,
-     3736300000.0,
-     null
-    ],
-    [
      3815700000.0,
      3549400000.0,
      3769500000.0,
@@ -1365,13 +1342,6 @@
      16246600000.0,
      14292900000.0,
      null
-    ],
-    [
-     23151100000.0,
-     20608500000.0,
-     16246600000.0,
-     14292900000.0,
-     null
     ]
    ],
    "index": [
@@ -1383,7 +1353,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:07:04Z",
+ "fetched_at": "2026-12-10T02:58:14Z",
  "key": "statements|yahoo|HAPPSTMNDS|annual|v1",
  "version": "v1"
 }

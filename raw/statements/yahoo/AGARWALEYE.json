@@ -729,13 +729,6 @@
      null
     ],
     [
-     6152200000.0,
-     4984500000.0,
-     4065600000.0,
-     2838600000.0,
-     null
-    ],
-    [
      3389800000.0,
      2677100000.0,
      2361900000.0,
@@ -1007,13 +1000,6 @@
      13276700000.0,
      10164820000.0,
      null
-    ],
-    [
-     20771300000.0,
-     17046100000.0,
-     13276700000.0,
-     10164820000.0,
-     null
     ]
    ],
    "index": [
@@ -1025,7 +1011,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     6152200000.0,
-     4984500000.0,
-     4065600000.0,
-     2838600000.0,
-     null
-    ],
-    [
      3389800000.0,
      2677100000.0,
      2361900000.0,
@@ -1413,13 +1390,6 @@
      13276700000.0,
      10164820000.0,
      null
-    ],
-    [
-     20771300000.0,
-     17046100000.0,
-     13276700000.0,
-     10164820000.0,
-     null
     ]
    ],
    "index": [
@@ -1431,7 +1401,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1470,12 +1439,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:03:46Z",
+ "fetched_at": "2026-12-10T01:54:56Z",
  "key": "statements|yahoo|AGARWALEYE|annual|v1",
  "version": "v1"
 }

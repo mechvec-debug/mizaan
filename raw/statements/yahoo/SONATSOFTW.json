@@ -688,12 +688,6 @@
      63325300000.0
     ],
     [
-     7840500000.0,
-     7590400000.0,
-     6772800000.0,
-     6737800000.0
-    ],
-    [
      6797900000.0,
      6375500000.0,
      5453500000.0,
@@ -926,12 +920,6 @@
      101344300000.0,
      86099500000.0,
      74468400000.0
-    ],
-    [
-     106756500000.0,
-     101344300000.0,
-     86099500000.0,
-     74468400000.0
     ]
    ],
    "index": [
@@ -943,7 +931,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -982,7 +969,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1044,12 +1030,6 @@
      63325300000.0
     ],
     [
-     7840500000.0,
-     7590400000.0,
-     6772800000.0,
-     6737800000.0
-    ],
-    [
      6797900000.0,
      6375500000.0,
      5453500000.0,
@@ -1282,12 +1262,6 @@
      101344300000.0,
      86099500000.0,
      74468400000.0
-    ],
-    [
-     106756500000.0,
-     101344300000.0,
-     86099500000.0,
-     74468400000.0
     ]
    ],
    "index": [
@@ -1299,7 +1273,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1338,12 +1311,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:43:30Z",
+ "fetched_at": "2026-12-10T04:34:46Z",
  "key": "statements|yahoo|SONATSOFTW|annual|v1",
  "version": "v1"
 }

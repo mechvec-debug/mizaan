@@ -744,12 +744,6 @@
      23900934000.0
     ],
     [
-     4513401000.0,
-     3854663000.0,
-     4758215000.0,
-     3229251000.0
-    ],
-    [
      4303475000.0,
      3620389000.0,
      4516482000.0,
@@ -964,12 +958,6 @@
      40345376000.0,
      40786548000.0,
      28914245000.0
-    ],
-    [
-     35708622000.0,
-     40345376000.0,
-     40786548000.0,
-     28914245000.0
     ]
    ],
    "index": [
@@ -981,7 +969,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1017,7 +1004,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,12 +1065,6 @@
      23900934000.0
     ],
     [
-     4513401000.0,
-     3854663000.0,
-     4758215000.0,
-     3229251000.0
-    ],
-    [
      4303475000.0,
      3620389000.0,
      4516482000.0,
@@ -1299,12 +1279,6 @@
      40345376000.0,
      40786548000.0,
      28914245000.0
-    ],
-    [
-     35708622000.0,
-     40345376000.0,
-     40786548000.0,
-     28914245000.0
     ]
    ],
    "index": [
@@ -1316,7 +1290,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1352,12 +1325,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:08:54Z",
+ "fetched_at": "2026-12-10T05:00:16Z",
  "key": "statements|yahoo|VINDHYATEL|annual|v1",
  "version": "v1"
 }

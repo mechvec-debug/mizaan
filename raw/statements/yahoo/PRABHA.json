@@ -696,12 +696,6 @@
      279231000.0
     ],
     [
-     8648000.0,
-     -14269000.0,
-     -8026000.0,
-     49918000.0
-    ],
-    [
      5276000.0,
      -18892000.0,
      -11876000.0,
@@ -904,12 +898,6 @@
      39464000.0,
      27270000.0,
      334537000.0
-    ],
-    [
-     60722000.0,
-     39464000.0,
-     27270000.0,
-     334537000.0
     ]
    ],
    "index": [
@@ -921,7 +909,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -955,7 +942,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1017,12 +1003,6 @@
      279231000.0
     ],
     [
-     8648000.0,
-     -14269000.0,
-     -8026000.0,
-     49918000.0
-    ],
-    [
      5276000.0,
      -18892000.0,
      -11876000.0,
@@ -1225,12 +1205,6 @@
      39464000.0,
      27270000.0,
      334537000.0
-    ],
-    [
-     60722000.0,
-     39464000.0,
-     27270000.0,
-     334537000.0
     ]
    ],
    "index": [
@@ -1242,7 +1216,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1276,12 +1249,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:14:48Z",
+ "fetched_at": "2026-12-10T04:06:04Z",
  "key": "statements|yahoo|PRABHA|annual|v1",
  "version": "v1"
 }

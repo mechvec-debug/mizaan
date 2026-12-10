@@ -609,13 +609,6 @@
      null
     ],
     [
-     -236510000.0,
-     -805500000.0,
-     357800000.0,
-     -568400000.0,
-     null
-    ],
-    [
      -374340000.0,
      -934160000.0,
      314650000.0,
@@ -873,13 +866,6 @@
      8750030000.0,
      5394670000.0,
      null
-    ],
-    [
-     11192320000.0,
-     11701740000.0,
-     8750030000.0,
-     5394670000.0,
-     null
     ]
    ],
    "index": [
@@ -891,7 +877,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -928,7 +913,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -999,13 +983,6 @@
      null
     ],
     [
-     -236510000.0,
-     -805500000.0,
-     357800000.0,
-     -568400000.0,
-     null
-    ],
-    [
      -374340000.0,
      -934160000.0,
      314650000.0,
@@ -1263,13 +1240,6 @@
      8750030000.0,
      5394670000.0,
      null
-    ],
-    [
-     11192320000.0,
-     11701740000.0,
-     8750030000.0,
-     5394670000.0,
-     null
     ]
    ],
    "index": [
@@ -1281,7 +1251,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1318,12 +1287,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:52:20Z",
+ "fetched_at": "2026-12-10T03:43:36Z",
  "key": "statements|yahoo|MOBIKWIK|annual|v1",
  "version": "v1"
 }

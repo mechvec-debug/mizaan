@@ -712,12 +712,6 @@
      2345910000.0
     ],
     [
-     964740000.0,
-     361340000.0,
-     753240000.0,
-     623310000.0
-    ],
-    [
      596270000.0,
      84750000.0,
      497190000.0,
@@ -944,12 +938,6 @@
      3799010000.0,
      3904950000.0,
      4208910000.0
-    ],
-    [
-     5006200000.0,
-     3799010000.0,
-     3904950000.0,
-     4208910000.0
     ]
    ],
    "index": [
@@ -961,7 +949,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -999,7 +986,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1061,12 +1047,6 @@
      2345910000.0
     ],
     [
-     964740000.0,
-     361340000.0,
-     753240000.0,
-     623310000.0
-    ],
-    [
      596270000.0,
      84750000.0,
      497190000.0,
@@ -1293,12 +1273,6 @@
      3799010000.0,
      3904950000.0,
      4208910000.0
-    ],
-    [
-     5006200000.0,
-     3799010000.0,
-     3904950000.0,
-     4208910000.0
     ]
    ],
    "index": [
@@ -1310,7 +1284,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1348,12 +1321,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:55:04Z",
+ "fetched_at": "2026-12-10T04:46:20Z",
  "key": "statements|yahoo|TATVA|annual|v1",
  "version": "v1"
 }

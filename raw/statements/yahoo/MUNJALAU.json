@@ -697,13 +697,6 @@
      null
     ],
     [
-     1606140000.0,
-     1312190000.0,
-     1399515000.0,
-     1454394000.0,
-     null
-    ],
-    [
      951795000.0,
      721146000.0,
      842318000.0,
@@ -982,13 +975,6 @@
      18681838000.0,
      19680592000.0,
      null
-    ],
-    [
-     22329116000.0,
-     20462648000.0,
-     18681838000.0,
-     19680592000.0,
-     null
     ]
    ],
    "index": [
@@ -1000,7 +986,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     1606140000.0,
-     1312190000.0,
-     1399515000.0,
-     1454394000.0,
-     null
-    ],
-    [
      951795000.0,
      721146000.0,
      842318000.0,
@@ -1396,13 +1373,6 @@
      18681838000.0,
      19680592000.0,
      null
-    ],
-    [
-     22329116000.0,
-     20462648000.0,
-     18681838000.0,
-     19680592000.0,
-     null
     ]
    ],
    "index": [
@@ -1414,7 +1384,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:55:00Z",
+ "fetched_at": "2026-12-10T03:46:16Z",
  "key": "statements|yahoo|MUNJALAU|annual|v1",
  "version": "v1"
 }

@@ -688,12 +688,6 @@
      7010830000.0
     ],
     [
-     2501310000.0,
-     1980390000.0,
-     1666830000.0,
-     1218080000.0
-    ],
-    [
      2049520000.0,
      1732600000.0,
      1507260000.0,
@@ -914,12 +908,6 @@
      12344230000.0,
      10769590000.0,
      9253980000.0
-    ],
-    [
-     16039070000.0,
-     12344230000.0,
-     10769590000.0,
-     9253980000.0
     ]
    ],
    "index": [
@@ -931,7 +919,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -968,7 +955,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1030,12 +1016,6 @@
      7010830000.0
     ],
     [
-     2501310000.0,
-     1980390000.0,
-     1666830000.0,
-     1218080000.0
-    ],
-    [
      2049520000.0,
      1732600000.0,
      1507260000.0,
@@ -1256,12 +1236,6 @@
      12344230000.0,
      10769590000.0,
      9253980000.0
-    ],
-    [
-     16039070000.0,
-     12344230000.0,
-     10769590000.0,
-     9253980000.0
     ]
    ],
    "index": [
@@ -1273,7 +1247,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1310,12 +1283,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:19:44Z",
+ "fetched_at": "2026-12-10T03:11:00Z",
  "key": "statements|yahoo|INNOVACAP|annual|v1",
  "version": "v1"
 }

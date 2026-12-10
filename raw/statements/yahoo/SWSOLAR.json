@@ -665,13 +665,6 @@
      null
     ],
     [
-     -1156200000.0,
-     2711700000.0,
-     476400000.0,
-     -10435000000.0,
-     null
-    ],
-    [
      -1272000000.0,
      2565900000.0,
      308300000.0,
@@ -943,13 +936,6 @@
      30351100000.0,
      20133600000.0,
      null
-    ],
-    [
-     75458100000.0,
-     63000900000.0,
-     30351100000.0,
-     20133600000.0,
-     null
     ]
    ],
    "index": [
@@ -961,7 +947,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     -1156200000.0,
-     2711700000.0,
-     476400000.0,
-     -10435000000.0,
-     null
-    ],
-    [
      -1272000000.0,
      2565900000.0,
      308300000.0,
@@ -1349,13 +1326,6 @@
      30351100000.0,
      20133600000.0,
      null
-    ],
-    [
-     75458100000.0,
-     63000900000.0,
-     30351100000.0,
-     20133600000.0,
-     null
     ]
    ],
    "index": [
@@ -1367,7 +1337,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1406,12 +1375,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:52:20Z",
+ "fetched_at": "2026-12-10T04:43:36Z",
  "key": "statements|yahoo|SWSOLAR|annual|v1",
  "version": "v1"
 }

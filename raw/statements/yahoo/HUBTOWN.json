@@ -769,13 +769,6 @@
      null
     ],
     [
-     3367625000.0,
-     2340390000.0,
-     22734000.0,
-     910790000.0,
-     null
-    ],
-    [
      3336591000.0,
      2313710000.0,
      -7383000.0,
@@ -1054,13 +1047,6 @@
      2109920000.0,
      2918089000.0,
      null
-    ],
-    [
-     5869065000.0,
-     3966760000.0,
-     2109920000.0,
-     2918089000.0,
-     null
     ]
    ],
    "index": [
@@ -1072,7 +1058,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1112,7 +1097,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1183,13 +1167,6 @@
      null
     ],
     [
-     3367625000.0,
-     2340390000.0,
-     22734000.0,
-     910790000.0,
-     null
-    ],
-    [
      3336591000.0,
      2313710000.0,
      -7383000.0,
@@ -1468,13 +1445,6 @@
      2109920000.0,
      2918089000.0,
      null
-    ],
-    [
-     5869065000.0,
-     3966760000.0,
-     2109920000.0,
-     2918089000.0,
-     null
     ]
    ],
    "index": [
@@ -1486,7 +1456,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1526,12 +1495,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:13:50Z",
+ "fetched_at": "2026-12-10T03:05:06Z",
  "key": "statements|yahoo|HUBTOWN|annual|v1",
  "version": "v1"
 }

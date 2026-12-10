@@ -705,13 +705,6 @@
      null
     ],
     [
-     1805340000.0,
-     780790000.0,
-     283759000.0,
-     130401000.0,
-     null
-    ],
-    [
      1553800000.0,
      676280000.0,
      199143000.0,
@@ -990,13 +983,6 @@
      3659212000.0,
      1617129000.0,
      null
-    ],
-    [
-     16180620000.0,
-     6622240000.0,
-     3659212000.0,
-     1617129000.0,
-     null
     ]
    ],
    "index": [
@@ -1008,7 +994,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     1805340000.0,
-     780790000.0,
-     283759000.0,
-     130401000.0,
-     null
-    ],
-    [
      1553800000.0,
      676280000.0,
      199143000.0,
@@ -1404,13 +1381,6 @@
      3659212000.0,
      1617129000.0,
      null
-    ],
-    [
-     16180620000.0,
-     6622240000.0,
-     3659212000.0,
-     1617129000.0,
-     null
     ]
    ],
    "index": [
@@ -1422,7 +1392,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:43:00Z",
+ "fetched_at": "2026-12-10T04:34:16Z",
  "key": "statements|yahoo|SOLEX|annual|v1",
  "version": "v1"
 }

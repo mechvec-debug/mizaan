@@ -656,12 +656,6 @@
      593825000.0
     ],
     [
-     728650000.0,
-     738544000.0,
-     849496000.0,
-     859018000.0
-    ],
-    [
      514811000.0,
      588841000.0,
      711116000.0,
@@ -876,12 +870,6 @@
      2095332000.0,
      2048439000.0,
      2107732000.0
-    ],
-    [
-     2170880000.0,
-     2095332000.0,
-     2048439000.0,
-     2107732000.0
     ]
    ],
    "index": [
@@ -893,7 +881,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -929,7 +916,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -991,12 +977,6 @@
      593825000.0
     ],
     [
-     728650000.0,
-     738544000.0,
-     849496000.0,
-     859018000.0
-    ],
-    [
      514811000.0,
      588841000.0,
      711116000.0,
@@ -1211,12 +1191,6 @@
      2095332000.0,
      2048439000.0,
      2107732000.0
-    ],
-    [
-     2170880000.0,
-     2095332000.0,
-     2048439000.0,
-     2107732000.0
     ]
    ],
    "index": [
@@ -1228,7 +1202,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1264,12 +1237,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:09:34Z",
+ "fetched_at": "2026-12-10T04:00:50Z",
  "key": "statements|yahoo|PAUSHAKLTD|annual|v1",
  "version": "v1"
 }

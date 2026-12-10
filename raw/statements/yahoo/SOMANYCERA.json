@@ -728,12 +728,6 @@
      17986876000.0
     ],
     [
-     2613889000.0,
-     2268369000.0,
-     2617761000.0,
-     2010699000.0
-    ],
-    [
      1539064000.0,
      1365811000.0,
      1892639000.0,
@@ -966,12 +960,6 @@
      26433136000.0,
      25904936000.0,
      24650430000.0
-    ],
-    [
-     27705064000.0,
-     26433136000.0,
-     25904936000.0,
-     24650430000.0
     ]
    ],
    "index": [
@@ -983,7 +971,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1022,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1084,12 +1070,6 @@
      17986876000.0
     ],
     [
-     2613889000.0,
-     2268369000.0,
-     2617761000.0,
-     2010699000.0
-    ],
-    [
      1539064000.0,
      1365811000.0,
      1892639000.0,
@@ -1322,12 +1302,6 @@
      26433136000.0,
      25904936000.0,
      24650430000.0
-    ],
-    [
-     27705064000.0,
-     26433136000.0,
-     25904936000.0,
-     24650430000.0
     ]
    ],
    "index": [
@@ -1339,7 +1313,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1378,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:43:10Z",
+ "fetched_at": "2026-12-10T04:34:26Z",
  "key": "statements|yahoo|SOMANYCERA|annual|v1",
  "version": "v1"
 }

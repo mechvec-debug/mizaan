@@ -792,12 +792,6 @@
      119424200000.0
     ],
     [
-     183956400000.0,
-     165588800000.0,
-     138831500000.0,
-     121108600000.0
-    ],
-    [
      154577900000.0,
      139834900000.0,
      113263600000.0,
@@ -1030,12 +1024,6 @@
      520412500000.0,
      477584500000.0,
      432788700000.0
-    ],
-    [
-     582201100000.0,
-     520412500000.0,
-     477584500000.0,
-     432788700000.0
     ]
    ],
    "index": [
@@ -1047,7 +1035,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1086,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1148,12 +1134,6 @@
      119424200000.0
     ],
     [
-     183956400000.0,
-     165588800000.0,
-     138831500000.0,
-     121108600000.0
-    ],
-    [
      154577900000.0,
      139834900000.0,
      113263600000.0,
@@ -1386,12 +1366,6 @@
      520412500000.0,
      477584500000.0,
      432788700000.0
-    ],
-    [
-     582201100000.0,
-     520412500000.0,
-     477584500000.0,
-     432788700000.0
     ]
    ],
    "index": [
@@ -1403,7 +1377,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1442,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:49:30Z",
+ "fetched_at": "2026-12-10T04:40:46Z",
  "key": "statements|yahoo|SUNPHARMA|annual|v1",
  "version": "v1"
 }

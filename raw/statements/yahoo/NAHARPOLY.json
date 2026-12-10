@@ -640,12 +640,6 @@
      5620726000.0
     ],
     [
-     1308797000.0,
-     940297000.0,
-     318749000.0,
-     864078000.0
-    ],
-    [
      984048000.0,
      615260000.0,
      -5511000.0,
@@ -854,12 +848,6 @@
      6633020000.0,
      5972465000.0,
      7198158000.0
-    ],
-    [
-     7019530000.0,
-     6633020000.0,
-     5972465000.0,
-     7198158000.0
     ]
    ],
    "index": [
@@ -871,7 +859,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -906,7 +893,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -968,12 +954,6 @@
      5620726000.0
     ],
     [
-     1308797000.0,
-     940297000.0,
-     318749000.0,
-     864078000.0
-    ],
-    [
      984048000.0,
      615260000.0,
      -5511000.0,
@@ -1182,12 +1162,6 @@
      6633020000.0,
      5972465000.0,
      7198158000.0
-    ],
-    [
-     7019530000.0,
-     6633020000.0,
-     5972465000.0,
-     7198158000.0
     ]
    ],
    "index": [
@@ -1199,7 +1173,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1234,12 +1207,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:55:54Z",
+ "fetched_at": "2026-12-10T03:47:10Z",
  "key": "statements|yahoo|NAHARPOLY|annual|v1",
  "version": "v1"
 }

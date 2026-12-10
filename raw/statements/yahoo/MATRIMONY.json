@@ -658,13 +658,6 @@
      null
     ],
     [
-     748100000.0,
-     917800000.0,
-     981800000.0,
-     916800000.0,
-     null
-    ],
-    [
      478200000.0,
      625200000.0,
      697800000.0,
@@ -908,13 +901,6 @@
      4813600000.0,
      4557700000.0,
      null
-    ],
-    [
-     4599900000.0,
-     4558400000.0,
-     4813600000.0,
-     4557700000.0,
-     null
     ]
    ],
    "index": [
@@ -925,7 +911,6 @@
     "Total Unusual Items Excluding Goodwill",
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -960,7 +945,6 @@
     "Selling General And Administration",
     "Selling And Marketing Expense",
     "General And Administrative Expense",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1024,13 +1008,6 @@
      null
     ],
     [
-     748100000.0,
-     917800000.0,
-     981800000.0,
-     916800000.0,
-     null
-    ],
-    [
      478200000.0,
      625200000.0,
      697800000.0,
@@ -1274,13 +1251,6 @@
      4813600000.0,
      4557700000.0,
      null
-    ],
-    [
-     4599900000.0,
-     4558400000.0,
-     4813600000.0,
-     4557700000.0,
-     null
     ]
    ],
    "index": [
@@ -1291,7 +1261,6 @@
     "Total Unusual Items Excluding Goodwill",
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1326,12 +1295,11 @@
     "Selling General And Administration",
     "Selling And Marketing Expense",
     "General And Administrative Expense",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:48:12Z",
+ "fetched_at": "2026-12-10T03:39:28Z",
  "key": "statements|yahoo|MATRIMONY|annual|v1",
  "version": "v1"
 }

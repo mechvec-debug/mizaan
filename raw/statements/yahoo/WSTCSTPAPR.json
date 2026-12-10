@@ -745,13 +745,6 @@
      null
     ],
     [
-     5250774000.0,
-     6857856000.0,
-     12599205000.0,
-     17012217000.0,
-     null
-    ],
-    [
      2767702000.0,
      4759120000.0,
      10748163000.0,
@@ -1030,13 +1023,6 @@
      44221918000.0,
      48945279000.0,
      null
-    ],
-    [
-     42631654000.0,
-     40335573000.0,
-     44221918000.0,
-     48945279000.0,
-     null
     ]
    ],
    "index": [
@@ -1048,7 +1034,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     5250774000.0,
-     6857856000.0,
-     12599205000.0,
-     17012217000.0,
-     null
-    ],
-    [
      2767702000.0,
      4759120000.0,
      10748163000.0,
@@ -1444,13 +1421,6 @@
      44221918000.0,
      48945279000.0,
      null
-    ],
-    [
-     42631654000.0,
-     40335573000.0,
-     44221918000.0,
-     48945279000.0,
-     null
     ]
    ],
    "index": [
@@ -1462,7 +1432,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1502,12 +1471,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:14:36Z",
+ "fetched_at": "2026-12-10T05:05:58Z",
  "key": "statements|yahoo|WSTCSTPAPR|annual|v1",
  "version": "v1"
 }

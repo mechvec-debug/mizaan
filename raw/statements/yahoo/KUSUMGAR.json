@@ -589,12 +589,6 @@
      1457610000.0
     ],
     [
-     2058780000.0,
-     1980950000.0,
-     1362730000.0,
-     688220000.0
-    ],
-    [
      1591890000.0,
      1639050000.0,
      1191760000.0,
@@ -815,12 +809,6 @@
      7700950000.0,
      4556940000.0,
      2953520000.0
-    ],
-    [
-     6748140000.0,
-     7700950000.0,
-     4556940000.0,
-     2953520000.0
     ]
    ],
    "index": [
@@ -832,7 +820,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -869,7 +856,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -931,12 +917,6 @@
      1457610000.0
     ],
     [
-     2058780000.0,
-     1980950000.0,
-     1362730000.0,
-     688220000.0
-    ],
-    [
      1591890000.0,
      1639050000.0,
      1191760000.0,
@@ -1157,12 +1137,6 @@
      7700950000.0,
      4556940000.0,
      2953520000.0
-    ],
-    [
-     6748140000.0,
-     7700950000.0,
-     4556940000.0,
-     2953520000.0
     ]
    ],
    "index": [
@@ -1174,7 +1148,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1211,12 +1184,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:20:02Z",
+ "fetched_at": "2026-12-10T05:11:18Z",
  "key": "statements|yahoo|KUSUMGAR|annual|v1",
  "version": "v1"
 }

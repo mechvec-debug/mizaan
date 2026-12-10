@@ -785,13 +785,6 @@
      null
     ],
     [
-     16611700000.0,
-     14625600000.0,
-     10755400000.0,
-     17194000000.0,
-     null
-    ],
-    [
      11588100000.0,
      10523900000.0,
      7726100000.0,
@@ -1056,13 +1049,6 @@
      108651200000.0,
      114793300000.0,
      null
-    ],
-    [
-     134605300000.0,
-     119954900000.0,
-     108651200000.0,
-     114793300000.0,
-     null
     ]
    ],
    "index": [
@@ -1074,7 +1060,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1112,7 +1097,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1183,13 +1167,6 @@
      null
     ],
     [
-     16611700000.0,
-     14625600000.0,
-     10755400000.0,
-     17194000000.0,
-     null
-    ],
-    [
      11588100000.0,
      10523900000.0,
      7726100000.0,
@@ -1454,13 +1431,6 @@
      108651200000.0,
      114793300000.0,
      null
-    ],
-    [
-     134605300000.0,
-     119954900000.0,
-     108651200000.0,
-     114793300000.0,
-     null
     ]
    ],
    "index": [
@@ -1472,7 +1442,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1510,12 +1479,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:38:56Z",
+ "fetched_at": "2026-12-10T02:30:06Z",
  "key": "statements|yahoo|DCMSHRIRAM|annual|v1",
  "version": "v1"
 }

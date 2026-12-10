@@ -697,13 +697,6 @@
      null
     ],
     [
-     10257310000.0,
-     4095500000.0,
-     4064520000.0,
-     3391340000.0,
-     null
-    ],
-    [
      9437670000.0,
      3414250000.0,
      3463430000.0,
@@ -968,13 +961,6 @@
      52316890000.0,
      40697480000.0,
      null
-    ],
-    [
-     84166160000.0,
-     63183930000.0,
-     52316890000.0,
-     40697480000.0,
-     null
     ]
    ],
    "index": [
@@ -986,7 +972,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     10257310000.0,
-     4095500000.0,
-     4064520000.0,
-     3391340000.0,
-     null
-    ],
-    [
      9437670000.0,
      3414250000.0,
      3463430000.0,
@@ -1366,13 +1343,6 @@
      52316890000.0,
      40697480000.0,
      null
-    ],
-    [
-     84166160000.0,
-     63183930000.0,
-     52316890000.0,
-     40697480000.0,
-     null
     ]
    ],
    "index": [
@@ -1384,7 +1354,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:34:30Z",
+ "fetched_at": "2026-12-10T04:25:46Z",
  "key": "statements|yahoo|SENCO|annual|v1",
  "version": "v1"
 }

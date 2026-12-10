@@ -672,12 +672,6 @@
      3086273000.0
     ],
     [
-     1296447000.0,
-     1105243000.0,
-     1198828000.0,
-     1157918000.0
-    ],
-    [
      1167439000.0,
      979755000.0,
      1019621000.0,
@@ -892,12 +886,6 @@
      3687540000.0,
      4007507000.0,
      4643643000.0
-    ],
-    [
-     4173523000.0,
-     3687540000.0,
-     4007507000.0,
-     4643643000.0
     ]
    ],
    "index": [
@@ -909,7 +897,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -945,7 +932,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1007,12 +993,6 @@
      3086273000.0
     ],
     [
-     1296447000.0,
-     1105243000.0,
-     1198828000.0,
-     1157918000.0
-    ],
-    [
      1167439000.0,
      979755000.0,
      1019621000.0,
@@ -1227,12 +1207,6 @@
      3687540000.0,
      4007507000.0,
      4643643000.0
-    ],
-    [
-     4173523000.0,
-     3687540000.0,
-     4007507000.0,
-     4643643000.0
     ]
    ],
    "index": [
@@ -1244,7 +1218,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1280,12 +1253,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:46:40Z",
+ "fetched_at": "2026-12-10T04:37:56Z",
  "key": "statements|yahoo|STEELCAS|annual|v1",
  "version": "v1"
 }

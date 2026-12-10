@@ -736,12 +736,6 @@
      11448480000.0
     ],
     [
-     1998810000.0,
-     1663670000.0,
-     1172400000.0,
-     1431380000.0
-    ],
-    [
      1302550000.0,
      978530000.0,
      567480000.0,
@@ -974,12 +968,6 @@
      17096040000.0,
      13629420000.0,
      15444740000.0
-    ],
-    [
-     19500270000.0,
-     17096040000.0,
-     13629420000.0,
-     15444740000.0
     ]
    ],
    "index": [
@@ -991,7 +979,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1030,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1092,12 +1078,6 @@
      11448480000.0
     ],
     [
-     1998810000.0,
-     1663670000.0,
-     1172400000.0,
-     1431380000.0
-    ],
-    [
      1302550000.0,
      978530000.0,
      567480000.0,
@@ -1330,12 +1310,6 @@
      17096040000.0,
      13629420000.0,
      15444740000.0
-    ],
-    [
-     19500270000.0,
-     17096040000.0,
-     13629420000.0,
-     15444740000.0
     ]
    ],
    "index": [
@@ -1347,7 +1321,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1386,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:26:28Z",
+ "fetched_at": "2026-12-10T02:17:38Z",
  "key": "statements|yahoo|BODALCHEM|annual|v1",
  "version": "v1"
 }

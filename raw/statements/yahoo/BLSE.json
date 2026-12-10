@@ -632,12 +632,6 @@
      1834238000.0
     ],
     [
-     998481000.0,
-     860562000.0,
-     498702000.0,
-     335820000.0
-    ],
-    [
      935797000.0,
      798302000.0,
      465010000.0,
@@ -864,12 +858,6 @@
      5193533000.0,
      3014793000.0,
      2430607000.0
-    ],
-    [
-     11177913000.0,
-     5193533000.0,
-     3014793000.0,
-     2430607000.0
     ]
    ],
    "index": [
@@ -881,7 +869,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -919,7 +906,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -981,12 +967,6 @@
      1834238000.0
     ],
     [
-     998481000.0,
-     860562000.0,
-     498702000.0,
-     335820000.0
-    ],
-    [
      935797000.0,
      798302000.0,
      465010000.0,
@@ -1213,12 +1193,6 @@
      5193533000.0,
      3014793000.0,
      2430607000.0
-    ],
-    [
-     11177913000.0,
-     5193533000.0,
-     3014793000.0,
-     2430607000.0
     ]
    ],
    "index": [
@@ -1230,7 +1204,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1268,12 +1241,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:25:34Z",
+ "fetched_at": "2026-12-10T02:16:44Z",
  "key": "statements|yahoo|BLSE|annual|v1",
  "version": "v1"
 }

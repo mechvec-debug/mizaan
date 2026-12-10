@@ -650,13 +650,6 @@
      null
     ],
     [
-     6675000000.0,
-     6389000000.0,
-     5810000000.0,
-     4541000000.0,
-     null
-    ],
-    [
      5410000000.0,
      5587000000.0,
      5049000000.0,
@@ -914,13 +907,6 @@
      25896000000.0,
      23061000000.0,
      null
-    ],
-    [
-     35105000000.0,
-     28393000000.0,
-     25896000000.0,
-     23061000000.0,
-     null
     ]
    ],
    "index": [
@@ -931,7 +917,6 @@
     "Total Unusual Items Excluding Goodwill",
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -968,7 +953,6 @@
     "Selling General And Administration",
     "General And Administrative Expense",
     "Rent And Landing Fees",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1032,13 +1016,6 @@
      null
     ],
     [
-     6675000000.0,
-     6389000000.0,
-     5810000000.0,
-     4541000000.0,
-     null
-    ],
-    [
      5410000000.0,
      5587000000.0,
      5049000000.0,
@@ -1296,13 +1273,6 @@
      25896000000.0,
      23061000000.0,
      null
-    ],
-    [
-     35105000000.0,
-     28393000000.0,
-     25896000000.0,
-     23061000000.0,
-     null
     ]
    ],
    "index": [
@@ -1313,7 +1283,6 @@
     "Total Unusual Items Excluding Goodwill",
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1350,12 +1319,11 @@
     "Selling General And Administration",
     "General And Administrative Expense",
     "Rent And Landing Fees",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:16:50Z",
+ "fetched_at": "2026-12-10T03:08:06Z",
  "key": "statements|yahoo|INDGN|annual|v1",
  "version": "v1"
 }

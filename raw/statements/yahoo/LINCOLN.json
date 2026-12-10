@@ -665,13 +665,6 @@
      null
     ],
     [
-     1305425000.0,
-     1230833000.0,
-     1338136000.0,
-     1112837000.0,
-     null
-    ],
-    [
      1160429000.0,
      1101843000.0,
      1237075000.0,
@@ -929,13 +922,6 @@
      5805496000.0,
      5049547000.0,
      null
-    ],
-    [
-     6622872000.0,
-     6152475000.0,
-     5805496000.0,
-     5049547000.0,
-     null
     ]
    ],
    "index": [
@@ -947,7 +933,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     1305425000.0,
-     1230833000.0,
-     1338136000.0,
-     1112837000.0,
-     null
-    ],
-    [
      1160429000.0,
      1101843000.0,
      1237075000.0,
@@ -1319,13 +1296,6 @@
      5805496000.0,
      5049547000.0,
      null
-    ],
-    [
-     6622872000.0,
-     6152475000.0,
-     5805496000.0,
-     5049547000.0,
-     null
     ]
    ],
    "index": [
@@ -1337,7 +1307,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1374,12 +1343,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:41:34Z",
+ "fetched_at": "2026-12-10T03:32:50Z",
  "key": "statements|yahoo|LINCOLN|annual|v1",
  "version": "v1"
 }

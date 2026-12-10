@@ -386,10 +386,6 @@
      4561200000.0
     ],
     [
-     4944800000.0,
-     630800000.0
-    ],
-    [
      4713500000.0,
      616700000.0
     ],
@@ -532,10 +528,6 @@
     [
      29775100000.0,
      5648400000.0
-    ],
-    [
-     29775100000.0,
-     5648400000.0
     ]
    ],
    "index": [
@@ -547,7 +539,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -583,7 +574,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -627,10 +617,6 @@
      4561200000.0
     ],
     [
-     4944800000.0,
-     630800000.0
-    ],
-    [
      4713500000.0,
      616700000.0
     ],
@@ -773,10 +759,6 @@
     [
      29775100000.0,
      5648400000.0
-    ],
-    [
-     29775100000.0,
-     5648400000.0
     ]
    ],
    "index": [
@@ -788,7 +770,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -824,12 +805,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:22:56Z",
+ "fetched_at": "2026-12-10T04:14:12Z",
  "key": "statements|yahoo|RAYMONDREL|annual|v1",
  "version": "v1"
 }

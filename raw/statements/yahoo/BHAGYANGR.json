@@ -616,12 +616,6 @@
      17721898000.0
     ],
     [
-     1095337000.0,
-     415138000.0,
-     748903000.0,
-     346031000.0
-    ],
-    [
      1021495000.0,
      344508000.0,
      682576000.0,
@@ -854,12 +848,6 @@
      16256052000.0,
      14293112000.0,
      18457729000.0
-    ],
-    [
-     23778283000.0,
-     16256052000.0,
-     14293112000.0,
-     18457729000.0
     ]
    ],
    "index": [
@@ -871,7 +859,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -910,7 +897,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -972,12 +958,6 @@
      17721898000.0
     ],
     [
-     1095337000.0,
-     415138000.0,
-     748903000.0,
-     346031000.0
-    ],
-    [
      1021495000.0,
      344508000.0,
      682576000.0,
@@ -1210,12 +1190,6 @@
      16256052000.0,
      14293112000.0,
      18457729000.0
-    ],
-    [
-     23778283000.0,
-     16256052000.0,
-     14293112000.0,
-     18457729000.0
     ]
    ],
    "index": [
@@ -1227,7 +1201,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1266,12 +1239,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:22:16Z",
+ "fetched_at": "2026-12-10T02:13:26Z",
  "key": "statements|yahoo|BHAGYANGR|annual|v1",
  "version": "v1"
 }

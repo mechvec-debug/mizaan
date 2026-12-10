@@ -873,13 +873,6 @@
      null
     ],
     [
-     210438000000.0,
-     213783000000.0,
-     189541000000.0,
-     188883000000.0,
-     null
-    ],
-    [
      181331000000.0,
      184204000000.0,
      155470000000.0,
@@ -1137,13 +1130,6 @@
      897603000000.0,
      904876000000.0,
      null
-    ],
-    [
-     926240000000.0,
-     890884000000.0,
-     897603000000.0,
-     904876000000.0,
-     null
     ]
    ],
    "index": [
@@ -1155,7 +1141,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Interest Expense",
     "Interest Income",
@@ -1192,7 +1177,6 @@
     "Salaries And Wages",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1263,13 +1247,6 @@
      null
     ],
     [
-     210438000000.0,
-     213783000000.0,
-     189541000000.0,
-     188883000000.0,
-     null
-    ],
-    [
      181331000000.0,
      184204000000.0,
      155470000000.0,
@@ -1527,13 +1504,6 @@
      897603000000.0,
      904876000000.0,
      null
-    ],
-    [
-     926240000000.0,
-     890884000000.0,
-     897603000000.0,
-     904876000000.0,
-     null
     ]
    ],
    "index": [
@@ -1545,7 +1515,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Interest Expense",
     "Interest Income",
@@ -1582,12 +1551,11 @@
     "Salaries And Wages",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:14:12Z",
+ "fetched_at": "2026-12-10T05:05:34Z",
  "key": "statements|yahoo|WIPRO|annual|v1",
  "version": "v1"
 }

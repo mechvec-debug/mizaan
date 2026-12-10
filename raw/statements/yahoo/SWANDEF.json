@@ -681,13 +681,6 @@
      null
     ],
     [
-     -1536881000.0,
-     -996961000.0,
-     -265313000.0,
-     194701092000.0,
-     null
-    ],
-    [
      -2169555000.0,
      -1605746000.0,
      -949938000.0,
@@ -966,13 +959,6 @@
      0.0,
      31610000.0,
      null
-    ],
-    [
-     2821387000.0,
-     70346000.0,
-     0.0,
-     31610000.0,
-     null
     ]
    ],
    "index": [
@@ -984,7 +970,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     -1536881000.0,
-     -996961000.0,
-     -265313000.0,
-     194701092000.0,
-     null
-    ],
-    [
      -2169555000.0,
      -1605746000.0,
      -949938000.0,
@@ -1380,13 +1357,6 @@
      0.0,
      31610000.0,
      null
-    ],
-    [
-     2821387000.0,
-     70346000.0,
-     0.0,
-     31610000.0,
-     null
     ]
    ],
    "index": [
@@ -1398,7 +1368,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:51:40Z",
+ "fetched_at": "2026-12-10T04:42:56Z",
  "key": "statements|yahoo|SWANDEF|annual|v1",
  "version": "v1"
 }

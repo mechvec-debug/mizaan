@@ -640,12 +640,6 @@
      6266200000.0
     ],
     [
-     2084740000.0,
-     954630000.0,
-     529810000.0,
-     453310000.0
-    ],
-    [
      2023980000.0,
      898000000.0,
      496290000.0,
@@ -866,12 +860,6 @@
      11064070000.0,
      7114340000.0,
      6794040000.0
-    ],
-    [
-     20187090000.0,
-     11064070000.0,
-     7114340000.0,
-     6794040000.0
     ]
    ],
    "index": [
@@ -883,7 +871,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -920,7 +907,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -982,12 +968,6 @@
      6266200000.0
     ],
     [
-     2084740000.0,
-     954630000.0,
-     529810000.0,
-     453310000.0
-    ],
-    [
      2023980000.0,
      898000000.0,
      496290000.0,
@@ -1208,12 +1188,6 @@
      11064070000.0,
      7114340000.0,
      6794040000.0
-    ],
-    [
-     20187090000.0,
-     11064070000.0,
-     7114340000.0,
-     6794040000.0
     ]
    ],
    "index": [
@@ -1225,7 +1199,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1262,12 +1235,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:36:44Z",
+ "fetched_at": "2026-12-10T04:28:00Z",
  "key": "statements|yahoo|SHANTIGOLD|annual|v1",
  "version": "v1"
 }

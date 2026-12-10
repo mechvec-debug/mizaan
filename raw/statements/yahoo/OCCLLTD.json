@@ -713,13 +713,6 @@
      null
     ],
     [
-     883824000.0,
-     543969000.0,
-     -733000.0,
-     1122102000.0,
-     null
-    ],
-    [
      594207000.0,
      334620000.0,
      -733000.0,
@@ -991,13 +984,6 @@
      0.0,
      5333826000.0,
      null
-    ],
-    [
-     5059036000.0,
-     3067335000.0,
-     0.0,
-     5333826000.0,
-     null
     ]
    ],
    "index": [
@@ -1009,7 +995,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     883824000.0,
-     543969000.0,
-     -733000.0,
-     1122102000.0,
-     null
-    ],
-    [
      594207000.0,
      334620000.0,
      -733000.0,
@@ -1397,13 +1374,6 @@
      0.0,
      5333826000.0,
      null
-    ],
-    [
-     5059036000.0,
-     3067335000.0,
-     0.0,
-     5333826000.0,
-     null
     ]
    ],
    "index": [
@@ -1415,7 +1385,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:03:54Z",
+ "fetched_at": "2026-12-10T03:55:10Z",
  "key": "statements|yahoo|OCCLLTD|annual|v1",
  "version": "v1"
 }

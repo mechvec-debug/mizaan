@@ -769,13 +769,6 @@
      null
     ],
     [
-     3156200000.0,
-     2607700000.0,
-     3788300000.0,
-     4041700000.0,
-     null
-    ],
-    [
      2346700000.0,
      1900600000.0,
      3144200000.0,
@@ -1054,13 +1047,6 @@
      26576900000.0,
      27548100000.0,
      null
-    ],
-    [
-     29500000000.0,
-     26927700000.0,
-     26576900000.0,
-     27548100000.0,
-     null
     ]
    ],
    "index": [
@@ -1072,7 +1058,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1112,7 +1097,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1183,13 +1167,6 @@
      null
     ],
     [
-     3156200000.0,
-     2607700000.0,
-     3788300000.0,
-     4041700000.0,
-     null
-    ],
-    [
      2346700000.0,
      1900600000.0,
      3144200000.0,
@@ -1468,13 +1445,6 @@
      26576900000.0,
      27548100000.0,
      null
-    ],
-    [
-     29500000000.0,
-     26927700000.0,
-     26576900000.0,
-     27548100000.0,
-     null
     ]
    ],
    "index": [
@@ -1486,7 +1456,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1526,12 +1495,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:01:42Z",
+ "fetched_at": "2026-12-10T04:52:58Z",
  "key": "statements|yahoo|TTKPRESTIG|annual|v1",
  "version": "v1"
 }

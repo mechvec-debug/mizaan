@@ -721,13 +721,6 @@
      null
     ],
     [
-     22380800000.0,
-     28704800000.0,
-     21298900000.0,
-     22515700000.0,
-     null
-    ],
-    [
      20316500000.0,
      26529000000.0,
      19487900000.0,
@@ -999,13 +992,6 @@
      893098300000.0,
      793367800000.0,
      null
-    ],
-    [
-     1191141200000.0,
-     992907500000.0,
-     893098300000.0,
-     793367800000.0,
-     null
     ]
    ],
    "index": [
@@ -1017,7 +1003,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1056,7 +1041,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1127,13 +1111,6 @@
      null
     ],
     [
-     22380800000.0,
-     28704800000.0,
-     21298900000.0,
-     22515700000.0,
-     null
-    ],
-    [
      20316500000.0,
      26529000000.0,
      19487900000.0,
@@ -1405,13 +1382,6 @@
      893098300000.0,
      793367800000.0,
      null
-    ],
-    [
-     1191141200000.0,
-     992907500000.0,
-     893098300000.0,
-     793367800000.0,
-     null
     ]
    ],
    "index": [
@@ -1423,7 +1393,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:23:26Z",
+ "fetched_at": "2026-12-10T04:14:42Z",
  "key": "statements|yahoo|REDINGTON|annual|v1",
  "version": "v1"
 }

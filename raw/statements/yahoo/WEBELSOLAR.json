@@ -680,12 +680,6 @@
      142156000.0
     ],
     [
-     4368900000.0,
-     2544900000.0,
-     -1119271000.0,
-     -126862000.0
-    ],
-    [
      3753200000.0,
      2135900000.0,
      -1479438000.0,
@@ -924,12 +918,6 @@
      5753600000.0,
      258592000.0,
      172243000.0
-    ],
-    [
-     10490700000.0,
-     5753600000.0,
-     258592000.0,
-     172243000.0
     ]
    ],
    "index": [
@@ -941,7 +929,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -981,7 +968,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1043,12 +1029,6 @@
      142156000.0
     ],
     [
-     4368900000.0,
-     2544900000.0,
-     -1119271000.0,
-     -126862000.0
-    ],
-    [
      3753200000.0,
      2135900000.0,
      -1479438000.0,
@@ -1287,12 +1267,6 @@
      5753600000.0,
      258592000.0,
      172243000.0
-    ],
-    [
-     10490700000.0,
-     5753600000.0,
-     258592000.0,
-     172243000.0
     ]
    ],
    "index": [
@@ -1304,7 +1278,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1344,12 +1317,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:12:28Z",
+ "fetched_at": "2026-12-10T05:03:50Z",
  "key": "statements|yahoo|WEBELSOLAR|annual|v1",
  "version": "v1"
 }

@@ -656,12 +656,6 @@
      4500057000.0
     ],
     [
-     814010000.0,
-     944639000.0,
-     731787000.0,
-     640601000.0
-    ],
-    [
      244000000.0,
      429243000.0,
      240980000.0,
@@ -876,12 +870,6 @@
      8175748000.0,
      7063934000.0,
      6359418000.0
-    ],
-    [
-     8429711000.0,
-     8175748000.0,
-     7063934000.0,
-     6359418000.0
     ]
    ],
    "index": [
@@ -893,7 +881,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -929,7 +916,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -991,12 +977,6 @@
      4500057000.0
     ],
     [
-     814010000.0,
-     944639000.0,
-     731787000.0,
-     640601000.0
-    ],
-    [
      244000000.0,
      429243000.0,
      240980000.0,
@@ -1211,12 +1191,6 @@
      8175748000.0,
      7063934000.0,
      6359418000.0
-    ],
-    [
-     8429711000.0,
-     8175748000.0,
-     7063934000.0,
-     6359418000.0
     ]
    ],
    "index": [
@@ -1228,7 +1202,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1264,12 +1237,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:15:20Z",
+ "fetched_at": "2026-12-10T03:06:36Z",
  "key": "statements|yahoo|IGARASHI|annual|v1",
  "version": "v1"
 }

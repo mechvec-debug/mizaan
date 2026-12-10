@@ -681,13 +681,6 @@
      null
     ],
     [
-     87105000.0,
-     7553000.0,
-     12741000.0,
-     399532000.0,
-     null
-    ],
-    [
      26707000.0,
      -13373000.0,
      -6917000.0,
@@ -938,13 +931,6 @@
      1820572000.0,
      3339095000.0,
      null
-    ],
-    [
-     2374675000.0,
-     1333820000.0,
-     1820572000.0,
-     3339095000.0,
-     null
     ]
    ],
    "index": [
@@ -956,7 +942,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -992,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,13 +1047,6 @@
      null
     ],
     [
-     87105000.0,
-     7553000.0,
-     12741000.0,
-     399532000.0,
-     null
-    ],
-    [
      26707000.0,
      -13373000.0,
      -6917000.0,
@@ -1320,13 +1297,6 @@
      1820572000.0,
      3339095000.0,
      null
-    ],
-    [
-     2374675000.0,
-     1333820000.0,
-     1820572000.0,
-     3339095000.0,
-     null
     ]
    ],
    "index": [
@@ -1338,7 +1308,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1374,12 +1343,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:05:26Z",
+ "fetched_at": "2026-12-10T04:56:42Z",
  "key": "statements|yahoo|VALIANTLAB|annual|v1",
  "version": "v1"
 }

@@ -712,12 +712,6 @@
      76182248000.0
     ],
     [
-     17666431000.0,
-     12994479000.0,
-     11079487000.0,
-     8541628000.0
-    ],
-    [
      15673260000.0,
      11472110000.0,
      9726867000.0,
@@ -944,12 +938,6 @@
      65691109000.0,
      70393191000.0,
      86221515000.0
-    ],
-    [
-     82826636000.0,
-     65691109000.0,
-     70393191000.0,
-     86221515000.0
     ]
    ],
    "index": [
@@ -961,7 +949,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -999,7 +986,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1061,12 +1047,6 @@
      76182248000.0
     ],
     [
-     17666431000.0,
-     12994479000.0,
-     11079487000.0,
-     8541628000.0
-    ],
-    [
      15673260000.0,
      11472110000.0,
      9726867000.0,
@@ -1293,12 +1273,6 @@
      65691109000.0,
      70393191000.0,
      86221515000.0
-    ],
-    [
-     82826636000.0,
-     65691109000.0,
-     70393191000.0,
-     86221515000.0
     ]
    ],
    "index": [
@@ -1310,7 +1284,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1348,12 +1321,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:02:16Z",
+ "fetched_at": "2026-12-10T01:53:26Z",
  "key": "statements|yahoo|AEGISLOG|annual|v1",
  "version": "v1"
 }

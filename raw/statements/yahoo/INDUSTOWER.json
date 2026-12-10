@@ -688,12 +688,6 @@
      105908000000.0
     ],
     [
-     186809000000.0,
-     214777000000.0,
-     160944000000.0,
-     98698000000.0
-    ],
-    [
      114606000000.0,
      149878000000.0,
      99344000000.0,
@@ -896,12 +890,6 @@
      301228000000.0,
      286006000000.0,
      283818000000.0
-    ],
-    [
-     324931000000.0,
-     301228000000.0,
-     286006000000.0,
-     283818000000.0
     ]
    ],
    "index": [
@@ -913,7 +901,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -947,7 +934,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1009,12 +995,6 @@
      105908000000.0
     ],
     [
-     186809000000.0,
-     214777000000.0,
-     160944000000.0,
-     98698000000.0
-    ],
-    [
      114606000000.0,
      149878000000.0,
      99344000000.0,
@@ -1217,12 +1197,6 @@
      301228000000.0,
      286006000000.0,
      283818000000.0
-    ],
-    [
-     324931000000.0,
-     301228000000.0,
-     286006000000.0,
-     283818000000.0
     ]
    ],
    "index": [
@@ -1234,7 +1208,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1268,12 +1241,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:19:14Z",
+ "fetched_at": "2026-12-10T03:10:30Z",
  "key": "statements|yahoo|INDUSTOWER|annual|v1",
  "version": "v1"
 }

@@ -537,13 +537,6 @@
      null
     ],
     [
-     -20546000.0,
-     -29064000.0,
-     -30818000.0,
-     -5472000.0,
-     null
-    ],
-    [
      -21399000.0,
      -29819000.0,
      -31573000.0,
@@ -759,13 +752,6 @@
      0.0,
      0.0,
      null
-    ],
-    [
-     9825000.0,
-     0.0,
-     0.0,
-     0.0,
-     null
     ]
    ],
    "index": [
@@ -777,7 +763,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -808,7 +793,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -879,13 +863,6 @@
      null
     ],
     [
-     -20546000.0,
-     -29064000.0,
-     -30818000.0,
-     -5472000.0,
-     null
-    ],
-    [
      -21399000.0,
      -29819000.0,
      -31573000.0,
@@ -1101,13 +1078,6 @@
      0.0,
      0.0,
      null
-    ],
-    [
-     9825000.0,
-     0.0,
-     0.0,
-     0.0,
-     null
     ]
    ],
    "index": [
@@ -1119,7 +1089,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1150,12 +1119,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:24:50Z",
+ "fetched_at": "2026-12-10T02:16:00Z",
  "key": "statements|yahoo|BLAL|annual|v1",
  "version": "v1"
 }

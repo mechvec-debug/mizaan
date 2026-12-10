@@ -760,12 +760,6 @@
      12237710000.0
     ],
     [
-     10345358000.0,
-     10814137000.0,
-     9867159000.0,
-     9241898000.0
-    ],
-    [
      8571936000.0,
      9031997000.0,
      8008100000.0,
@@ -992,12 +986,6 @@
      37650734000.0,
      35302681000.0,
      33620094000.0
-    ],
-    [
-     37452919000.0,
-     37650734000.0,
-     35302681000.0,
-     33620094000.0
     ]
    ],
    "index": [
@@ -1009,7 +997,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1047,7 +1034,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1109,12 +1095,6 @@
      12237710000.0
     ],
     [
-     10345358000.0,
-     10814137000.0,
-     9867159000.0,
-     9241898000.0
-    ],
-    [
      8571936000.0,
      9031997000.0,
      8008100000.0,
@@ -1341,12 +1321,6 @@
      37650734000.0,
      35302681000.0,
      33620094000.0
-    ],
-    [
-     37452919000.0,
-     37650734000.0,
-     35302681000.0,
-     33620094000.0
     ]
    ],
    "index": [
@@ -1358,7 +1332,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1396,12 +1369,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:46:58Z",
+ "fetched_at": "2026-12-10T02:38:08Z",
  "key": "statements|yahoo|EMAMILTD|annual|v1",
  "version": "v1"
 }

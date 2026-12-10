@@ -649,13 +649,6 @@
      null
     ],
     [
-     3722200000.0,
-     4229000000.0,
-     2980800000.0,
-     1926700000.0,
-     null
-    ],
-    [
      3399500000.0,
      3975400000.0,
      2788800000.0,
@@ -920,13 +913,6 @@
      22066800000.0,
      17642200000.0,
      null
-    ],
-    [
-     28699500000.0,
-     26191300000.0,
-     22066800000.0,
-     17642200000.0,
-     null
     ]
    ],
    "index": [
@@ -938,7 +924,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -976,7 +961,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1047,13 +1031,6 @@
      null
     ],
     [
-     3722200000.0,
-     4229000000.0,
-     2980800000.0,
-     1926700000.0,
-     null
-    ],
-    [
      3399500000.0,
      3975400000.0,
      2788800000.0,
@@ -1318,13 +1295,6 @@
      22066800000.0,
      17642200000.0,
      null
-    ],
-    [
-     28699500000.0,
-     26191300000.0,
-     22066800000.0,
-     17642200000.0,
-     null
     ]
    ],
    "index": [
@@ -1336,7 +1306,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1374,12 +1343,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:33:16Z",
+ "fetched_at": "2026-12-10T04:24:32Z",
  "key": "statements|yahoo|SCHNEIDER|annual|v1",
  "version": "v1"
 }

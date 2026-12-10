@@ -713,13 +713,6 @@
      null
     ],
     [
-     85168300000.0,
-     78482700000.0,
-     34700200000.0,
-     25650400000.0,
-     null
-    ],
-    [
      77714700000.0,
      71206900000.0,
      27203700000.0,
@@ -977,13 +970,6 @@
      130701200000.0,
      141708600000.0,
      null
-    ],
-    [
-     177292300000.0,
-     166622100000.0,
-     130701200000.0,
-     141708600000.0,
-     null
     ]
    ],
    "index": [
@@ -995,7 +981,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     85168300000.0,
-     78482700000.0,
-     34700200000.0,
-     25650400000.0,
-     null
-    ],
-    [
      77714700000.0,
      71206900000.0,
      27203700000.0,
@@ -1367,13 +1344,6 @@
      130701200000.0,
      141708600000.0,
      null
-    ],
-    [
-     177292300000.0,
-     166622100000.0,
-     130701200000.0,
-     141708600000.0,
-     null
     ]
    ],
    "index": [
@@ -1385,7 +1355,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:56:24Z",
+ "fetched_at": "2026-12-10T03:47:40Z",
  "key": "statements|yahoo|NATIONALUM|annual|v1",
  "version": "v1"
 }

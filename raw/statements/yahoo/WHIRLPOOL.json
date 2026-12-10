@@ -705,13 +705,6 @@
      null
     ],
     [
-     6549500000.0,
-     7509200000.0,
-     5499200000.0,
-     4998700000.0,
-     null
-    ],
-    [
      4414400000.0,
      5343500000.0,
      3370200000.0,
@@ -983,13 +976,6 @@
      68285900000.0,
      66641400000.0,
      null
-    ],
-    [
-     80332400000.0,
-     79181500000.0,
-     68285900000.0,
-     66641400000.0,
-     null
     ]
    ],
    "index": [
@@ -1001,7 +987,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     6549500000.0,
-     7509200000.0,
-     5499200000.0,
-     4998700000.0,
-     null
-    ],
-    [
      4414400000.0,
      5343500000.0,
      3370200000.0,
@@ -1389,13 +1366,6 @@
      68285900000.0,
      66641400000.0,
      null
-    ],
-    [
-     80332400000.0,
-     79181500000.0,
-     68285900000.0,
-     66641400000.0,
-     null
     ]
    ],
    "index": [
@@ -1407,7 +1377,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:13:42Z",
+ "fetched_at": "2026-12-10T05:05:04Z",
  "key": "statements|yahoo|WHIRLPOOL|annual|v1",
  "version": "v1"
 }

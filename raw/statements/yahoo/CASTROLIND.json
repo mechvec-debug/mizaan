@@ -657,13 +657,6 @@
      null
     ],
     [
-     13924200000.0,
-     13667600000.0,
-     12810600000.0,
-     11781500000.0,
-     null
-    ],
-    [
      12916000000.0,
      12669900000.0,
      11886300000.0,
@@ -914,13 +907,6 @@
      50538600000.0,
      47598000000.0,
      null
-    ],
-    [
-     57003200000.0,
-     53456800000.0,
-     50538600000.0,
-     47598000000.0,
-     null
     ]
    ],
    "index": [
@@ -932,7 +918,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -968,7 +953,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1039,13 +1023,6 @@
      null
     ],
     [
-     13924200000.0,
-     13667600000.0,
-     12810600000.0,
-     11781500000.0,
-     null
-    ],
-    [
      12916000000.0,
      12669900000.0,
      11886300000.0,
@@ -1296,13 +1273,6 @@
      50538600000.0,
      47598000000.0,
      null
-    ],
-    [
-     57003200000.0,
-     53456800000.0,
-     50538600000.0,
-     47598000000.0,
-     null
     ]
    ],
    "index": [
@@ -1314,7 +1284,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1350,12 +1319,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:30:18Z",
+ "fetched_at": "2026-12-10T02:21:28Z",
  "key": "statements|yahoo|CASTROLIND|annual|v1",
  "version": "v1"
 }

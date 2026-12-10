@@ -688,12 +688,6 @@
      3039931000.0
     ],
     [
-     591945000.0,
-     675965000.0,
-     1443131000.0,
-     182542000.0
-    ],
-    [
      149659000.0,
      253180000.0,
      972273000.0,
@@ -920,12 +914,6 @@
      15407534000.0,
      17692939000.0,
      16348217000.0
-    ],
-    [
-     16674916000.0,
-     15407534000.0,
-     17692939000.0,
-     16348217000.0
     ]
    ],
    "index": [
@@ -937,7 +925,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -975,7 +962,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1037,12 +1023,6 @@
      3039931000.0
     ],
     [
-     591945000.0,
-     675965000.0,
-     1443131000.0,
-     182542000.0
-    ],
-    [
      149659000.0,
      253180000.0,
      972273000.0,
@@ -1269,12 +1249,6 @@
      15407534000.0,
      17692939000.0,
      16348217000.0
-    ],
-    [
-     16674916000.0,
-     15407534000.0,
-     17692939000.0,
-     16348217000.0
     ]
    ],
    "index": [
@@ -1286,7 +1260,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1324,12 +1297,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:32:56Z",
+ "fetched_at": "2026-12-10T04:24:12Z",
  "key": "statements|yahoo|SAURASHCEM|annual|v1",
  "version": "v1"
 }

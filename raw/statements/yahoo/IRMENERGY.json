@@ -744,12 +744,6 @@
      7957750000.0
     ],
     [
-     1310370000.0,
-     1240450000.0,
-     1660100000.0,
-     1132640000.0
-    ],
-    [
      866250000.0,
      892210000.0,
      1395360000.0,
@@ -982,12 +976,6 @@
      9718510000.0,
      8897130000.0,
      9793720000.0
-    ],
-    [
-     10633560000.0,
-     9718510000.0,
-     8897130000.0,
-     9793720000.0
     ]
    ],
    "index": [
@@ -999,7 +987,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1038,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1100,12 +1086,6 @@
      7957750000.0
     ],
     [
-     1310370000.0,
-     1240450000.0,
-     1660100000.0,
-     1132640000.0
-    ],
-    [
      866250000.0,
      892210000.0,
      1395360000.0,
@@ -1338,12 +1318,6 @@
      9718510000.0,
      8897130000.0,
      9793720000.0
-    ],
-    [
-     10633560000.0,
-     9718510000.0,
-     8897130000.0,
-     9793720000.0
     ]
    ],
    "index": [
@@ -1355,7 +1329,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1394,12 +1367,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:22:48Z",
+ "fetched_at": "2026-12-10T03:14:04Z",
  "key": "statements|yahoo|IRMENERGY|annual|v1",
  "version": "v1"
 }

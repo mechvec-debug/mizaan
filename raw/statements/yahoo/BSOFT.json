@@ -688,12 +688,6 @@
      36536120000.0
     ],
     [
-     8901650000.0,
-     8059810000.0,
-     9397270000.0,
-     5432760000.0
-    ],
-    [
      8098400000.0,
      7202720000.0,
      8547010000.0,
@@ -908,12 +902,6 @@
      53752390000.0,
      52781450000.0,
      47947690000.0
-    ],
-    [
-     53099580000.0,
-     53752390000.0,
-     52781450000.0,
-     47947690000.0
     ]
    ],
    "index": [
@@ -925,7 +913,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -961,7 +948,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1023,12 +1009,6 @@
      36536120000.0
     ],
     [
-     8901650000.0,
-     8059810000.0,
-     9397270000.0,
-     5432760000.0
-    ],
-    [
      8098400000.0,
      7202720000.0,
      8547010000.0,
@@ -1243,12 +1223,6 @@
      53752390000.0,
      52781450000.0,
      47947690000.0
-    ],
-    [
-     53099580000.0,
-     53752390000.0,
-     52781450000.0,
-     47947690000.0
     ]
    ],
    "index": [
@@ -1260,7 +1234,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1296,12 +1269,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:28:08Z",
+ "fetched_at": "2026-12-10T02:19:18Z",
  "key": "statements|yahoo|BSOFT|annual|v1",
  "version": "v1"
 }

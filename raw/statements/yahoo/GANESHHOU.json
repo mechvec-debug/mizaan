@@ -640,12 +640,6 @@
      3282348000.0
     ],
     [
-     4462492000.0,
-     8100094000.0,
-     6272669000.0,
-     2509232000.0
-    ],
-    [
      4397199000.0,
      8025777000.0,
      6206806000.0,
@@ -872,12 +866,6 @@
      9581442000.0,
      8883667000.0,
      6056100000.0
-    ],
-    [
-     5064839000.0,
-     9581442000.0,
-     8883667000.0,
-     6056100000.0
     ]
    ],
    "index": [
@@ -889,7 +877,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -927,7 +914,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -989,12 +975,6 @@
      3282348000.0
     ],
     [
-     4462492000.0,
-     8100094000.0,
-     6272669000.0,
-     2509232000.0
-    ],
-    [
      4397199000.0,
      8025777000.0,
      6206806000.0,
@@ -1221,12 +1201,6 @@
      9581442000.0,
      8883667000.0,
      6056100000.0
-    ],
-    [
-     5064839000.0,
-     9581442000.0,
-     8883667000.0,
-     6056100000.0
     ]
    ],
    "index": [
@@ -1238,7 +1212,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1276,12 +1249,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:56:26Z",
+ "fetched_at": "2026-12-10T02:47:36Z",
  "key": "statements|yahoo|GANESHHOU|annual|v1",
  "version": "v1"
 }

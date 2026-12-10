@@ -641,13 +641,6 @@
      null
     ],
     [
-     442155000.0,
-     285400000.0,
-     13340000.0,
-     73294000.0,
-     null
-    ],
-    [
      434632000.0,
      281693000.0,
      6319000.0,
@@ -919,13 +912,6 @@
      51484000.0,
      45620000.0,
      null
-    ],
-    [
-     2432715000.0,
-     1670456000.0,
-     51484000.0,
-     45620000.0,
-     null
     ]
    ],
    "index": [
@@ -937,7 +923,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -976,7 +961,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1047,13 +1031,6 @@
      null
     ],
     [
-     442155000.0,
-     285400000.0,
-     13340000.0,
-     73294000.0,
-     null
-    ],
-    [
      434632000.0,
      281693000.0,
      6319000.0,
@@ -1325,13 +1302,6 @@
      51484000.0,
      45620000.0,
      null
-    ],
-    [
-     2432715000.0,
-     1670456000.0,
-     51484000.0,
-     45620000.0,
-     null
     ]
    ],
    "index": [
@@ -1343,7 +1313,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:47:52Z",
+ "fetched_at": "2026-12-10T03:39:08Z",
  "key": "statements|yahoo|MARSONS|annual|v1",
  "version": "v1"
 }

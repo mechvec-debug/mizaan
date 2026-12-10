@@ -713,13 +713,6 @@
      null
     ],
     [
-     1496724000.0,
-     1144681000.0,
-     938805000.0,
-     890103000.0,
-     null
-    ],
-    [
      1281787000.0,
      974261000.0,
      786145000.0,
@@ -981,13 +974,6 @@
     [
      11538422000.0,
      10727287000.0,
-     9434575000.0,
-     9412422000.0,
-     null
-    ],
-    [
-     11538422000.0,
-     10727287000.0,
      9398165000.0,
      9412422000.0,
      null
@@ -1002,7 +988,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     1496724000.0,
-     1144681000.0,
-     938805000.0,
-     890103000.0,
-     null
-    ],
-    [
      1281787000.0,
      974261000.0,
      786145000.0,
@@ -1379,13 +1356,6 @@
     [
      11538422000.0,
      10727287000.0,
-     9434575000.0,
-     9412422000.0,
-     null
-    ],
-    [
-     11538422000.0,
-     10727287000.0,
      9398165000.0,
      9412422000.0,
      null
@@ -1400,7 +1370,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:18:00Z",
+ "fetched_at": "2026-12-10T03:09:16Z",
  "key": "statements|yahoo|INDOAMIN|annual|v1",
  "version": "v1"
 }

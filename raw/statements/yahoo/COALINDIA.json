@@ -744,12 +744,6 @@
      229505400000.0
     ],
     [
-     529298500000.0,
-     569293000000.0,
-     562920200000.0,
-     506874400000.0
-    ],
-    [
      427807600000.0,
      478219100000.0,
      495475300000.0,
@@ -964,12 +958,6 @@
      1662956200000.0,
      1270744100000.0,
      1274290300000.0
-    ],
-    [
-     1664173000000.0,
-     1662956200000.0,
-     1270744100000.0,
-     1274290300000.0
     ]
    ],
    "index": [
@@ -981,7 +969,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1017,7 +1004,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,12 +1065,6 @@
      229505400000.0
     ],
     [
-     529298500000.0,
-     569293000000.0,
-     562920200000.0,
-     506874400000.0
-    ],
-    [
      427807600000.0,
      478219100000.0,
      495475300000.0,
@@ -1299,12 +1279,6 @@
      1662956200000.0,
      1270744100000.0,
      1274290300000.0
-    ],
-    [
-     1664173000000.0,
-     1662956200000.0,
-     1270744100000.0,
-     1274290300000.0
     ]
    ],
    "index": [
@@ -1316,7 +1290,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1352,12 +1325,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:34:52Z",
+ "fetched_at": "2026-12-10T02:26:02Z",
  "key": "statements|yahoo|COALINDIA|annual|v1",
  "version": "v1"
 }

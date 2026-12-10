@@ -657,13 +657,6 @@
      null
     ],
     [
-     425519000.0,
-     393587000.0,
-     360055000.0,
-     275272000.0,
-     null
-    ],
-    [
      361156000.0,
      333194000.0,
      304142000.0,
@@ -928,13 +921,6 @@
      1373631000.0,
      1201905000.0,
      null
-    ],
-    [
-     1638278000.0,
-     1553771000.0,
-     1373631000.0,
-     1201905000.0,
-     null
     ]
    ],
    "index": [
@@ -946,7 +932,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     425519000.0,
-     393587000.0,
-     360055000.0,
-     275272000.0,
-     null
-    ],
-    [
      361156000.0,
      333194000.0,
      304142000.0,
@@ -1326,13 +1303,6 @@
      1373631000.0,
      1201905000.0,
      null
-    ],
-    [
-     1638278000.0,
-     1553771000.0,
-     1373631000.0,
-     1201905000.0,
-     null
     ]
    ],
    "index": [
@@ -1344,7 +1314,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:22:26Z",
+ "fetched_at": "2026-12-10T05:13:36Z",
  "key": "statements|yahoo|VELJAN|annual|v1",
  "version": "v1"
 }

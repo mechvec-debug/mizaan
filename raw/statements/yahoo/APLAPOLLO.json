@@ -761,13 +761,6 @@
      null
     ],
     [
-     18981000000.0,
-     12808900000.0,
-     12575200000.0,
-     10624200000.0,
-     null
-    ],
-    [
      16671800000.0,
      10795700000.0,
      10815900000.0,
@@ -1032,13 +1025,6 @@
      175069800000.0,
      156743500000.0,
      null
-    ],
-    [
-     223853600000.0,
-     199963100000.0,
-     175069800000.0,
-     156743500000.0,
-     null
     ]
    ],
    "index": [
@@ -1050,7 +1036,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     18981000000.0,
-     12808900000.0,
-     12575200000.0,
-     10624200000.0,
-     null
-    ],
-    [
      16671800000.0,
      10795700000.0,
      10815900000.0,
@@ -1430,13 +1407,6 @@
      175069800000.0,
      156743500000.0,
      null
-    ],
-    [
-     223853600000.0,
-     199963100000.0,
-     175069800000.0,
-     156743500000.0,
-     null
     ]
    ],
    "index": [
@@ -1448,7 +1418,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:08:46Z",
+ "fetched_at": "2026-12-10T01:59:56Z",
  "key": "statements|yahoo|APLAPOLLO|annual|v1",
  "version": "v1"
 }

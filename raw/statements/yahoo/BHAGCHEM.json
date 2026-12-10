@@ -712,12 +712,6 @@
      3813153000.0
     ],
     [
-     551220000.0,
-     442553000.0,
-     431761000.0,
-     760204000.0
-    ],
-    [
      341889000.0,
      303913000.0,
      321961000.0,
@@ -932,12 +926,6 @@
      4403111000.0,
      4074986000.0,
      5019990000.0
-    ],
-    [
-     5358580000.0,
-     4403111000.0,
-     4074986000.0,
-     5019990000.0
     ]
    ],
    "index": [
@@ -949,7 +937,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -985,7 +972,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1047,12 +1033,6 @@
      3813153000.0
     ],
     [
-     551220000.0,
-     442553000.0,
-     431761000.0,
-     760204000.0
-    ],
-    [
      341889000.0,
      303913000.0,
      321961000.0,
@@ -1267,12 +1247,6 @@
      4403111000.0,
      4074986000.0,
      5019990000.0
-    ],
-    [
-     5358580000.0,
-     4403111000.0,
-     4074986000.0,
-     5019990000.0
     ]
    ],
    "index": [
@@ -1284,7 +1258,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1320,12 +1293,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:21:56Z",
+ "fetched_at": "2026-12-10T02:13:06Z",
  "key": "statements|yahoo|BHAGCHEM|annual|v1",
  "version": "v1"
 }

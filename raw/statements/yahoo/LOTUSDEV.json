@@ -705,13 +705,6 @@
      null
     ],
     [
-     3299160000.0,
-     3082530000.0,
-     1624740000.0,
-     243620000.0,
-     null
-    ],
-    [
      3282440000.0,
      3067090000.0,
      1612530000.0,
@@ -969,13 +962,6 @@
      4615750000.0,
      1668710000.0,
      null
-    ],
-    [
-     7689510000.0,
-     5496820000.0,
-     4615750000.0,
-     1668710000.0,
-     null
     ]
    ],
    "index": [
@@ -987,7 +973,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     3299160000.0,
-     3082530000.0,
-     1624740000.0,
-     243620000.0,
-     null
-    ],
-    [
      3282440000.0,
      3067090000.0,
      1612530000.0,
@@ -1359,13 +1336,6 @@
      4615750000.0,
      1668710000.0,
      null
-    ],
-    [
-     7689510000.0,
-     5496820000.0,
-     4615750000.0,
-     1668710000.0,
-     null
     ]
    ],
    "index": [
@@ -1377,7 +1347,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:42:34Z",
+ "fetched_at": "2026-12-10T03:33:50Z",
  "key": "statements|yahoo|LOTUSDEV|annual|v1",
  "version": "v1"
 }

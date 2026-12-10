@@ -585,10 +585,6 @@
      3910680000.0
     ],
     [
-     3968510000.0,
-     2657910000.0
-    ],
-    [
      3515890000.0,
      2292030000.0
     ],
@@ -743,10 +739,6 @@
     [
      17311660000.0,
      12671040000.0
-    ],
-    [
-     17311660000.0,
-     12671040000.0
     ]
    ],
    "index": [
@@ -758,7 +750,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -797,7 +788,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -841,10 +831,6 @@
      3910680000.0
     ],
     [
-     3968510000.0,
-     2657910000.0
-    ],
-    [
      3515890000.0,
      2292030000.0
     ],
@@ -999,10 +985,6 @@
     [
      17311660000.0,
      12671040000.0
-    ],
-    [
-     17311660000.0,
-     12671040000.0
     ]
    ],
    "index": [
@@ -1014,7 +996,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1053,12 +1034,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:28:36Z",
+ "fetched_at": "2026-12-10T04:19:52Z",
  "key": "statements|yahoo|RUBICON|annual|v1",
  "version": "v1"
 }

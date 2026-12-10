@@ -624,12 +624,6 @@
      15589000000.0
     ],
     [
-     -328700000.0,
-     647300000.0,
-     645400000.0,
-     2112900000.0
-    ],
-    [
      -1212300000.0,
      36300000.0,
      13400000.0,
@@ -850,12 +844,6 @@
      20369900000.0,
      20715100000.0,
      21203300000.0
-    ],
-    [
-     17218600000.0,
-     20369900000.0,
-     20715100000.0,
-     21203300000.0
     ]
    ],
    "index": [
@@ -867,7 +855,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -904,7 +891,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -966,12 +952,6 @@
      15589000000.0
     ],
     [
-     -328700000.0,
-     647300000.0,
-     645400000.0,
-     2112900000.0
-    ],
-    [
      -1212300000.0,
      36300000.0,
      13400000.0,
@@ -1192,12 +1172,6 @@
      20369900000.0,
      20715100000.0,
      21203300000.0
-    ],
-    [
-     17218600000.0,
-     20369900000.0,
-     20715100000.0,
-     21203300000.0
     ]
    ],
    "index": [
@@ -1209,7 +1183,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1246,12 +1219,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:59:12Z",
+ "fetched_at": "2026-12-10T04:50:28Z",
  "key": "statements|yahoo|TIRUMALCHM|annual|v1",
  "version": "v1"
 }

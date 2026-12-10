@@ -744,12 +744,6 @@
      19257400000.0
     ],
     [
-     8738200000.0,
-     6675300000.0,
-     7488700000.0,
-     6166700000.0
-    ],
-    [
      7044500000.0,
      5021300000.0,
      6013200000.0,
@@ -988,12 +982,6 @@
      46282600000.0,
      44642500000.0,
      43715100000.0
-    ],
-    [
-     48246300000.0,
-     46282600000.0,
-     44642500000.0,
-     43715100000.0
     ]
    ],
    "index": [
@@ -1005,7 +993,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1045,7 +1032,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1107,12 +1093,6 @@
      19257400000.0
     ],
     [
-     8738200000.0,
-     6675300000.0,
-     7488700000.0,
-     6166700000.0
-    ],
-    [
      7044500000.0,
      5021300000.0,
      6013200000.0,
@@ -1351,12 +1331,6 @@
      46282600000.0,
      44642500000.0,
      43715100000.0
-    ],
-    [
-     48246300000.0,
-     46282600000.0,
-     44642500000.0,
-     43715100000.0
     ]
    ],
    "index": [
@@ -1368,7 +1342,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1408,12 +1381,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:30:42Z",
+ "fetched_at": "2026-12-10T03:21:58Z",
  "key": "statements|yahoo|KAJARIACER|annual|v1",
  "version": "v1"
 }

@@ -610,12 +610,6 @@
      16867883000.0
     ],
     [
-     4968991000.0,
-     3693159000.0,
-     1192104000.0,
-     9883720000.0
-    ],
-    [
      824244000.0,
      -229777000.0,
      -2581967000.0,
@@ -842,12 +836,6 @@
      39595021000.0,
      37027704000.0,
      44018566000.0
-    ],
-    [
-     42464999000.0,
-     39595021000.0,
-     37027704000.0,
-     44018566000.0
     ]
    ],
    "index": [
@@ -859,7 +847,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -897,7 +884,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -959,12 +945,6 @@
      16867883000.0
     ],
     [
-     4968991000.0,
-     3693159000.0,
-     1192104000.0,
-     9883720000.0
-    ],
-    [
      824244000.0,
      -229777000.0,
      -2581967000.0,
@@ -1191,12 +1171,6 @@
      39595021000.0,
      37027704000.0,
      44018566000.0
-    ],
-    [
-     42464999000.0,
-     39595021000.0,
-     37027704000.0,
-     44018566000.0
     ]
    ],
    "index": [
@@ -1208,7 +1182,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1246,12 +1219,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:06:10Z",
+ "fetched_at": "2026-12-10T02:57:20Z",
  "key": "statements|yahoo|GUJALKALI|annual|v1",
  "version": "v1"
 }

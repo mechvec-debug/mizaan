@@ -744,12 +744,6 @@
      19400900000.0
     ],
     [
-     6711900000.0,
-     8973600000.0,
-     4719400000.0,
-     6592500000.0
-    ],
-    [
      6480000000.0,
      8740700000.0,
      4511600000.0,
@@ -970,12 +964,6 @@
      17750300000.0,
      16977800000.0,
      28402900000.0
-    ],
-    [
-     21345300000.0,
-     17750300000.0,
-     16977800000.0,
-     28402900000.0
     ]
    ],
    "index": [
@@ -987,7 +975,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1011,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1086,12 +1072,6 @@
      19400900000.0
     ],
     [
-     6711900000.0,
-     8973600000.0,
-     4719400000.0,
-     6592500000.0
-    ],
-    [
      6480000000.0,
      8740700000.0,
      4511600000.0,
@@ -1312,12 +1292,6 @@
      17750300000.0,
      16977800000.0,
      28402900000.0
-    ],
-    [
-     21345300000.0,
-     17750300000.0,
-     16977800000.0,
-     28402900000.0
     ]
    ],
    "index": [
@@ -1329,7 +1303,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1366,12 +1339,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:44:58Z",
+ "fetched_at": "2026-12-10T03:36:14Z",
  "key": "statements|yahoo|MAITHANALL|annual|v1",
  "version": "v1"
 }

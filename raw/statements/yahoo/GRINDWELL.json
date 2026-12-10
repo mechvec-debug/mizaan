@@ -752,12 +752,6 @@
      12538363000.0
     ],
     [
-     6686500000.0,
-     5939559000.0,
-     5869740000.0,
-     5538423000.0
-    ],
-    [
      5635307000.0,
      5013105000.0,
      5160933000.0,
@@ -978,12 +972,6 @@
      27989493000.0,
      26686404000.0,
      25251977000.0
-    ],
-    [
-     30603571000.0,
-     27989493000.0,
-     26686404000.0,
-     25251977000.0
     ]
    ],
    "index": [
@@ -995,7 +983,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1019,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1094,12 +1080,6 @@
      12538363000.0
     ],
     [
-     6686500000.0,
-     5939559000.0,
-     5869740000.0,
-     5538423000.0
-    ],
-    [
      5635307000.0,
      5013105000.0,
      5160933000.0,
@@ -1320,12 +1300,6 @@
      27989493000.0,
      26686404000.0,
      25251977000.0
-    ],
-    [
-     30603571000.0,
-     27989493000.0,
-     26686404000.0,
-     25251977000.0
     ]
    ],
    "index": [
@@ -1337,7 +1311,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1374,12 +1347,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:04:50Z",
+ "fetched_at": "2026-12-10T02:56:00Z",
  "key": "statements|yahoo|GRINDWELL|annual|v1",
  "version": "v1"
 }

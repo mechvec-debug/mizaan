@@ -752,12 +752,6 @@
      22918700000.0
     ],
     [
-     5104700000.0,
-     4263900000.0,
-     3509300000.0,
-     2792300000.0
-    ],
-    [
      4716400000.0,
      3973000000.0,
      3129400000.0,
@@ -984,12 +978,6 @@
      38385800000.0,
      31426400000.0,
      27871800000.0
-    ],
-    [
-     42274100000.0,
-     38385800000.0,
-     31426400000.0,
-     27871800000.0
     ]
    ],
    "index": [
@@ -1001,7 +989,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1039,7 +1026,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1101,12 +1087,6 @@
      22918700000.0
     ],
     [
-     5104700000.0,
-     4263900000.0,
-     3509300000.0,
-     2792300000.0
-    ],
-    [
      4716400000.0,
      3973000000.0,
      3129400000.0,
@@ -1333,12 +1313,6 @@
      38385800000.0,
      31426400000.0,
      27871800000.0
-    ],
-    [
-     42274100000.0,
-     38385800000.0,
-     31426400000.0,
-     27871800000.0
     ]
    ],
    "index": [
@@ -1350,7 +1324,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1388,12 +1361,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:04:00Z",
+ "fetched_at": "2026-12-10T02:55:10Z",
  "key": "statements|yahoo|GRAVITA|annual|v1",
  "version": "v1"
 }

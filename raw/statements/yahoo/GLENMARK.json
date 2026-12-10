@@ -713,13 +713,6 @@
      null
     ],
     [
-     27669520000.0,
-     20922840000.0,
-     11832740000.0,
-     12001460000.0,
-     null
-    ],
-    [
      21934710000.0,
      16062740000.0,
      5524640000.0,
@@ -998,13 +991,6 @@
      116354560000.0,
      114319380000.0,
      null
-    ],
-    [
-     167114030000.0,
-     131458360000.0,
-     116354560000.0,
-     114319380000.0,
-     null
     ]
    ],
    "index": [
@@ -1016,7 +1002,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1056,7 +1041,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1127,13 +1111,6 @@
      null
     ],
     [
-     27669520000.0,
-     20922840000.0,
-     11832740000.0,
-     12001460000.0,
-     null
-    ],
-    [
      21934710000.0,
      16062740000.0,
      5524640000.0,
@@ -1412,13 +1389,6 @@
      116354560000.0,
      114319380000.0,
      null
-    ],
-    [
-     167114030000.0,
-     131458360000.0,
-     116354560000.0,
-     114319380000.0,
-     null
     ]
    ],
    "index": [
@@ -1430,7 +1400,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1470,12 +1439,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:59:06Z",
+ "fetched_at": "2026-12-10T02:50:16Z",
  "key": "statements|yahoo|GLENMARK|annual|v1",
  "version": "v1"
 }

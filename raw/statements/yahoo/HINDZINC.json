@@ -704,12 +704,6 @@
      118690000000.0
     ],
     [
-     230600000000.0,
-     181730000000.0,
-     146600000000.0,
-     188370000000.0
-    ],
-    [
      192700000000.0,
      145330000000.0,
      111920000000.0,
@@ -900,12 +894,6 @@
      330410000000.0,
      280820000000.0,
      332720000000.0
-    ],
-    [
-     391920000000.0,
-     330410000000.0,
-     280820000000.0,
-     332720000000.0
     ]
    ],
    "index": [
@@ -917,7 +905,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -949,7 +936,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1011,12 +997,6 @@
      118690000000.0
     ],
     [
-     230600000000.0,
-     181730000000.0,
-     146600000000.0,
-     188370000000.0
-    ],
-    [
      192700000000.0,
      145330000000.0,
      111920000000.0,
@@ -1207,12 +1187,6 @@
      330410000000.0,
      280820000000.0,
      332720000000.0
-    ],
-    [
-     391920000000.0,
-     330410000000.0,
-     280820000000.0,
-     332720000000.0
     ]
    ],
    "index": [
@@ -1224,7 +1198,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1256,12 +1229,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:11:42Z",
+ "fetched_at": "2026-12-10T03:02:58Z",
  "key": "statements|yahoo|HINDZINC|annual|v1",
  "version": "v1"
 }

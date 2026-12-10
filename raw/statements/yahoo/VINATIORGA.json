@@ -681,13 +681,6 @@
      null
     ],
     [
-     7065100000.0,
-     6252300000.0,
-     5085200000.0,
-     6236107000.0,
-     null
-    ],
-    [
      5951500000.0,
      5367000000.0,
      4356000000.0,
@@ -938,13 +931,6 @@
      18899400000.0,
      20648385000.0,
      null
-    ],
-    [
-     21734800000.0,
-     22359200000.0,
-     18899400000.0,
-     20648385000.0,
-     null
     ]
    ],
    "index": [
@@ -956,7 +942,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -992,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,13 +1047,6 @@
      null
     ],
     [
-     7065100000.0,
-     6252300000.0,
-     5085200000.0,
-     6236107000.0,
-     null
-    ],
-    [
      5951500000.0,
      5367000000.0,
      4356000000.0,
@@ -1320,13 +1297,6 @@
      18899400000.0,
      20648385000.0,
      null
-    ],
-    [
-     21734800000.0,
-     22359200000.0,
-     18899400000.0,
-     20648385000.0,
-     null
     ]
    ],
    "index": [
@@ -1338,7 +1308,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1374,12 +1343,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:08:34Z",
+ "fetched_at": "2026-12-10T04:59:56Z",
  "key": "statements|yahoo|VINATIORGA|annual|v1",
  "version": "v1"
 }

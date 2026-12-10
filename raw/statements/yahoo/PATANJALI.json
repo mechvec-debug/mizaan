@@ -744,12 +744,6 @@
      288690519000.0
     ],
     [
-     17199374000.0,
-     20427155000.0,
-     13820143000.0,
-     13826474000.0
-    ],
-    [
      14715318000.0,
      17961620000.0,
      11364031000.0,
@@ -976,12 +970,6 @@
      337394435000.0,
      316589464000.0,
      312677104000.0
-    ],
-    [
-     401423220000.0,
-     337394435000.0,
-     316589464000.0,
-     312677104000.0
     ]
    ],
    "index": [
@@ -993,7 +981,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1031,7 +1018,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1093,12 +1079,6 @@
      288690519000.0
     ],
     [
-     17199374000.0,
-     20427155000.0,
-     13820143000.0,
-     13826474000.0
-    ],
-    [
      14715318000.0,
      17961620000.0,
      11364031000.0,
@@ -1325,12 +1305,6 @@
      337394435000.0,
      316589464000.0,
      312677104000.0
-    ],
-    [
-     401423220000.0,
-     337394435000.0,
-     316589464000.0,
-     312677104000.0
     ]
    ],
    "index": [
@@ -1342,7 +1316,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1380,12 +1353,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:09:14Z",
+ "fetched_at": "2026-12-10T04:00:30Z",
  "key": "statements|yahoo|PATANJALI|annual|v1",
  "version": "v1"
 }

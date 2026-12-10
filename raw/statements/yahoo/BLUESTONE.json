@@ -696,12 +696,6 @@
      5420000000.0
     ],
     [
-     4292770000.0,
-     1294650000.0,
-     896330000.0,
-     -402250000.0
-    ],
-    [
      2193500000.0,
      -180240000.0,
      -56330000.0,
@@ -934,12 +928,6 @@
      17700020000.0,
      12658390000.0,
      7707260000.0
-    ],
-    [
-     24364240000.0,
-     17700020000.0,
-     12658390000.0,
-     7707260000.0
     ]
    ],
    "index": [
@@ -951,7 +939,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -990,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1052,12 +1038,6 @@
      5420000000.0
     ],
     [
-     4292770000.0,
-     1294650000.0,
-     896330000.0,
-     -402250000.0
-    ],
-    [
      2193500000.0,
      -180240000.0,
      -56330000.0,
@@ -1290,12 +1270,6 @@
      17700020000.0,
      12658390000.0,
      7707260000.0
-    ],
-    [
-     24364240000.0,
-     17700020000.0,
-     12658390000.0,
-     7707260000.0
     ]
    ],
    "index": [
@@ -1307,7 +1281,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1346,12 +1319,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:26:04Z",
+ "fetched_at": "2026-12-10T02:17:14Z",
  "key": "statements|yahoo|BLUESTONE|annual|v1",
  "version": "v1"
 }

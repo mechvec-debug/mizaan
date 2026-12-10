@@ -665,13 +665,6 @@
      null
     ],
     [
-     1836700000.0,
-     1485900000.0,
-     1570100000.0,
-     1596300000.0,
-     null
-    ],
-    [
      1369200000.0,
      1207700000.0,
      1295300000.0,
@@ -936,13 +929,6 @@
      8759200000.0,
      7308300000.0,
      null
-    ],
-    [
-     9876500000.0,
-     8326500000.0,
-     8759200000.0,
-     7308300000.0,
-     null
     ]
    ],
    "index": [
@@ -954,7 +940,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -992,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,13 +1047,6 @@
      null
     ],
     [
-     1836700000.0,
-     1485900000.0,
-     1570100000.0,
-     1596300000.0,
-     null
-    ],
-    [
      1369200000.0,
      1207700000.0,
      1295300000.0,
@@ -1334,13 +1311,6 @@
      8759200000.0,
      7308300000.0,
      null
-    ],
-    [
-     9876500000.0,
-     8326500000.0,
-     8759200000.0,
-     7308300000.0,
-     null
     ]
    ],
    "index": [
@@ -1352,7 +1322,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:17:02Z",
+ "fetched_at": "2026-12-10T04:08:18Z",
  "key": "statements|yahoo|PROTEAN|annual|v1",
  "version": "v1"
 }

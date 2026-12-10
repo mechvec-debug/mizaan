@@ -721,13 +721,6 @@
      null
     ],
     [
-     5958650000.0,
-     4899610000.0,
-     3396082000.0,
-     1728615000.0,
-     null
-    ],
-    [
      5789010000.0,
      4819100000.0,
      3317652000.0,
@@ -992,13 +985,6 @@
      14975874000.0,
      8273553000.0,
      null
-    ],
-    [
-     31598080000.0,
-     22427460000.0,
-     14975874000.0,
-     8273553000.0,
-     null
     ]
    ],
    "index": [
@@ -1010,7 +996,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     5958650000.0,
-     4899610000.0,
-     3396082000.0,
-     1728615000.0,
-     null
-    ],
-    [
      5789010000.0,
      4819100000.0,
      3317652000.0,
@@ -1390,13 +1367,6 @@
      14975874000.0,
      8273553000.0,
      null
-    ],
-    [
-     31598080000.0,
-     22427460000.0,
-     14975874000.0,
-     8273553000.0,
-     null
     ]
    ],
    "index": [
@@ -1408,7 +1378,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:56:38Z",
+ "fetched_at": "2026-12-10T04:47:54Z",
  "key": "statements|yahoo|TECHNOE|annual|v1",
  "version": "v1"
 }

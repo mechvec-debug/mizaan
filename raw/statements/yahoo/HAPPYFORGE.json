@@ -665,13 +665,6 @@
      null
     ],
     [
-     5008521000.0,
-     4436096000.0,
-     4001255000.0,
-     3461195000.0,
-     null
-    ],
-    [
      4118092000.0,
      3665485000.0,
      3353979000.0,
@@ -936,13 +929,6 @@
      12430820000.0,
      10735141000.0,
      null
-    ],
-    [
-     14228390000.0,
-     12964046000.0,
-     12430820000.0,
-     10735141000.0,
-     null
     ]
    ],
    "index": [
@@ -954,7 +940,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -992,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,13 +1047,6 @@
      null
     ],
     [
-     5008521000.0,
-     4436096000.0,
-     4001255000.0,
-     3461195000.0,
-     null
-    ],
-    [
      4118092000.0,
      3665485000.0,
      3353979000.0,
@@ -1334,13 +1311,6 @@
      12430820000.0,
      10735141000.0,
      null
-    ],
-    [
-     14228390000.0,
-     12964046000.0,
-     12430820000.0,
-     10735141000.0,
-     null
     ]
    ],
    "index": [
@@ -1352,7 +1322,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:07:14Z",
+ "fetched_at": "2026-12-10T02:58:24Z",
  "key": "statements|yahoo|HAPPYFORGE|annual|v1",
  "version": "v1"
 }

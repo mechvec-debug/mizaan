@@ -624,12 +624,6 @@
      64844100000.0
     ],
     [
-     53620100000.0,
-     49702900000.0,
-     38135500000.0,
-     34500200000.0
-    ],
-    [
      46879600000.0,
      44521200000.0,
      34105400000.0,
@@ -850,12 +844,6 @@
      200775000000.0,
      167895300000.0,
      146649000000.0
-    ],
-    [
-     null,
-     200775000000.0,
-     167895300000.0,
-     146649000000.0
     ]
    ],
    "index": [
@@ -867,7 +855,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -904,7 +891,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -966,12 +952,6 @@
      64844100000.0
     ],
     [
-     53620100000.0,
-     49702900000.0,
-     38135500000.0,
-     34500200000.0
-    ],
-    [
      46879600000.0,
      44521200000.0,
      34105400000.0,
@@ -1192,12 +1172,6 @@
      200775000000.0,
      167895300000.0,
      146649000000.0
-    ],
-    [
-     null,
-     200775000000.0,
-     167895300000.0,
-     146649000000.0
     ]
    ],
    "index": [
@@ -1209,7 +1183,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1246,12 +1219,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:58:54Z",
+ "fetched_at": "2026-12-10T03:50:10Z",
  "key": "statements|yahoo|NESTLEIND|annual|v1",
  "version": "v1"
 }

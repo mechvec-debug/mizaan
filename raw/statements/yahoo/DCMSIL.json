@@ -396,10 +396,6 @@
      2098448000.0
     ],
     [
-     84813000.0,
-     1029407000.0
-    ],
-    [
      -57005000.0,
      886249000.0
     ],
@@ -538,10 +534,6 @@
     [
      4401715000.0,
      5581144000.0
-    ],
-    [
-     4401715000.0,
-     5581144000.0
     ]
    ],
    "index": [
@@ -553,7 +545,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -588,7 +579,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -632,10 +622,6 @@
      2098448000.0
     ],
     [
-     84813000.0,
-     1029407000.0
-    ],
-    [
      -57005000.0,
      886249000.0
     ],
@@ -774,10 +760,6 @@
     [
      4401715000.0,
      5581144000.0
-    ],
-    [
-     4401715000.0,
-     5581144000.0
     ]
    ],
    "index": [
@@ -789,7 +771,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -824,12 +805,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:39:06Z",
+ "fetched_at": "2026-12-10T02:30:16Z",
  "key": "statements|yahoo|DCMSIL|annual|v1",
  "version": "v1"
 }

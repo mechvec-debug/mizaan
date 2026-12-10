@@ -697,13 +697,6 @@
      null
     ],
     [
-     1012990000.0,
-     599210000.0,
-     1013480000.0,
-     706640000.0,
-     null
-    ],
-    [
      924690000.0,
      535840000.0,
      957290000.0,
@@ -968,13 +961,6 @@
      4804590000.0,
      4073020000.0,
      null
-    ],
-    [
-     8182150000.0,
-     4762750000.0,
-     4804590000.0,
-     4073020000.0,
-     null
     ]
    ],
    "index": [
@@ -986,7 +972,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     1012990000.0,
-     599210000.0,
-     1013480000.0,
-     706640000.0,
-     null
-    ],
-    [
      924690000.0,
      535840000.0,
      957290000.0,
@@ -1366,13 +1343,6 @@
      4804590000.0,
      4073020000.0,
      null
-    ],
-    [
-     8182150000.0,
-     4762750000.0,
-     4804590000.0,
-     4073020000.0,
-     null
     ]
    ],
    "index": [
@@ -1384,7 +1354,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:27:48Z",
+ "fetched_at": "2026-12-10T03:19:04Z",
  "key": "statements|yahoo|JNKINDIA|annual|v1",
  "version": "v1"
 }

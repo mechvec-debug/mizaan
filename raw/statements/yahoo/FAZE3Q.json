@@ -737,13 +737,6 @@
      null
     ],
     [
-     922400000.0,
-     922300000.0,
-     943000000.0,
-     999300000.0,
-     null
-    ],
-    [
      615000000.0,
      672000000.0,
      737000000.0,
@@ -998,13 +991,6 @@
     [
      8595200000.0,
      6536700000.0,
-     5389100000.0,
-     5309600000.0,
-     null
-    ],
-    [
-     8595200000.0,
-     6536700000.0,
      5645200000.0,
      5309600000.0,
      null
@@ -1019,7 +1005,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1056,7 +1041,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1127,13 +1111,6 @@
      null
     ],
     [
-     922400000.0,
-     922300000.0,
-     943000000.0,
-     999300000.0,
-     null
-    ],
-    [
      615000000.0,
      672000000.0,
      737000000.0,
@@ -1388,13 +1365,6 @@
     [
      8595200000.0,
      6536700000.0,
-     5389100000.0,
-     5309600000.0,
-     null
-    ],
-    [
-     8595200000.0,
-     6536700000.0,
      5645200000.0,
      5309600000.0,
      null
@@ -1409,7 +1379,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:52:22Z",
+ "fetched_at": "2026-12-10T02:43:32Z",
  "key": "statements|yahoo|FAZE3Q|annual|v1",
  "version": "v1"
 }

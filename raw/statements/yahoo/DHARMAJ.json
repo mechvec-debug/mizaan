@@ -696,12 +696,6 @@
      4319580000.0
     ],
     [
-     1018160000.0,
-     750360000.0,
-     659590000.0,
-     454830000.0
-    ],
-    [
      826920000.0,
      567630000.0,
      605230000.0,
@@ -928,12 +922,6 @@
      9493430000.0,
      6526600000.0,
      5224500000.0
-    ],
-    [
-     11357540000.0,
-     9493430000.0,
-     6526600000.0,
-     5224500000.0
     ]
    ],
    "index": [
@@ -945,7 +933,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -983,7 +970,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1045,12 +1031,6 @@
      4319580000.0
     ],
     [
-     1018160000.0,
-     750360000.0,
-     659590000.0,
-     454830000.0
-    ],
-    [
      826920000.0,
      567630000.0,
      605230000.0,
@@ -1277,12 +1257,6 @@
      9493430000.0,
      6526600000.0,
      5224500000.0
-    ],
-    [
-     11357540000.0,
-     9493430000.0,
-     6526600000.0,
-     5224500000.0
     ]
    ],
    "index": [
@@ -1294,7 +1268,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1332,12 +1305,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:41:04Z",
+ "fetched_at": "2026-12-10T02:32:14Z",
  "key": "statements|yahoo|DHARMAJ|annual|v1",
  "version": "v1"
 }

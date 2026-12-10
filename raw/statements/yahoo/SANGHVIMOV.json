@@ -681,13 +681,6 @@
      null
     ],
     [
-     4163679000.0,
-     3690987000.0,
-     4072575000.0,
-     2845117000.0,
-     null
-    ],
-    [
      2846984000.0,
      2405934000.0,
      2754157000.0,
@@ -959,13 +952,6 @@
      6185357000.0,
      4557825000.0,
      null
-    ],
-    [
-     10704478000.0,
-     7821161000.0,
-     6185357000.0,
-     4557825000.0,
-     null
     ]
    ],
    "index": [
@@ -977,7 +963,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     4163679000.0,
-     3690987000.0,
-     4072575000.0,
-     2845117000.0,
-     null
-    ],
-    [
      2846984000.0,
      2405934000.0,
      2754157000.0,
@@ -1365,13 +1342,6 @@
      6185357000.0,
      4557825000.0,
      null
-    ],
-    [
-     10704478000.0,
-     7821161000.0,
-     6185357000.0,
-     4557825000.0,
-     null
     ]
    ],
    "index": [
@@ -1383,7 +1353,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:31:56Z",
+ "fetched_at": "2026-12-10T04:23:12Z",
  "key": "statements|yahoo|SANGHVIMOV|annual|v1",
  "version": "v1"
 }

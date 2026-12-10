@@ -728,12 +728,6 @@
      4321851800000.0
     ],
     [
-     341309500000.0,
-     183461500000.0,
-     285056800000.0,
-     -34118800000.0
-    ],
-    [
      267834600000.0,
      121920500000.0,
      229092500000.0,
@@ -936,12 +930,6 @@
      4319944700000.0,
      4319943900000.0,
      4334983300000.0
-    ],
-    [
-     4362800600000.0,
-     4319944700000.0,
-     4319943900000.0,
-     4334983300000.0
     ]
    ],
    "index": [
@@ -953,7 +941,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -987,7 +974,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1049,12 +1035,6 @@
      4321851800000.0
     ],
     [
-     341309500000.0,
-     183461500000.0,
-     285056800000.0,
-     -34118800000.0
-    ],
-    [
      267834600000.0,
      121920500000.0,
      229092500000.0,
@@ -1257,12 +1237,6 @@
      4319944700000.0,
      4319943900000.0,
      4334983300000.0
-    ],
-    [
-     4362800600000.0,
-     4319944700000.0,
-     4319943900000.0,
-     4334983300000.0
     ]
    ],
    "index": [
@@ -1274,7 +1248,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1308,12 +1281,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:11:12Z",
+ "fetched_at": "2026-12-10T03:02:28Z",
  "key": "statements|yahoo|HINDPETRO|annual|v1",
  "version": "v1"
 }

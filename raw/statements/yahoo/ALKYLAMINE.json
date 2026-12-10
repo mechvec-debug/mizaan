@@ -704,12 +704,6 @@
      8808593000.0
     ],
     [
-     3158262000.0,
-     3204494000.0,
-     2651826000.0,
-     3564620000.0
-    ],
-    [
      2441666000.0,
      2492140000.0,
      2062601000.0,
@@ -930,12 +924,6 @@
      15481961000.0,
      14189986000.0,
      16568933000.0
-    ],
-    [
-     15118846000.0,
-     15481961000.0,
-     14189986000.0,
-     16568933000.0
     ]
    ],
    "index": [
@@ -947,7 +935,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +971,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1046,12 +1032,6 @@
      8808593000.0
     ],
     [
-     3158262000.0,
-     3204494000.0,
-     2651826000.0,
-     3564620000.0
-    ],
-    [
      2441666000.0,
      2492140000.0,
      2062601000.0,
@@ -1272,12 +1252,6 @@
      15481961000.0,
      14189986000.0,
      16568933000.0
-    ],
-    [
-     15118846000.0,
-     15481961000.0,
-     14189986000.0,
-     16568933000.0
     ]
    ],
    "index": [
@@ -1289,7 +1263,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1326,12 +1299,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:05:26Z",
+ "fetched_at": "2026-12-10T01:56:36Z",
  "key": "statements|yahoo|ALKYLAMINE|annual|v1",
  "version": "v1"
 }

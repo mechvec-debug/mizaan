@@ -657,13 +657,6 @@
      null
     ],
     [
-     7367160000.0,
-     9261530000.0,
-     8067180000.0,
-     8324710000.0,
-     null
-    ],
-    [
      3166480000.0,
      5548520000.0,
      4676370000.0,
@@ -928,13 +921,6 @@
      34771070000.0,
      34505590000.0,
      null
-    ],
-    [
-     35139540000.0,
-     34874930000.0,
-     34771070000.0,
-     34505590000.0,
-     null
     ]
    ],
    "index": [
@@ -946,7 +932,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     7367160000.0,
-     9261530000.0,
-     8067180000.0,
-     8324710000.0,
-     null
-    ],
-    [
      3166480000.0,
      5548520000.0,
      4676370000.0,
@@ -1326,13 +1303,6 @@
      34771070000.0,
      34505590000.0,
      null
-    ],
-    [
-     35139540000.0,
-     34874930000.0,
-     34771070000.0,
-     34505590000.0,
-     null
     ]
    ],
    "index": [
@@ -1344,7 +1314,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:19:32Z",
+ "fetched_at": "2026-12-10T02:10:42Z",
  "key": "statements|yahoo|BATAINDIA|annual|v1",
  "version": "v1"
 }

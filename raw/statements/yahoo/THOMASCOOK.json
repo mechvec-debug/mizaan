@@ -824,12 +824,6 @@
      43723700000.0
     ],
     [
-     5301800000.0,
-     5664900000.0,
-     5173700000.0,
-     1962200000.0
-    ],
-    [
      3706500000.0,
      4246100000.0,
      3897600000.0,
@@ -1056,12 +1050,6 @@
      79893200000.0,
      72120200000.0,
      49524500000.0
-    ],
-    [
-     82311900000.0,
-     79893200000.0,
-     72120200000.0,
-     49524500000.0
     ]
    ],
    "index": [
@@ -1073,7 +1061,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1111,7 +1098,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1173,12 +1159,6 @@
      43723700000.0
     ],
     [
-     5301800000.0,
-     5664900000.0,
-     5173700000.0,
-     1962200000.0
-    ],
-    [
      3706500000.0,
      4246100000.0,
      3897600000.0,
@@ -1405,12 +1385,6 @@
      79893200000.0,
      72120200000.0,
      49524500000.0
-    ],
-    [
-     82311900000.0,
-     79893200000.0,
-     72120200000.0,
-     49524500000.0
     ]
    ],
    "index": [
@@ -1422,7 +1396,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1460,12 +1433,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:58:02Z",
+ "fetched_at": "2026-12-10T04:49:18Z",
  "key": "statements|yahoo|THOMASCOOK|annual|v1",
  "version": "v1"
 }

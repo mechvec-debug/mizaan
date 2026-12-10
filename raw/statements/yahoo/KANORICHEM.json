@@ -696,12 +696,6 @@
      11519400000.0
     ],
     [
-     867660000.0,
-     158500000.0,
-     662460000.0,
-     780300000.0
-    ],
-    [
      515960000.0,
      -160630000.0,
      69310000.0,
@@ -928,12 +922,6 @@
      7404800000.0,
      14537610000.0,
      15689950000.0
-    ],
-    [
-     9447100000.0,
-     7404800000.0,
-     14537610000.0,
-     15689950000.0
     ]
    ],
    "index": [
@@ -945,7 +933,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -983,7 +970,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1045,12 +1031,6 @@
      11519400000.0
     ],
     [
-     867660000.0,
-     158500000.0,
-     662460000.0,
-     780300000.0
-    ],
-    [
      515960000.0,
      -160630000.0,
      69310000.0,
@@ -1277,12 +1257,6 @@
      7404800000.0,
      14537610000.0,
      15689950000.0
-    ],
-    [
-     9447100000.0,
-     7404800000.0,
-     14537610000.0,
-     15689950000.0
     ]
    ],
    "index": [
@@ -1294,7 +1268,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1332,12 +1305,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:31:22Z",
+ "fetched_at": "2026-12-10T03:22:38Z",
  "key": "statements|yahoo|KANORICHEM|annual|v1",
  "version": "v1"
 }

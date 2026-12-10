@@ -624,12 +624,6 @@
      916448000.0
     ],
     [
-     582096000.0,
-     647611000.0,
-     397511000.0,
-     323768000.0
-    ],
-    [
      529081000.0,
      621533000.0,
      376700000.0,
@@ -856,12 +850,6 @@
      3224588000.0,
      2261363000.0,
      1937975000.0
-    ],
-    [
-     4089997000.0,
-     3224588000.0,
-     2261363000.0,
-     1937975000.0
     ]
    ],
    "index": [
@@ -873,7 +861,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -911,7 +898,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -973,12 +959,6 @@
      916448000.0
     ],
     [
-     582096000.0,
-     647611000.0,
-     397511000.0,
-     323768000.0
-    ],
-    [
      529081000.0,
      621533000.0,
      376700000.0,
@@ -1205,12 +1185,6 @@
      3224588000.0,
      2261363000.0,
      1937975000.0
-    ],
-    [
-     4089997000.0,
-     3224588000.0,
-     2261363000.0,
-     1937975000.0
     ]
    ],
    "index": [
@@ -1222,7 +1196,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1260,12 +1233,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:51:52Z",
+ "fetched_at": "2026-12-10T02:43:02Z",
  "key": "statements|yahoo|FABTECH|annual|v1",
  "version": "v1"
 }

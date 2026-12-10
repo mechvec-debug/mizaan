@@ -640,13 +640,6 @@
      null
     ],
     [
-     85070700000.0,
-     61235200000.0,
-     62641600000.0,
-     60658300000.0,
-     null
-    ],
-    [
      65257400000.0,
      42100200000.0,
      44804600000.0,
@@ -925,13 +918,6 @@
      163550100000.0,
      130650700000.0,
      null
-    ],
-    [
-     272026300000.0,
-     235749500000.0,
-     163550100000.0,
-     130650700000.0,
-     null
     ]
    ],
    "index": [
@@ -943,7 +929,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -983,7 +968,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1054,13 +1038,6 @@
      null
     ],
     [
-     85070700000.0,
-     61235200000.0,
-     62641600000.0,
-     60658300000.0,
-     null
-    ],
-    [
      65257400000.0,
      42100200000.0,
      44804600000.0,
@@ -1339,13 +1316,6 @@
      163550100000.0,
      130650700000.0,
      null
-    ],
-    [
-     272026300000.0,
-     235749500000.0,
-     163550100000.0,
-     130650700000.0,
-     null
     ]
    ],
    "index": [
@@ -1357,7 +1327,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1397,12 +1366,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:00:36Z",
+ "fetched_at": "2026-12-10T01:51:46Z",
  "key": "statements|yahoo|ADANIENSOL|annual|v1",
  "version": "v1"
 }

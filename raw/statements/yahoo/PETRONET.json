@@ -673,13 +673,6 @@
      null
     ],
     [
-     61901900000.0,
-     62876400000.0,
-     58037600000.0,
-     53693500000.0,
-     null
-    ],
-    [
      53520300000.0,
      54814300000.0,
      50272000000.0,
@@ -916,13 +909,6 @@
      519279300000.0,
      589273000000.0,
      null
-    ],
-    [
-     433465500000.0,
-     506802400000.0,
-     519279300000.0,
-     589273000000.0,
-     null
     ]
    ],
    "index": [
@@ -934,7 +920,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -968,7 +953,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1039,13 +1023,6 @@
      null
     ],
     [
-     61901900000.0,
-     62876400000.0,
-     58037600000.0,
-     53693500000.0,
-     null
-    ],
-    [
      53520300000.0,
      54814300000.0,
      50272000000.0,
@@ -1282,13 +1259,6 @@
      519279300000.0,
      589273000000.0,
      null
-    ],
-    [
-     433465500000.0,
-     506802400000.0,
-     519279300000.0,
-     589273000000.0,
-     null
     ]
    ],
    "index": [
@@ -1300,7 +1270,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1334,12 +1303,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:10:38Z",
+ "fetched_at": "2026-12-10T04:01:54Z",
  "key": "statements|yahoo|PETRONET|annual|v1",
  "version": "v1"
 }

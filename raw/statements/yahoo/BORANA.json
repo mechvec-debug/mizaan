@@ -633,13 +633,6 @@
      null
     ],
     [
-     996992000.0,
-     672473000.0,
-     417225000.0,
-     261937000.0,
-     null
-    ],
-    [
      818890000.0,
      541870000.0,
      325702000.0,
@@ -890,13 +883,6 @@
      1990556000.0,
      1353990000.0,
      null
-    ],
-    [
-     3885931000.0,
-     2903104000.0,
-     1990556000.0,
-     1353990000.0,
-     null
     ]
    ],
    "index": [
@@ -908,7 +894,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -944,7 +929,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1015,13 +999,6 @@
      null
     ],
     [
-     996992000.0,
-     672473000.0,
-     417225000.0,
-     261937000.0,
-     null
-    ],
-    [
      818890000.0,
      541870000.0,
      325702000.0,
@@ -1272,13 +1249,6 @@
      1990556000.0,
      1353990000.0,
      null
-    ],
-    [
-     3885931000.0,
-     2903104000.0,
-     1990556000.0,
-     1353990000.0,
-     null
     ]
    ],
    "index": [
@@ -1290,7 +1260,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1326,12 +1295,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:26:48Z",
+ "fetched_at": "2026-12-10T02:17:58Z",
  "key": "statements|yahoo|BORANA|annual|v1",
  "version": "v1"
 }

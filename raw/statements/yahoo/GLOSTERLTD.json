@@ -745,13 +745,6 @@
      null
     ],
     [
-     1652495000.0,
-     772113000.0,
-     785473000.0,
-     1088639000.0,
-     null
-    ],
-    [
      1047179000.0,
      274571000.0,
      401997000.0,
@@ -1016,13 +1009,6 @@
      6411088000.0,
      6979558000.0,
      null
-    ],
-    [
-     14178886000.0,
-     7284057000.0,
-     6411088000.0,
-     6979558000.0,
-     null
     ]
    ],
    "index": [
@@ -1034,7 +1020,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1072,7 +1057,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1143,13 +1127,6 @@
      null
     ],
     [
-     1652495000.0,
-     772113000.0,
-     785473000.0,
-     1088639000.0,
-     null
-    ],
-    [
      1047179000.0,
      274571000.0,
      401997000.0,
@@ -1414,13 +1391,6 @@
      6411088000.0,
      6979558000.0,
      null
-    ],
-    [
-     14178886000.0,
-     7284057000.0,
-     6411088000.0,
-     6979558000.0,
-     null
     ]
    ],
    "index": [
@@ -1432,7 +1402,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1470,12 +1439,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:59:26Z",
+ "fetched_at": "2026-12-10T02:50:36Z",
  "key": "statements|yahoo|GLOSTERLTD|annual|v1",
  "version": "v1"
 }

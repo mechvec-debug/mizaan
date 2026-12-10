@@ -721,13 +721,6 @@
      null
     ],
     [
-     2142000000.0,
-     1077800000.0,
-     434600000.0,
-     160530000.0,
-     null
-    ],
-    [
      1829500000.0,
      909400000.0,
      334400000.0,
@@ -1006,13 +999,6 @@
      2107800000.0,
      353260000.0,
      null
-    ],
-    [
-     6141800000.0,
-     3806000000.0,
-     2107800000.0,
-     353260000.0,
-     null
     ]
    ],
    "index": [
@@ -1024,7 +1010,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     2142000000.0,
-     1077800000.0,
-     434600000.0,
-     160530000.0,
-     null
-    ],
-    [
      1829500000.0,
      909400000.0,
      334400000.0,
@@ -1420,13 +1397,6 @@
      2107800000.0,
      353260000.0,
      null
-    ],
-    [
-     6141800000.0,
-     3806000000.0,
-     2107800000.0,
-     353260000.0,
-     null
     ]
    ],
    "index": [
@@ -1438,7 +1408,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1478,12 +1447,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:34:40Z",
+ "fetched_at": "2026-12-10T04:25:56Z",
  "key": "statements|yahoo|SENORES|annual|v1",
  "version": "v1"
 }

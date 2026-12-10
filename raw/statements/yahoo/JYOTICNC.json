@@ -697,13 +697,6 @@
      null
     ],
     [
-     5813600000.0,
-     4898700000.0,
-     2975500000.0,
-     1210970000.0,
-     null
-    ],
-    [
      5311600000.0,
      4534200000.0,
      2648000000.0,
@@ -947,13 +940,6 @@
      13338600000.0,
      9258820000.0,
      null
-    ],
-    [
-     20911200000.0,
-     18145600000.0,
-     13338600000.0,
-     9258820000.0,
-     null
     ]
    ],
    "index": [
@@ -965,7 +951,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     5813600000.0,
-     4898700000.0,
-     2975500000.0,
-     1210970000.0,
-     null
-    ],
-    [
      5311600000.0,
      4534200000.0,
      2648000000.0,
@@ -1321,13 +1298,6 @@
      13338600000.0,
      9258820000.0,
      null
-    ],
-    [
-     20911200000.0,
-     18145600000.0,
-     13338600000.0,
-     9258820000.0,
-     null
     ]
    ],
    "index": [
@@ -1339,7 +1309,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1374,12 +1343,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:30:22Z",
+ "fetched_at": "2026-12-10T03:21:38Z",
  "key": "statements|yahoo|JYOTICNC|annual|v1",
  "version": "v1"
 }

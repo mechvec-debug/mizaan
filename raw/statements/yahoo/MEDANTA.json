@@ -696,12 +696,6 @@
      6252850000.0
     ],
     [
-     10155920000.0,
-     9050290000.0,
-     8723660000.0,
-     6766690000.0
-    ],
-    [
      7930520000.0,
      7112810000.0,
      6996380000.0,
@@ -940,12 +934,6 @@
      36366810000.0,
      32409420000.0,
      26828040000.0
-    ],
-    [
-     43184710000.0,
-     36366810000.0,
-     32409420000.0,
-     26828040000.0
     ]
    ],
    "index": [
@@ -957,7 +945,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -997,7 +984,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1059,12 +1045,6 @@
      6252850000.0
     ],
     [
-     10155920000.0,
-     9050290000.0,
-     8723660000.0,
-     6766690000.0
-    ],
-    [
      7930520000.0,
      7112810000.0,
      6996380000.0,
@@ -1303,12 +1283,6 @@
      36366810000.0,
      32409420000.0,
      26828040000.0
-    ],
-    [
-     43184710000.0,
-     36366810000.0,
-     32409420000.0,
-     26828040000.0
     ]
    ],
    "index": [
@@ -1320,7 +1294,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1360,12 +1333,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:49:36Z",
+ "fetched_at": "2026-12-10T03:40:52Z",
  "key": "statements|yahoo|MEDANTA|annual|v1",
  "version": "v1"
 }

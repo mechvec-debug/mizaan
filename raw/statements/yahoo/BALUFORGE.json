@@ -689,13 +689,6 @@
      null
     ],
     [
-     3268471000.0,
-     2643501000.0,
-     1244718000.0,
-     603853000.0,
-     null
-    ],
-    [
      3168908000.0,
      2609994000.0,
      1224173000.0,
@@ -957,13 +950,6 @@
     [
      10804108000.0,
      9064177000.0,
-     5531415000.0,
-     3228750000.0,
-     null
-    ],
-    [
-     10804108000.0,
-     9064177000.0,
      5598558000.0,
      3228750000.0,
      null
@@ -978,7 +964,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     3268471000.0,
-     2643501000.0,
-     1244718000.0,
-     603853000.0,
-     null
-    ],
-    [
      3168908000.0,
      2609994000.0,
      1224173000.0,
@@ -1355,13 +1332,6 @@
     [
      10804108000.0,
      9064177000.0,
-     5531415000.0,
-     3228750000.0,
-     null
-    ],
-    [
-     10804108000.0,
-     9064177000.0,
      5598558000.0,
      3228750000.0,
      null
@@ -1376,7 +1346,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:19:02Z",
+ "fetched_at": "2026-12-10T02:10:12Z",
  "key": "statements|yahoo|BALUFORGE|annual|v1",
  "version": "v1"
 }

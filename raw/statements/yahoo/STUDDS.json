@@ -429,12 +429,6 @@
      null
     ],
     [
-     1346060000.0,
-     1169160000.0,
-     null,
-     null
-    ],
-    [
      1134250000.0,
      962470000.0,
      null,
@@ -637,12 +631,6 @@
      5839510000.0,
      null,
      null
-    ],
-    [
-     6342330000.0,
-     5839510000.0,
-     null,
-     null
     ]
    ],
    "index": [
@@ -654,7 +642,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -688,7 +675,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -750,12 +736,6 @@
      null
     ],
     [
-     1346060000.0,
-     1169160000.0,
-     null,
-     null
-    ],
-    [
      1134250000.0,
      962470000.0,
      null,
@@ -958,12 +938,6 @@
      5839510000.0,
      null,
      null
-    ],
-    [
-     6342330000.0,
-     5839510000.0,
-     null,
-     null
     ]
    ],
    "index": [
@@ -975,7 +949,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1009,12 +982,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:47:20Z",
+ "fetched_at": "2026-12-10T04:38:36Z",
  "key": "statements|yahoo|STUDDS|annual|v1",
  "version": "v1"
 }

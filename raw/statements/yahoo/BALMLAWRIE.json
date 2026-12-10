@@ -721,13 +721,6 @@
      null
     ],
     [
-     3855831000.0,
-     3533228000.0,
-     3489935000.0,
-     2339548000.0,
-     null
-    ],
-    [
      3095027000.0,
      2930514000.0,
      2898320000.0,
@@ -1013,13 +1006,6 @@
      21930109000.0,
      22101020000.0,
      null
-    ],
-    [
-     25331199000.0,
-     23459393000.0,
-     21930109000.0,
-     22101020000.0,
-     null
     ]
    ],
    "index": [
@@ -1031,7 +1017,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1072,7 +1057,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1143,13 +1127,6 @@
      null
     ],
     [
-     3855831000.0,
-     3533228000.0,
-     3489935000.0,
-     2339548000.0,
-     null
-    ],
-    [
      3095027000.0,
      2930514000.0,
      2898320000.0,
@@ -1435,13 +1412,6 @@
      21930109000.0,
      22101020000.0,
      null
-    ],
-    [
-     25331199000.0,
-     23459393000.0,
-     21930109000.0,
-     22101020000.0,
-     null
     ]
    ],
    "index": [
@@ -1453,7 +1423,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1494,12 +1463,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:18:52Z",
+ "fetched_at": "2026-12-10T02:10:02Z",
  "key": "statements|yahoo|BALMLAWRIE|annual|v1",
  "version": "v1"
 }

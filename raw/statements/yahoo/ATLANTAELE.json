@@ -705,13 +705,6 @@
      null
     ],
     [
-     3354043000.0,
-     1775106000.0,
-     1092270000.0,
-     1289490000.0,
-     null
-    ],
-    [
      3092889000.0,
      1712059000.0,
      1033670000.0,
@@ -969,13 +962,6 @@
      8544590000.0,
      8686540000.0,
      null
-    ],
-    [
-     18261184000.0,
-     12251007000.0,
-     8544590000.0,
-     8686540000.0,
-     null
     ]
    ],
    "index": [
@@ -987,7 +973,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     3354043000.0,
-     1775106000.0,
-     1092270000.0,
-     1289490000.0,
-     null
-    ],
-    [
      3092889000.0,
      1712059000.0,
      1033670000.0,
@@ -1359,13 +1336,6 @@
      8544590000.0,
      8686540000.0,
      null
-    ],
-    [
-     18261184000.0,
-     12251007000.0,
-     8544590000.0,
-     8686540000.0,
-     null
     ]
    ],
    "index": [
@@ -1377,7 +1347,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:14:34Z",
+ "fetched_at": "2026-12-10T02:05:44Z",
  "key": "statements|yahoo|ATLANTAELE|annual|v1",
  "version": "v1"
 }

@@ -729,13 +729,6 @@
      null
     ],
     [
-     4696435000.0,
-     2274960000.0,
-     798988000.0,
-     366081000.0,
-     null
-    ],
-    [
      4568115000.0,
      2167531000.0,
      735340000.0,
@@ -1007,13 +1000,6 @@
      17454842000.0,
      11538007000.0,
      null
-    ],
-    [
-     62948868000.0,
-     35480196000.0,
-     17454842000.0,
-     11538007000.0,
-     null
     ]
    ],
    "index": [
@@ -1025,7 +1011,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     4696435000.0,
-     2274960000.0,
-     798988000.0,
-     366081000.0,
-     null
-    ],
-    [
      4568115000.0,
      2167531000.0,
      735340000.0,
@@ -1413,13 +1390,6 @@
      17454842000.0,
      11538007000.0,
      null
-    ],
-    [
-     62948868000.0,
-     35480196000.0,
-     17454842000.0,
-     11538007000.0,
-     null
     ]
    ],
    "index": [
@@ -1431,7 +1401,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1470,12 +1439,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:41:46Z",
+ "fetched_at": "2026-12-10T04:33:02Z",
  "key": "statements|yahoo|SKYGOLD|annual|v1",
  "version": "v1"
 }

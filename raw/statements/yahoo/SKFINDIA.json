@@ -672,12 +672,6 @@
      27723600000.0
     ],
     [
-     5118100000.0,
-     8469800000.0,
-     8116300000.0,
-     8012800000.0
-    ],
-    [
      4338300000.0,
      7639000000.0,
      7370300000.0,
@@ -892,12 +886,6 @@
      48305000000.0,
      44877300000.0,
      42339200000.0
-    ],
-    [
-     36388500000.0,
-     48305000000.0,
-     44877300000.0,
-     42339200000.0
     ]
    ],
    "index": [
@@ -909,7 +897,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -945,7 +932,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1007,12 +993,6 @@
      27723600000.0
     ],
     [
-     5118100000.0,
-     8469800000.0,
-     8116300000.0,
-     8012800000.0
-    ],
-    [
      4338300000.0,
      7639000000.0,
      7370300000.0,
@@ -1227,12 +1207,6 @@
      48305000000.0,
      44877300000.0,
      42339200000.0
-    ],
-    [
-     36388500000.0,
-     48305000000.0,
-     44877300000.0,
-     42339200000.0
     ]
    ],
    "index": [
@@ -1244,7 +1218,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1280,12 +1253,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:41:06Z",
+ "fetched_at": "2026-12-10T04:32:22Z",
  "key": "statements|yahoo|SKFINDIA|annual|v1",
  "version": "v1"
 }

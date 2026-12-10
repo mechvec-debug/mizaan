@@ -665,13 +665,6 @@
      null
     ],
     [
-     1833360000.0,
-     1121970000.0,
-     749330000.0,
-     246520000.0,
-     null
-    ],
-    [
      1780950000.0,
      1119700000.0,
      745050000.0,
@@ -929,13 +922,6 @@
      5007440000.0,
      2324610000.0,
      null
-    ],
-    [
-     13756000000.0,
-     5446800000.0,
-     5007440000.0,
-     2324610000.0,
-     null
     ]
    ],
    "index": [
@@ -947,7 +933,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     1833360000.0,
-     1121970000.0,
-     749330000.0,
-     246520000.0,
-     null
-    ],
-    [
      1780950000.0,
      1119700000.0,
      745050000.0,
@@ -1319,13 +1296,6 @@
      5007440000.0,
      2324610000.0,
      null
-    ],
-    [
-     13756000000.0,
-     5446800000.0,
-     5007440000.0,
-     2324610000.0,
-     null
     ]
    ],
    "index": [
@@ -1337,7 +1307,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1374,12 +1343,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:42:50Z",
+ "fetched_at": "2026-12-10T04:34:06Z",
  "key": "statements|yahoo|SOLARWORLD|annual|v1",
  "version": "v1"
 }

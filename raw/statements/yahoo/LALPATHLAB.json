@@ -672,12 +672,6 @@
      7291860000.0
     ],
     [
-     8536880000.0,
-     7890260000.0,
-     6784070000.0,
-     5315530000.0
-    ],
-    [
      6918850000.0,
      6471040000.0,
      5348100000.0,
@@ -898,12 +892,6 @@
      24612220000.0,
      22265020000.0,
      20166430000.0
-    ],
-    [
-     27627650000.0,
-     24612220000.0,
-     22265020000.0,
-     20166430000.0
     ]
    ],
    "index": [
@@ -915,7 +903,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -952,7 +939,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1014,12 +1000,6 @@
      7291860000.0
     ],
     [
-     8536880000.0,
-     7890260000.0,
-     6784070000.0,
-     5315530000.0
-    ],
-    [
      6918850000.0,
      6471040000.0,
      5348100000.0,
@@ -1240,12 +1220,6 @@
      24612220000.0,
      22265020000.0,
      20166430000.0
-    ],
-    [
-     27627650000.0,
-     24612220000.0,
-     22265020000.0,
-     20166430000.0
     ]
    ],
    "index": [
@@ -1257,7 +1231,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1294,12 +1267,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:39:22Z",
+ "fetched_at": "2026-12-10T03:30:38Z",
  "key": "statements|yahoo|LALPATHLAB|annual|v1",
  "version": "v1"
 }

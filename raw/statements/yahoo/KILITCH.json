@@ -689,13 +689,6 @@
      null
     ],
     [
-     478383000.0,
-     426257000.0,
-     286335000.0,
-     204838000.0,
-     null
-    ],
-    [
      442152000.0,
      395155000.0,
      252839000.0,
@@ -953,13 +946,6 @@
      1536062000.0,
      1388582000.0,
      null
-    ],
-    [
-     2353493000.0,
-     1972398000.0,
-     1536062000.0,
-     1388582000.0,
-     null
     ]
    ],
    "index": [
@@ -971,7 +957,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +993,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,13 +1063,6 @@
      null
     ],
     [
-     478383000.0,
-     426257000.0,
-     286335000.0,
-     204838000.0,
-     null
-    ],
-    [
      442152000.0,
      395155000.0,
      252839000.0,
@@ -1343,13 +1320,6 @@
      1536062000.0,
      1388582000.0,
      null
-    ],
-    [
-     2353493000.0,
-     1972398000.0,
-     1536062000.0,
-     1388582000.0,
-     null
     ]
    ],
    "index": [
@@ -1361,7 +1331,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1398,12 +1367,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:33:12Z",
+ "fetched_at": "2026-12-10T03:24:28Z",
  "key": "statements|yahoo|KILITCH|annual|v1",
  "version": "v1"
 }

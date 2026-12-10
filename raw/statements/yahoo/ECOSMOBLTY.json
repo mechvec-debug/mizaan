@@ -673,13 +673,6 @@
      null
     ],
     [
-     1051749000.0,
-     1022746000.0,
-     1037572000.0,
-     724800000.0,
-     null
-    ],
-    [
      771165000.0,
      811571000.0,
      850474000.0,
@@ -944,13 +937,6 @@
      5533896000.0,
      4218860000.0,
      null
-    ],
-    [
-     8079716000.0,
-     6537410000.0,
-     5533896000.0,
-     4218860000.0,
-     null
     ]
    ],
    "index": [
@@ -962,7 +948,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     1051749000.0,
-     1022746000.0,
-     1037572000.0,
-     724800000.0,
-     null
-    ],
-    [
      771165000.0,
      811571000.0,
      850474000.0,
@@ -1342,13 +1319,6 @@
      5533896000.0,
      4218860000.0,
      null
-    ],
-    [
-     8079716000.0,
-     6537410000.0,
-     5533896000.0,
-     4218860000.0,
-     null
     ]
    ],
    "index": [
@@ -1360,7 +1330,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1398,12 +1367,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:45:04Z",
+ "fetched_at": "2026-12-10T02:36:14Z",
  "key": "statements|yahoo|ECOSMOBLTY|annual|v1",
  "version": "v1"
 }

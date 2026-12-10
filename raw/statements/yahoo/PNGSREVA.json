@@ -561,12 +561,6 @@
      1233710000.0
     ],
     [
-     966910000.0,
-     97600000.0,
-     567030000.0,
-     691910000.0
-    ],
-    [
      960280000.0,
      97340000.0,
      566930000.0,
@@ -769,12 +763,6 @@
      644700000.0,
      1956340000.0,
      1988480000.0
-    ],
-    [
-     4390280000.0,
-     644700000.0,
-     1956340000.0,
-     1988480000.0
     ]
    ],
    "index": [
@@ -786,7 +774,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -820,7 +807,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -882,12 +868,6 @@
      1233710000.0
     ],
     [
-     966910000.0,
-     97600000.0,
-     567030000.0,
-     691910000.0
-    ],
-    [
      960280000.0,
      97340000.0,
      566930000.0,
@@ -1090,12 +1070,6 @@
      644700000.0,
      1956340000.0,
      1988480000.0
-    ],
-    [
-     4390280000.0,
-     644700000.0,
-     1956340000.0,
-     1988480000.0
     ]
    ],
    "index": [
@@ -1107,7 +1081,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1141,12 +1114,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:12:58Z",
+ "fetched_at": "2026-12-10T04:04:14Z",
  "key": "statements|yahoo|PNGSREVA|annual|v1",
  "version": "v1"
 }

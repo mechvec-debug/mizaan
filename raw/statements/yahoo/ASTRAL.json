@@ -745,13 +745,6 @@
      null
     ],
     [
-     10490000000.0,
-     9742000000.0,
-     9532000000.0,
-     8074000000.0,
-     null
-    ],
-    [
      7574000000.0,
      7308000000.0,
      7556000000.0,
@@ -1023,13 +1016,6 @@
      56288000000.0,
      51451000000.0,
      null
-    ],
-    [
-     65536000000.0,
-     58194000000.0,
-     56288000000.0,
-     51451000000.0,
-     null
     ]
    ],
    "index": [
@@ -1041,7 +1027,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     10490000000.0,
-     9742000000.0,
-     9532000000.0,
-     8074000000.0,
-     null
-    ],
-    [
      7574000000.0,
      7308000000.0,
      7556000000.0,
@@ -1429,13 +1406,6 @@
      56288000000.0,
      51451000000.0,
      null
-    ],
-    [
-     65536000000.0,
-     58194000000.0,
-     56288000000.0,
-     51451000000.0,
-     null
     ]
    ],
    "index": [
@@ -1447,7 +1417,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:13:54Z",
+ "fetched_at": "2026-12-10T02:05:04Z",
  "key": "statements|yahoo|ASTRAL|annual|v1",
  "version": "v1"
 }

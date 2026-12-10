@@ -792,12 +792,6 @@
      212462900000.0
     ],
     [
-     74277000000.0,
-     63564300000.0,
-     84059400000.0,
-     66913000000.0
-    ],
-    [
      61988500000.0,
      53300900000.0,
      75529400000.0,
@@ -1000,12 +994,6 @@
      338151700000.0,
      353954200000.0,
      343887100000.0
-    ],
-    [
-     355409000000.0,
-     338151700000.0,
-     353954200000.0,
-     343887100000.0
     ]
    ],
    "index": [
@@ -1017,7 +1005,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1051,7 +1038,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1113,12 +1099,6 @@
      212462900000.0
     ],
     [
-     74277000000.0,
-     63564300000.0,
-     84059400000.0,
-     66913000000.0
-    ],
-    [
      61988500000.0,
      53300900000.0,
      75529400000.0,
@@ -1321,12 +1301,6 @@
      338151700000.0,
      353954200000.0,
      343887100000.0
-    ],
-    [
-     355409000000.0,
-     338151700000.0,
-     353954200000.0,
-     343887100000.0
     ]
    ],
    "index": [
@@ -1338,7 +1312,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1372,12 +1345,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:13:00Z",
+ "fetched_at": "2026-12-10T02:04:10Z",
  "key": "statements|yahoo|ASIANPAINT|annual|v1",
  "version": "v1"
 }

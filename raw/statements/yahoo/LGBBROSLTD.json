@@ -688,12 +688,6 @@
      11667904000.0
     ],
     [
-     5548110000.0,
-     4930993000.0,
-     4507448000.0,
-     4263785000.0
-    ],
-    [
      4395403000.0,
      4015709000.0,
      3727906000.0,
@@ -920,12 +914,6 @@
      24193739000.0,
      21949962000.0,
      20347744000.0
-    ],
-    [
-     28808833000.0,
-     24193739000.0,
-     21949962000.0,
-     20347744000.0
     ]
    ],
    "index": [
@@ -937,7 +925,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -975,7 +962,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1037,12 +1023,6 @@
      11667904000.0
     ],
     [
-     5548110000.0,
-     4930993000.0,
-     4507448000.0,
-     4263785000.0
-    ],
-    [
      4395403000.0,
      4015709000.0,
      3727906000.0,
@@ -1269,12 +1249,6 @@
      24193739000.0,
      21949962000.0,
      20347744000.0
-    ],
-    [
-     28808833000.0,
-     24193739000.0,
-     21949962000.0,
-     20347744000.0
     ]
    ],
    "index": [
@@ -1286,7 +1260,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1324,12 +1297,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:40:44Z",
+ "fetched_at": "2026-12-10T03:32:00Z",
  "key": "statements|yahoo|LGBBROSLTD|annual|v1",
  "version": "v1"
 }

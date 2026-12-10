@@ -768,12 +768,6 @@
      14237550000.0
     ],
     [
-     6586000000.0,
-     3079000000.0,
-     6467100000.0,
-     2138400000.0
-    ],
-    [
      3114000000.0,
      1417000000.0,
      5055430000.0,
@@ -1006,12 +1000,6 @@
      33244000000.0,
      25221940000.0,
      22861650000.0
-    ],
-    [
-     97677000000.0,
-     33244000000.0,
-     25221940000.0,
-     22861650000.0
     ]
    ],
    "index": [
@@ -1023,7 +1011,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1062,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1124,12 +1110,6 @@
      14237550000.0
     ],
     [
-     6586000000.0,
-     3079000000.0,
-     6467100000.0,
-     2138400000.0
-    ],
-    [
      3114000000.0,
      1417000000.0,
      5055430000.0,
@@ -1362,12 +1342,6 @@
      33244000000.0,
      25221940000.0,
      22861650000.0
-    ],
-    [
-     97677000000.0,
-     33244000000.0,
-     25221940000.0,
-     22861650000.0
     ]
    ],
    "index": [
@@ -1379,7 +1353,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1418,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:48:20Z",
+ "fetched_at": "2026-12-10T04:39:36Z",
  "key": "statements|yahoo|SUDARSCHEM|annual|v1",
  "version": "v1"
 }

@@ -713,13 +713,6 @@
      null
     ],
     [
-     27728000000.0,
-     18937000000.0,
-     15089000000.0,
-     12865000000.0,
-     null
-    ],
-    [
      20909000000.0,
      14254000000.0,
      11903000000.0,
@@ -991,13 +984,6 @@
      90089000000.0,
      80146000000.0,
      null
-    ],
-    [
-     163906000000.0,
-     120733000000.0,
-     90089000000.0,
-     80146000000.0,
-     null
     ]
    ],
    "index": [
@@ -1009,7 +995,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     27728000000.0,
-     18937000000.0,
-     15089000000.0,
-     12865000000.0,
-     null
-    ],
-    [
      20909000000.0,
      14254000000.0,
      11903000000.0,
@@ -1397,13 +1374,6 @@
      90089000000.0,
      80146000000.0,
      null
-    ],
-    [
-     163906000000.0,
-     120733000000.0,
-     90089000000.0,
-     80146000000.0,
-     null
     ]
    ],
    "index": [
@@ -1415,7 +1385,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:35:12Z",
+ "fetched_at": "2026-12-10T02:26:22Z",
  "key": "statements|yahoo|COFORGE|annual|v1",
  "version": "v1"
 }

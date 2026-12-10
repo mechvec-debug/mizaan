@@ -777,13 +777,6 @@
      null
     ],
     [
-     91810800000.0,
-     85185200000.0,
-     103438600000.0,
-     84913500000.0,
-     null
-    ],
-    [
      60096300000.0,
      57509700000.0,
      75221100000.0,
@@ -1062,13 +1055,6 @@
      419230000000.0,
      663203900000.0,
      null
-    ],
-    [
-     435614000000.0,
-     412827800000.0,
-     419230000000.0,
-     663203900000.0,
-     null
     ]
    ],
    "index": [
@@ -1080,7 +1066,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1120,7 +1105,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1191,13 +1175,6 @@
      null
     ],
     [
-     91810800000.0,
-     85185200000.0,
-     103438600000.0,
-     84913500000.0,
-     null
-    ],
-    [
      60096300000.0,
      57509700000.0,
      75221100000.0,
@@ -1476,13 +1453,6 @@
      419230000000.0,
      663203900000.0,
      null
-    ],
-    [
-     435614000000.0,
-     412827800000.0,
-     419230000000.0,
-     663203900000.0,
-     null
     ]
    ],
    "index": [
@@ -1494,7 +1464,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1534,12 +1503,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:26:18Z",
+ "fetched_at": "2026-12-10T03:17:34Z",
  "key": "statements|yahoo|JINDALSTEL|annual|v1",
  "version": "v1"
 }

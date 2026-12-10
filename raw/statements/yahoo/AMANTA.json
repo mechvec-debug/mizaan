@@ -640,12 +640,6 @@
      1055112000.0
     ],
     [
-     598772000.0,
-     600715000.0,
-     575160000.0,
-     554215000.0
-    ],
-    [
      411472000.0,
      416726000.0,
      377863000.0,
@@ -866,12 +860,6 @@
      2720422000.0,
      2784438000.0,
      2575285000.0
-    ],
-    [
-     2841939000.0,
-     2720422000.0,
-     2784438000.0,
-     2575285000.0
     ]
    ],
    "index": [
@@ -883,7 +871,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -920,7 +907,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -982,12 +968,6 @@
      1055112000.0
     ],
     [
-     598772000.0,
-     600715000.0,
-     575160000.0,
-     554215000.0
-    ],
-    [
      411472000.0,
      416726000.0,
      377863000.0,
@@ -1208,12 +1188,6 @@
      2720422000.0,
      2784438000.0,
      2575285000.0
-    ],
-    [
-     2841939000.0,
-     2720422000.0,
-     2784438000.0,
-     2575285000.0
     ]
    ],
    "index": [
@@ -1225,7 +1199,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1262,12 +1235,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:06:06Z",
+ "fetched_at": "2026-12-10T01:57:16Z",
  "key": "statements|yahoo|AMANTA|annual|v1",
  "version": "v1"
 }

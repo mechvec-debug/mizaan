@@ -568,12 +568,6 @@
      2044790000.0
     ],
     [
-     1304330000.0,
-     796510000.0,
-     -2000000.0,
-     -450230000.0
-    ],
-    [
      554620000.0,
      174530000.0,
      -584200000.0,
@@ -800,12 +794,6 @@
      5982590000.0,
      5251000000.0,
      2553720000.0
-    ],
-    [
-     7345990000.0,
-     5982590000.0,
-     5251000000.0,
-     2553720000.0
     ]
    ],
    "index": [
@@ -817,7 +805,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -855,7 +842,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -917,12 +903,6 @@
      2044790000.0
     ],
     [
-     1304330000.0,
-     796510000.0,
-     -2000000.0,
-     -450230000.0
-    ],
-    [
      554620000.0,
      174530000.0,
      -584200000.0,
@@ -1149,12 +1129,6 @@
      5982590000.0,
      5251000000.0,
      2553720000.0
-    ],
-    [
-     7345990000.0,
-     5982590000.0,
-     5251000000.0,
-     2553720000.0
     ]
    ],
    "index": [
@@ -1166,7 +1140,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1204,12 +1177,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:29:28Z",
+ "fetched_at": "2026-12-10T02:20:38Z",
  "key": "statements|yahoo|CAPILLARY|annual|v1",
  "version": "v1"
 }

@@ -589,11 +589,6 @@
      2770420000000.0
     ],
     [
-     74820000000.0,
-     284230000000.0,
-     632930000000.0
-    ],
-    [
      55370000000.0,
      51670000000.0,
      360230000000.0
@@ -767,11 +762,6 @@
      833900000000.0,
      577880000000.0,
      4312120000000.0
-    ],
-    [
-     833900000000.0,
-     577880000000.0,
-     4312120000000.0
     ]
    ],
    "index": [
@@ -783,7 +773,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -818,7 +807,6 @@
     "Selling And Marketing Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -871,11 +859,6 @@
      2770420000000.0
     ],
     [
-     74820000000.0,
-     284230000000.0,
-     632930000000.0
-    ],
-    [
      55370000000.0,
      51670000000.0,
      360230000000.0
@@ -1049,11 +1032,6 @@
      833900000000.0,
      577880000000.0,
      4312120000000.0
-    ],
-    [
-     833900000000.0,
-     577880000000.0,
-     4312120000000.0
     ]
    ],
    "index": [
@@ -1065,7 +1043,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1100,12 +1077,11 @@
     "Selling And Marketing Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:59:42Z",
+ "fetched_at": "2026-12-10T04:50:58Z",
  "key": "statements|yahoo|TMCV|annual|v1",
  "version": "v1"
 }

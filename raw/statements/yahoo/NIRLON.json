@@ -609,13 +609,6 @@
      null
     ],
     [
-     5348221000.0,
-     5112262000.0,
-     4808859000.0,
-     4354130000.0,
-     null
-    ],
-    [
      4792460000.0,
      4548946000.0,
      4244695000.0,
@@ -845,13 +838,6 @@
      5974426000.0,
      5674161000.0,
      null
-    ],
-    [
-     6639265000.0,
-     6320157000.0,
-     5974426000.0,
-     5674161000.0,
-     null
     ]
    ],
    "index": [
@@ -863,7 +849,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -896,7 +881,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -967,13 +951,6 @@
      null
     ],
     [
-     5348221000.0,
-     5112262000.0,
-     4808859000.0,
-     4354130000.0,
-     null
-    ],
-    [
      4792460000.0,
      4548946000.0,
      4244695000.0,
@@ -1203,13 +1180,6 @@
      5974426000.0,
      5674161000.0,
      null
-    ],
-    [
-     6639265000.0,
-     6320157000.0,
-     5974426000.0,
-     5674161000.0,
-     null
     ]
    ],
    "index": [
@@ -1221,7 +1191,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1254,12 +1223,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:00:44Z",
+ "fetched_at": "2026-12-10T03:52:00Z",
  "key": "statements|yahoo|NIRLON|annual|v1",
  "version": "v1"
 }

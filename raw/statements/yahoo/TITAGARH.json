@@ -785,13 +785,6 @@
      null
     ],
     [
-     2945500000.0,
-     2310100000.0,
-     4711400000.0,
-     2772851000.0,
-     null
-    ],
-    [
      2434800000.0,
      2014300000.0,
      4440400000.0,
@@ -1070,13 +1063,6 @@
      38053100000.0,
      27553145000.0,
      null
-    ],
-    [
-     31608500000.0,
-     38050800000.0,
-     38053100000.0,
-     27553145000.0,
-     null
     ]
    ],
    "index": [
@@ -1088,7 +1074,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1128,7 +1113,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1199,13 +1183,6 @@
      null
     ],
     [
-     2945500000.0,
-     2310100000.0,
-     4711400000.0,
-     2772851000.0,
-     null
-    ],
-    [
      2434800000.0,
      2014300000.0,
      4440400000.0,
@@ -1484,13 +1461,6 @@
      38053100000.0,
      27553145000.0,
      null
-    ],
-    [
-     31608500000.0,
-     38050800000.0,
-     38053100000.0,
-     27553145000.0,
-     null
     ]
    ],
    "index": [
@@ -1502,7 +1472,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1542,12 +1511,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:59:35Z",
+ "fetched_at": "2026-12-10T04:50:48Z",
  "key": "statements|yahoo|TITAGARH|annual|v1",
  "version": "v1"
 }

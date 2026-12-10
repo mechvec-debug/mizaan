@@ -785,13 +785,6 @@
      null
     ],
     [
-     41604171000.0,
-     30530733000.0,
-     23885806000.0,
-     19951864000.0,
-     null
-    ],
-    [
      39997818000.0,
      27633648000.0,
      20219467000.0,
@@ -1070,13 +1063,6 @@
      89569928000.0,
      73537019000.0,
      null
-    ],
-    [
-     69528284000.0,
-     89738888000.0,
-     89569928000.0,
-     73537019000.0,
-     null
     ]
    ],
    "index": [
@@ -1088,7 +1074,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1128,7 +1113,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1199,13 +1183,6 @@
      null
     ],
     [
-     41604171000.0,
-     30530733000.0,
-     23885806000.0,
-     19951864000.0,
-     null
-    ],
-    [
      39997818000.0,
      27633648000.0,
      20219467000.0,
@@ -1484,13 +1461,6 @@
      89569928000.0,
      73537019000.0,
      null
-    ],
-    [
-     69528284000.0,
-     89738888000.0,
-     89569928000.0,
-     73537019000.0,
-     null
     ]
    ],
    "index": [
@@ -1502,7 +1472,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1542,12 +1511,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:12:30Z",
+ "fetched_at": "2026-12-10T02:03:40Z",
  "key": "statements|yahoo|ASHOKA|annual|v1",
  "version": "v1"
 }

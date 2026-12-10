@@ -745,13 +745,6 @@
      null
     ],
     [
-     17232000000.0,
-     25436000000.0,
-     18723000000.0,
-     10352000000.0,
-     null
-    ],
-    [
      15166000000.0,
      23084000000.0,
      16855000000.0,
@@ -1020,13 +1013,6 @@
     [
      40445000000.0,
      44116000000.0,
-     39788000000.0,
-     26969000000.0,
-     null
-    ],
-    [
-     40445000000.0,
-     44116000000.0,
      39988000000.0,
      26969000000.0,
      null
@@ -1041,7 +1027,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     17232000000.0,
-     25436000000.0,
-     18723000000.0,
-     10352000000.0,
-     null
-    ],
-    [
      15166000000.0,
      23084000000.0,
      16855000000.0,
@@ -1426,13 +1403,6 @@
     [
      40445000000.0,
      44116000000.0,
-     39788000000.0,
-     26969000000.0,
-     null
-    ],
-    [
-     40445000000.0,
-     44116000000.0,
      39988000000.0,
      26969000000.0,
      null
@@ -1447,7 +1417,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:56:14Z",
+ "fetched_at": "2026-12-10T03:47:30Z",
  "key": "statements|yahoo|NATCOPHARM|annual|v1",
  "version": "v1"
 }

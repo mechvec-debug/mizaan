@@ -745,13 +745,6 @@
      null
     ],
     [
-     2080900000.0,
-     3221900000.0,
-     1924000000.0,
-     1484400000.0,
-     null
-    ],
-    [
      1895800000.0,
      3084600000.0,
      1845400000.0,
@@ -1016,13 +1009,6 @@
      21631300000.0,
      6461200000.0,
      null
-    ],
-    [
-     25581900000.0,
-     19209900000.0,
-     21631300000.0,
-     6461200000.0,
-     null
     ]
    ],
    "index": [
@@ -1034,7 +1020,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1072,7 +1057,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1143,13 +1127,6 @@
      null
     ],
     [
-     2080900000.0,
-     3221900000.0,
-     1924000000.0,
-     1484400000.0,
-     null
-    ],
-    [
      1895800000.0,
      3084600000.0,
      1845400000.0,
@@ -1414,13 +1391,6 @@
      21631300000.0,
      6461200000.0,
      null
-    ],
-    [
-     25581900000.0,
-     19209900000.0,
-     21631300000.0,
-     6461200000.0,
-     null
     ]
    ],
    "index": [
@@ -1432,7 +1402,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1470,12 +1439,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:29:06Z",
+ "fetched_at": "2026-12-10T04:20:22Z",
  "key": "statements|yahoo|RUSTOMJEE|annual|v1",
  "version": "v1"
 }

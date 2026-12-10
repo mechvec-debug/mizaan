@@ -626,13 +626,6 @@
      null
     ],
     [
-     6703000000.0,
-     7219200000.0,
-     5219400000.0,
-     2276600000.0,
-     null
-    ],
-    [
      6252900000.0,
      6746600000.0,
      4757700000.0,
@@ -869,13 +862,6 @@
      10429100000.0,
      8447600000.0,
      null
-    ],
-    [
-     12138600000.0,
-     11419300000.0,
-     10429100000.0,
-     8447600000.0,
-     null
     ]
    ],
    "index": [
@@ -886,7 +872,6 @@
     "Total Unusual Items Excluding Goodwill",
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -920,7 +905,6 @@
     "Selling And Marketing Expense",
     "General And Administrative Expense",
     "Rent And Landing Fees",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -984,13 +968,6 @@
      null
     ],
     [
-     6703000000.0,
-     7219200000.0,
-     5219400000.0,
-     2276600000.0,
-     null
-    ],
-    [
      6252900000.0,
      6746600000.0,
      4757700000.0,
@@ -1227,13 +1204,6 @@
      10429100000.0,
      8447600000.0,
      null
-    ],
-    [
-     12138600000.0,
-     11419300000.0,
-     10429100000.0,
-     8447600000.0,
-     null
     ]
    ],
    "index": [
@@ -1244,7 +1214,6 @@
     "Total Unusual Items Excluding Goodwill",
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1278,12 +1247,11 @@
     "Selling And Marketing Expense",
     "General And Administrative Expense",
     "Rent And Landing Fees",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:29:52Z",
+ "fetched_at": "2026-12-10T03:21:09Z",
  "key": "statements|yahoo|JUSTDIAL|annual|v1",
  "version": "v1"
 }

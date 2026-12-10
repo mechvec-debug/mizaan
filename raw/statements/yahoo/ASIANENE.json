@@ -689,13 +689,6 @@
      null
     ],
     [
-     957335000.0,
-     756738000.0,
-     477572000.0,
-     -215884000.0,
-     null
-    ],
-    [
      768700000.0,
      579672000.0,
      307385000.0,
@@ -943,13 +936,6 @@
     [
      7879181000.0,
      4640275000.0,
-     3045598000.0,
-     1089525000.0,
-     null
-    ],
-    [
-     7879181000.0,
-     4640275000.0,
      3050648000.0,
      1089525000.0,
      null
@@ -964,7 +950,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     957335000.0,
-     756738000.0,
-     477572000.0,
-     -215884000.0,
-     null
-    ],
-    [
      768700000.0,
      579672000.0,
      307385000.0,
@@ -1325,13 +1302,6 @@
     [
      7879181000.0,
      4640275000.0,
-     3045598000.0,
-     1089525000.0,
-     null
-    ],
-    [
-     7879181000.0,
-     4640275000.0,
      3050648000.0,
      1089525000.0,
      null
@@ -1346,7 +1316,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:12:50Z",
+ "fetched_at": "2026-12-10T02:04:00Z",
  "key": "statements|yahoo|ASIANENE|annual|v1",
  "version": "v1"
 }

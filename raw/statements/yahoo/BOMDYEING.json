@@ -728,12 +728,6 @@
      22837700000.0
     ],
     [
-     713300000.0,
-     6439300000.0,
-     39336000000.0,
-     -648300000.0
-    ],
-    [
      379200000.0,
      6110500000.0,
      39022600000.0,
@@ -966,12 +960,6 @@
      15805600000.0,
      16675700000.0,
      26520500000.0
-    ],
-    [
-     14482900000.0,
-     15805600000.0,
-     16675700000.0,
-     26520500000.0
     ]
    ],
    "index": [
@@ -983,7 +971,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1022,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1084,12 +1070,6 @@
      22837700000.0
     ],
     [
-     713300000.0,
-     6439300000.0,
-     39336000000.0,
-     -648300000.0
-    ],
-    [
      379200000.0,
      6110500000.0,
      39022600000.0,
@@ -1322,12 +1302,6 @@
      15805600000.0,
      16675700000.0,
      26520500000.0
-    ],
-    [
-     14482900000.0,
-     15805600000.0,
-     16675700000.0,
-     26520500000.0
     ]
    ],
    "index": [
@@ -1339,7 +1313,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1378,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:26:38Z",
+ "fetched_at": "2026-12-10T02:17:48Z",
  "key": "statements|yahoo|BOMDYEING|annual|v1",
  "version": "v1"
 }

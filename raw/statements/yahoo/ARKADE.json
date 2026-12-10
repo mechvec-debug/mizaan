@@ -697,13 +697,6 @@
      null
     ],
     [
-     183135000.0,
-     2170395000.0,
-     1666416000.0,
-     678840000.0,
-     null
-    ],
-    [
      80926000.0,
      2121327000.0,
      1655031000.0,
@@ -968,13 +961,6 @@
      6344436000.0,
      2191570000.0,
      null
-    ],
-    [
-     8109888000.0,
-     6687666000.0,
-     6344436000.0,
-     2191570000.0,
-     null
     ]
    ],
    "index": [
@@ -986,7 +972,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     183135000.0,
-     2170395000.0,
-     1666416000.0,
-     678840000.0,
-     null
-    ],
-    [
      80926000.0,
      2121327000.0,
      1655031000.0,
@@ -1366,13 +1343,6 @@
      6344436000.0,
      2191570000.0,
      null
-    ],
-    [
-     8109888000.0,
-     6687666000.0,
-     6344436000.0,
-     2191570000.0,
-     null
     ]
    ],
    "index": [
@@ -1384,7 +1354,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:10:50Z",
+ "fetched_at": "2026-12-10T02:02:00Z",
  "key": "statements|yahoo|ARKADE|annual|v1",
  "version": "v1"
 }

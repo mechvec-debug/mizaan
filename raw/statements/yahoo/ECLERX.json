@@ -713,13 +713,6 @@
      null
     ],
     [
-     11526250000.0,
-     8946140000.0,
-     8610920000.0,
-     7881660000.0,
-     null
-    ],
-    [
      9772600000.0,
      7534210000.0,
      7128200000.0,
@@ -991,13 +984,6 @@
      29255430000.0,
      26487060000.0,
      null
-    ],
-    [
-     41170260000.0,
-     33658650000.0,
-     29255430000.0,
-     26487060000.0,
-     null
     ]
    ],
    "index": [
@@ -1009,7 +995,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     11526250000.0,
-     8946140000.0,
-     8610920000.0,
-     7881660000.0,
-     null
-    ],
-    [
      9772600000.0,
      7534210000.0,
      7128200000.0,
@@ -1397,13 +1374,6 @@
      29255430000.0,
      26487060000.0,
      null
-    ],
-    [
-     41170260000.0,
-     33658650000.0,
-     29255430000.0,
-     26487060000.0,
-     null
     ]
    ],
    "index": [
@@ -1415,7 +1385,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:44:54Z",
+ "fetched_at": "2026-12-10T02:36:04Z",
  "key": "statements|yahoo|ECLERX|annual|v1",
  "version": "v1"
 }

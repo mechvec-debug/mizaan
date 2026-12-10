@@ -568,12 +568,6 @@
      1521630000.0
     ],
     [
-     3485870000.0,
-     2452240000.0,
-     1882710000.0,
-     1150730000.0
-    ],
-    [
      1739780000.0,
      1199260000.0,
      973090000.0,
@@ -800,12 +794,6 @@
      4584560000.0,
      3600360000.0,
      2483400000.0
-    ],
-    [
-     7167250000.0,
-     4584560000.0,
-     3600360000.0,
-     2483400000.0
     ]
    ],
    "index": [
@@ -817,7 +805,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -855,7 +842,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -917,12 +903,6 @@
      1521630000.0
     ],
     [
-     3485870000.0,
-     2452240000.0,
-     1882710000.0,
-     1150730000.0
-    ],
-    [
      1739780000.0,
      1199260000.0,
      973090000.0,
@@ -1149,12 +1129,6 @@
      4584560000.0,
      3600360000.0,
      2483400000.0
-    ],
-    [
-     7167250000.0,
-     4584560000.0,
-     3600360000.0,
-     2483400000.0
     ]
    ],
    "index": [
@@ -1166,7 +1140,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1204,12 +1177,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:20:26Z",
+ "fetched_at": "2026-12-10T05:11:42Z",
  "key": "statements|yahoo|LEAPIND|annual|v1",
  "version": "v1"
 }

@@ -769,13 +769,6 @@
      null
     ],
     [
-     2984940000.0,
-     3426490000.0,
-     2143750000.0,
-     1411090000.0,
-     null
-    ],
-    [
      2175110000.0,
      2730930000.0,
      1535560000.0,
@@ -1054,13 +1047,6 @@
      37918200000.0,
      32390600000.0,
      null
-    ],
-    [
-     45231390000.0,
-     41322820000.0,
-     37918200000.0,
-     32390600000.0,
-     null
     ]
    ],
    "index": [
@@ -1072,7 +1058,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1112,7 +1097,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1183,13 +1167,6 @@
      null
     ],
     [
-     2984940000.0,
-     3426490000.0,
-     2143750000.0,
-     1411090000.0,
-     null
-    ],
-    [
      2175110000.0,
      2730930000.0,
      1535560000.0,
@@ -1468,13 +1445,6 @@
      37918200000.0,
      32390600000.0,
      null
-    ],
-    [
-     45231390000.0,
-     41322820000.0,
-     37918200000.0,
-     32390600000.0,
-     null
     ]
    ],
    "index": [
@@ -1486,7 +1456,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1526,12 +1495,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:09:08Z",
+ "fetched_at": "2026-12-10T03:00:18Z",
  "key": "statements|yahoo|HERITGFOOD|annual|v1",
  "version": "v1"
 }

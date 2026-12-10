@@ -640,12 +640,6 @@
      16129700000.0
     ],
     [
-     5265900000.0,
-     4243700000.0,
-     2334200000.0,
-     2835400000.0
-    ],
-    [
      2295400000.0,
      1798400000.0,
      112900000.0,
@@ -872,12 +866,6 @@
      32473700000.0,
      27808400000.0,
      24577900000.0
-    ],
-    [
-     37843400000.0,
-     32473700000.0,
-     27808400000.0,
-     24577900000.0
     ]
    ],
    "index": [
@@ -889,7 +877,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -927,7 +914,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -989,12 +975,6 @@
      16129700000.0
     ],
     [
-     5265900000.0,
-     4243700000.0,
-     2334200000.0,
-     2835400000.0
-    ],
-    [
      2295400000.0,
      1798400000.0,
      112900000.0,
@@ -1221,12 +1201,6 @@
      32473700000.0,
      27808400000.0,
      24577900000.0
-    ],
-    [
-     37843400000.0,
-     32473700000.0,
-     27808400000.0,
-     24577900000.0
     ]
    ],
    "index": [
@@ -1238,7 +1212,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1276,12 +1249,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:09:54Z",
+ "fetched_at": "2026-12-10T05:01:16Z",
  "key": "statements|yahoo|VMART|annual|v1",
  "version": "v1"
 }

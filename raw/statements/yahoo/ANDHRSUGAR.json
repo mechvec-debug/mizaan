@@ -769,13 +769,6 @@
      null
     ],
     [
-     2085515000.0,
-     1259220000.0,
-     1450230000.0,
-     3157128000.0,
-     null
-    ],
-    [
      1253995000.0,
      451766000.0,
      693721000.0,
@@ -1054,13 +1047,6 @@
      18909309000.0,
      23563797000.0,
      null
-    ],
-    [
-     24595935000.0,
-     20143177000.0,
-     18909309000.0,
-     23563797000.0,
-     null
     ]
    ],
    "index": [
@@ -1072,7 +1058,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1112,7 +1097,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1183,13 +1167,6 @@
      null
     ],
     [
-     2085515000.0,
-     1259220000.0,
-     1450230000.0,
-     3157128000.0,
-     null
-    ],
-    [
      1253995000.0,
      451766000.0,
      693721000.0,
@@ -1468,13 +1445,6 @@
      18909309000.0,
      23563797000.0,
      null
-    ],
-    [
-     24595935000.0,
-     20143177000.0,
-     18909309000.0,
-     23563797000.0,
-     null
     ]
    ],
    "index": [
@@ -1486,7 +1456,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1526,12 +1495,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:07:26Z",
+ "fetched_at": "2026-12-10T01:58:36Z",
  "key": "statements|yahoo|ANDHRSUGAR|annual|v1",
  "version": "v1"
 }

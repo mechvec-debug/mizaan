@@ -817,13 +817,6 @@
      null
     ],
     [
-     61928300000.0,
-     47980000000.0,
-     36730200000.0,
-     26145400000.0,
-     null
-    ],
-    [
      43561700000.0,
      28875700000.0,
      22071000000.0,
@@ -1067,13 +1060,6 @@
      75481200000.0,
      58318100000.0,
      null
-    ],
-    [
-     133445800000.0,
-     89743500000.0,
-     75481200000.0,
-     58318100000.0,
-     null
     ]
    ],
    "index": [
@@ -1085,7 +1071,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1120,7 +1105,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1191,13 +1175,6 @@
      null
     ],
     [
-     61928300000.0,
-     47980000000.0,
-     36730200000.0,
-     26145400000.0,
-     null
-    ],
-    [
      43561700000.0,
      28875700000.0,
      22071000000.0,
@@ -1441,13 +1418,6 @@
      75481200000.0,
      58318100000.0,
      null
-    ],
-    [
-     133445800000.0,
-     89743500000.0,
-     75481200000.0,
-     58318100000.0,
-     null
     ]
    ],
    "index": [
@@ -1459,7 +1429,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1494,12 +1463,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:00:06Z",
+ "fetched_at": "2026-12-10T02:51:16Z",
  "key": "statements|yahoo|GMRAIRPORT|annual|v1",
  "version": "v1"
 }

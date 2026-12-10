@@ -689,13 +689,6 @@
      null
     ],
     [
-     405375000.0,
-     368940000.0,
-     458233000.0,
-     389091000.0,
-     null
-    ],
-    [
      363599000.0,
      330084000.0,
      423338000.0,
@@ -950,13 +943,6 @@
     [
      2101989000.0,
      1919805000.0,
-     2254295000.0,
-     1895900000.0,
-     null
-    ],
-    [
-     2101989000.0,
-     1919805000.0,
      2237649000.0,
      1895900000.0,
      null
@@ -971,7 +957,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +993,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,13 +1063,6 @@
      null
     ],
     [
-     405375000.0,
-     368940000.0,
-     458233000.0,
-     389091000.0,
-     null
-    ],
-    [
      363599000.0,
      330084000.0,
      423338000.0,
@@ -1340,13 +1317,6 @@
     [
      2101989000.0,
      1919805000.0,
-     2254295000.0,
-     1895900000.0,
-     null
-    ],
-    [
-     2101989000.0,
-     1919805000.0,
      2237649000.0,
      1895900000.0,
      null
@@ -1361,7 +1331,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1398,12 +1367,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:48:52Z",
+ "fetched_at": "2026-12-10T03:40:08Z",
  "key": "statements|yahoo|MAZDA|annual|v1",
  "version": "v1"
 }

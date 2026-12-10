@@ -753,13 +753,6 @@
      null
     ],
     [
-     25170000000.0,
-     23290000000.0,
-     21430000000.0,
-     19300000000.0,
-     null
-    ],
-    [
      23150000000.0,
      21510000000.0,
      19850000000.0,
@@ -1031,13 +1024,6 @@
      95730000000.0,
      96890000000.0,
      null
-    ],
-    [
-     135480000000.0,
-     107330000000.0,
-     95730000000.0,
-     96890000000.0,
-     null
     ]
    ],
    "index": [
@@ -1049,7 +1035,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     25170000000.0,
-     23290000000.0,
-     21430000000.0,
-     19300000000.0,
-     null
-    ],
-    [
      23150000000.0,
      21510000000.0,
      19850000000.0,
@@ -1437,13 +1414,6 @@
      95730000000.0,
      96890000000.0,
      null
-    ],
-    [
-     135480000000.0,
-     107330000000.0,
-     95730000000.0,
-     96890000000.0,
-     null
     ]
    ],
    "index": [
@@ -1455,7 +1425,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1494,12 +1463,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:47:22Z",
+ "fetched_at": "2026-12-10T03:38:38Z",
  "key": "statements|yahoo|MARICO|annual|v1",
  "version": "v1"
 }

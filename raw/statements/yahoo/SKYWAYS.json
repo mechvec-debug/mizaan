@@ -656,12 +656,6 @@
      13867093000.0
     ],
     [
-     1501342000.0,
-     1091355000.0,
-     756709000.0,
-     706913000.0
-    ],
-    [
      1334726000.0,
      954372000.0,
      667854000.0,
@@ -870,12 +864,6 @@
      22478249000.0,
      12891101000.0,
      14841231000.0
-    ],
-    [
-     28128989000.0,
-     22478249000.0,
-     12891101000.0,
-     14841231000.0
     ]
    ],
    "index": [
@@ -887,7 +875,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -922,7 +909,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -984,12 +970,6 @@
      13867093000.0
     ],
     [
-     1501342000.0,
-     1091355000.0,
-     756709000.0,
-     706913000.0
-    ],
-    [
      1334726000.0,
      954372000.0,
      667854000.0,
@@ -1198,12 +1178,6 @@
      22478249000.0,
      12891101000.0,
      14841231000.0
-    ],
-    [
-     28128989000.0,
-     22478249000.0,
-     12891101000.0,
-     14841231000.0
     ]
    ],
    "index": [
@@ -1215,7 +1189,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1250,12 +1223,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:21:50Z",
+ "fetched_at": "2026-12-10T05:13:06Z",
  "key": "statements|yahoo|SKYWAYS|annual|v1",
  "version": "v1"
 }

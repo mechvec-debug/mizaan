@@ -704,12 +704,6 @@
      3139289000.0
     ],
     [
-     420704000.0,
-     306897000.0,
-     243516000.0,
-     528487000.0
-    ],
-    [
      197927000.0,
      81683000.0,
      29325000.0,
@@ -930,12 +924,6 @@
      6666063000.0,
      6694796000.0,
      6996393000.0
-    ],
-    [
-     6870182000.0,
-     6666063000.0,
-     6694796000.0,
-     6996393000.0
     ]
    ],
    "index": [
@@ -947,7 +935,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +971,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1046,12 +1032,6 @@
      3139289000.0
     ],
     [
-     420704000.0,
-     306897000.0,
-     243516000.0,
-     528487000.0
-    ],
-    [
      197927000.0,
      81683000.0,
      29325000.0,
@@ -1272,12 +1252,6 @@
      6666063000.0,
      6694796000.0,
      6996393000.0
-    ],
-    [
-     6870182000.0,
-     6666063000.0,
-     6694796000.0,
-     6996393000.0
     ]
    ],
    "index": [
@@ -1289,7 +1263,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1326,12 +1299,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:06:24Z",
+ "fetched_at": "2026-12-10T03:57:40Z",
  "key": "statements|yahoo|ORIENTBELL|annual|v1",
  "version": "v1"
 }

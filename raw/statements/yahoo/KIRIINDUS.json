@@ -753,13 +753,6 @@
      null
     ],
     [
-     60193375000.0,
-     4328456000.0,
-     2335710000.0,
-     1768531000.0,
-     null
-    ],
-    [
      59723934000.0,
      3883168000.0,
      1879774000.0,
@@ -1024,13 +1017,6 @@
      6943367000.0,
      9161503000.0,
      null
-    ],
-    [
-     8217899000.0,
-     7289878000.0,
-     6943367000.0,
-     9161503000.0,
-     null
     ]
    ],
    "index": [
@@ -1042,7 +1028,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     60193375000.0,
-     4328456000.0,
-     2335710000.0,
-     1768531000.0,
-     null
-    ],
-    [
      59723934000.0,
      3883168000.0,
      1879774000.0,
@@ -1422,13 +1399,6 @@
      6943367000.0,
      9161503000.0,
      null
-    ],
-    [
-     8217899000.0,
-     7289878000.0,
-     6943367000.0,
-     9161503000.0,
-     null
     ]
    ],
    "index": [
@@ -1440,7 +1410,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1478,12 +1447,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:33:42Z",
+ "fetched_at": "2026-12-10T03:24:58Z",
  "key": "statements|yahoo|KIRIINDUS|annual|v1",
  "version": "v1"
 }

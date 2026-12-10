@@ -961,13 +961,6 @@
      null
     ],
     [
-     294590000000.0,
-     263440000000.0,
-     395420000000.0,
-     367190000000.0,
-     null
-    ],
-    [
      196520000000.0,
      152050000000.0,
      287980000000.0,
@@ -1281,13 +1274,6 @@
      1417930000000.0,
      1454040000000.0,
      null
-    ],
-    [
-     766720000000.0,
-     616050000000.0,
-     1417930000000.0,
-     1454040000000.0,
-     null
     ]
    ],
    "index": [
@@ -1299,7 +1285,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1344,7 +1329,6 @@
     "Salaries And Wages",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1415,13 +1399,6 @@
      null
     ],
     [
-     294590000000.0,
-     263440000000.0,
-     395420000000.0,
-     367190000000.0,
-     null
-    ],
-    [
      196520000000.0,
      152050000000.0,
      287980000000.0,
@@ -1735,13 +1712,6 @@
      1417930000000.0,
      1454040000000.0,
      null
-    ],
-    [
-     766720000000.0,
-     616050000000.0,
-     1417930000000.0,
-     1454040000000.0,
-     null
     ]
    ],
    "index": [
@@ -1753,7 +1723,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1798,12 +1767,11 @@
     "Salaries And Wages",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:06:10Z",
+ "fetched_at": "2026-12-10T04:57:32Z",
  "key": "statements|yahoo|VEDL|annual|v1",
  "version": "v1"
 }

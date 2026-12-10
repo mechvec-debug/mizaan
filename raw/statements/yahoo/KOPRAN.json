@@ -705,13 +705,6 @@
      null
     ],
     [
-     606774000.0,
-     752588000.0,
-     868184000.0,
-     532830000.0,
-     null
-    ],
-    [
      432047000.0,
      596644000.0,
      739312000.0,
@@ -966,13 +959,6 @@
     [
      6756879000.0,
      6239928000.0,
-     6145918000.0,
-     5481790000.0,
-     null
-    ],
-    [
-     6756879000.0,
-     6239928000.0,
      6100888000.0,
      5481790000.0,
      null
@@ -987,7 +973,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     606774000.0,
-     752588000.0,
-     868184000.0,
-     532830000.0,
-     null
-    ],
-    [
      432047000.0,
      596644000.0,
      739312000.0,
@@ -1356,13 +1333,6 @@
     [
      6756879000.0,
      6239928000.0,
-     6145918000.0,
-     5481790000.0,
-     null
-    ],
-    [
-     6756879000.0,
-     6239928000.0,
      6100888000.0,
      5481790000.0,
      null
@@ -1377,7 +1347,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:35:40Z",
+ "fetched_at": "2026-12-10T03:26:56Z",
  "key": "statements|yahoo|KOPRAN|annual|v1",
  "version": "v1"
 }

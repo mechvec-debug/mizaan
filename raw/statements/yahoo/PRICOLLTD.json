@@ -721,13 +721,6 @@
      null
     ],
     [
-     4808600000.0,
-     3294900000.0,
-     2860902000.0,
-     2424049000.0,
-     null
-    ],
-    [
      3609000000.0,
      2397400000.0,
      2040296000.0,
@@ -978,13 +971,6 @@
      22081689000.0,
      19028312000.0,
      null
-    ],
-    [
-     39638500000.0,
-     26209100000.0,
-     22081689000.0,
-     19028312000.0,
-     null
     ]
    ],
    "index": [
@@ -996,7 +982,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     4808600000.0,
-     3294900000.0,
-     2860902000.0,
-     2424049000.0,
-     null
-    ],
-    [
      3609000000.0,
      2397400000.0,
      2040296000.0,
@@ -1360,13 +1337,6 @@
      22081689000.0,
      19028312000.0,
      null
-    ],
-    [
-     39638500000.0,
-     26209100000.0,
-     22081689000.0,
-     19028312000.0,
-     null
     ]
    ],
    "index": [
@@ -1378,7 +1348,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:16:32Z",
+ "fetched_at": "2026-12-10T04:07:48Z",
  "key": "statements|yahoo|PRICOLLTD|annual|v1",
  "version": "v1"
 }

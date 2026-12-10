@@ -665,13 +665,6 @@
      null
     ],
     [
-     944975000.0,
-     802864000.0,
-     765116000.0,
-     661222000.0,
-     null
-    ],
-    [
      910702000.0,
      769350000.0,
      734359000.0,
@@ -915,13 +908,6 @@
      1664256000.0,
      1627203000.0,
      null
-    ],
-    [
-     1878803000.0,
-     1686247000.0,
-     1664256000.0,
-     1627203000.0,
-     null
     ]
    ],
    "index": [
@@ -933,7 +919,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -968,7 +953,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1039,13 +1023,6 @@
      null
     ],
     [
-     944975000.0,
-     802864000.0,
-     765116000.0,
-     661222000.0,
-     null
-    ],
-    [
      910702000.0,
      769350000.0,
      734359000.0,
@@ -1289,13 +1266,6 @@
      1664256000.0,
      1627203000.0,
      null
-    ],
-    [
-     1878803000.0,
-     1686247000.0,
-     1664256000.0,
-     1627203000.0,
-     null
     ]
    ],
    "index": [
@@ -1307,7 +1277,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1342,12 +1311,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:55:46Z",
+ "fetched_at": "2026-12-10T02:46:56Z",
  "key": "statements|yahoo|GANDHITUBE|annual|v1",
  "version": "v1"
 }

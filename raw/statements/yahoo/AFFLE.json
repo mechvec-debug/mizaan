@@ -705,13 +705,6 @@
      null
     ],
     [
-     6862370000.0,
-     5736720000.0,
-     4124510000.0,
-     3370930000.0,
-     null
-    ],
-    [
      5618610000.0,
      4769740000.0,
      3409250000.0,
@@ -990,13 +983,6 @@
      18420780000.0,
      14334440000.0,
      null
-    ],
-    [
-     27086100000.0,
-     22654990000.0,
-     18420780000.0,
-     14334440000.0,
-     null
     ]
    ],
    "index": [
@@ -1008,7 +994,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     6862370000.0,
-     5736720000.0,
-     4124510000.0,
-     3370930000.0,
-     null
-    ],
-    [
      5618610000.0,
      4769740000.0,
      3409250000.0,
@@ -1404,13 +1381,6 @@
      18420780000.0,
      14334440000.0,
      null
-    ],
-    [
-     27086100000.0,
-     22654990000.0,
-     18420780000.0,
-     14334440000.0,
-     null
     ]
    ],
    "index": [
@@ -1422,7 +1392,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:03:26Z",
+ "fetched_at": "2026-12-10T01:54:36Z",
  "key": "statements|yahoo|AFFLE|annual|v1",
  "version": "v1"
 }

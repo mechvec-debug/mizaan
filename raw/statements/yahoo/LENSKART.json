@@ -634,10 +634,6 @@
      21638010000.0
     ],
     [
-     19071680000.0,
-     13278150000.0
-    ],
-    [
      8587840000.0,
      5312460000.0
     ],
@@ -784,10 +780,6 @@
     [
      87898620000.0,
      64926820000.0
-    ],
-    [
-     87898620000.0,
-     64926820000.0
     ]
    ],
    "index": [
@@ -799,7 +791,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -836,7 +827,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -880,10 +870,6 @@
      21638010000.0
     ],
     [
-     19071680000.0,
-     13278150000.0
-    ],
-    [
      8587840000.0,
      5312460000.0
     ],
@@ -1030,10 +1016,6 @@
     [
      87898620000.0,
      64926820000.0
-    ],
-    [
-     87898620000.0,
-     64926820000.0
     ]
    ],
    "index": [
@@ -1045,7 +1027,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1082,12 +1063,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:40:34Z",
+ "fetched_at": "2026-12-10T03:31:50Z",
  "key": "statements|yahoo|LENSKART|annual|v1",
  "version": "v1"
 }

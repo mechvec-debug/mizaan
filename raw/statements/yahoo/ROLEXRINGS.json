@@ -664,12 +664,6 @@
      7119130000.0
     ],
     [
-     2274550000.0,
-     2481750000.0,
-     2424740000.0,
-     2765470000.0
-    ],
-    [
      1903300000.0,
      2077550000.0,
      2098440000.0,
@@ -872,12 +866,6 @@
      10608560000.0,
      11271050000.0,
      10944720000.0
-    ],
-    [
-     10593400000.0,
-     10608560000.0,
-     11271050000.0,
-     10944720000.0
     ]
    ],
    "index": [
@@ -889,7 +877,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -923,7 +910,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -985,12 +971,6 @@
      7119130000.0
     ],
     [
-     2274550000.0,
-     2481750000.0,
-     2424740000.0,
-     2765470000.0
-    ],
-    [
      1903300000.0,
      2077550000.0,
      2098440000.0,
@@ -1193,12 +1173,6 @@
      10608560000.0,
      11271050000.0,
      10944720000.0
-    ],
-    [
-     10593400000.0,
-     10608560000.0,
-     11271050000.0,
-     10944720000.0
     ]
    ],
    "index": [
@@ -1210,7 +1184,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1244,12 +1217,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:26:26Z",
+ "fetched_at": "2026-12-10T04:17:42Z",
  "key": "statements|yahoo|ROLEXRINGS|annual|v1",
  "version": "v1"
 }

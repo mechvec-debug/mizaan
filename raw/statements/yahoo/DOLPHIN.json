@@ -665,13 +665,6 @@
      null
     ],
     [
-     897956000.0,
-     489845000.0,
-     25663000.0,
-     440366000.0,
-     null
-    ],
-    [
      741484000.0,
      487768000.0,
      11909000.0,
@@ -936,13 +929,6 @@
      64674000.0,
      0.0,
      null
-    ],
-    [
-     1164204000.0,
-     740192000.0,
-     64674000.0,
-     0.0,
-     null
     ]
    ],
    "index": [
@@ -954,7 +940,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -992,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,13 +1047,6 @@
      null
     ],
     [
-     897956000.0,
-     489845000.0,
-     25663000.0,
-     440366000.0,
-     null
-    ],
-    [
      741484000.0,
      487768000.0,
      11909000.0,
@@ -1334,13 +1311,6 @@
      64674000.0,
      0.0,
      null
-    ],
-    [
-     1164204000.0,
-     740192000.0,
-     64674000.0,
-     0.0,
-     null
     ]
    ],
    "index": [
@@ -1352,7 +1322,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:43:14Z",
+ "fetched_at": "2026-12-10T02:34:24Z",
  "key": "statements|yahoo|DOLPHIN|annual|v1",
  "version": "v1"
 }

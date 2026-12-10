@@ -681,13 +681,6 @@
      null
     ],
     [
-     3045830000.0,
-     2694120000.0,
-     1852040000.0,
-     1369820000.0,
-     null
-    ],
-    [
      2761740000.0,
      2489680000.0,
      1693930000.0,
@@ -931,13 +924,6 @@
      5574100000.0,
      4510150000.0,
      null
-    ],
-    [
-     8023650000.0,
-     6795640000.0,
-     5574100000.0,
-     4510150000.0,
-     null
     ]
    ],
    "index": [
@@ -949,7 +935,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     3045830000.0,
-     2694120000.0,
-     1852040000.0,
-     1369820000.0,
-     null
-    ],
-    [
      2761740000.0,
      2489680000.0,
      1693930000.0,
@@ -1305,13 +1282,6 @@
      5574100000.0,
      4510150000.0,
      null
-    ],
-    [
-     8023650000.0,
-     6795640000.0,
-     5574100000.0,
-     4510150000.0,
-     null
     ]
    ],
    "index": [
@@ -1323,7 +1293,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1358,12 +1327,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:50:10Z",
+ "fetched_at": "2026-12-10T04:41:26Z",
  "key": "statements|yahoo|SUPRIYA|annual|v1",
  "version": "v1"
 }

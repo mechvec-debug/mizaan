@@ -673,13 +673,6 @@
      null
     ],
     [
-     1724291000.0,
-     1918765000.0,
-     1725954000.0,
-     856665000.0,
-     null
-    ],
-    [
      1359944000.0,
      1628948000.0,
      1391259000.0,
@@ -937,13 +930,6 @@
      16821343000.0,
      14139548000.0,
      null
-    ],
-    [
-     18011307000.0,
-     18037348000.0,
-     16821343000.0,
-     14139548000.0,
-     null
     ]
    ],
    "index": [
@@ -955,7 +941,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -992,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,13 +1047,6 @@
      null
     ],
     [
-     1724291000.0,
-     1918765000.0,
-     1725954000.0,
-     856665000.0,
-     null
-    ],
-    [
      1359944000.0,
      1628948000.0,
      1391259000.0,
@@ -1327,13 +1304,6 @@
      16821343000.0,
      14139548000.0,
      null
-    ],
-    [
-     18011307000.0,
-     18037348000.0,
-     16821343000.0,
-     14139548000.0,
-     null
     ]
    ],
    "index": [
@@ -1345,7 +1315,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:53:40Z",
+ "fetched_at": "2026-12-10T03:44:56Z",
  "key": "statements|yahoo|MOREPENLAB|annual|v1",
  "version": "v1"
 }

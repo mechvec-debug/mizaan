@@ -659,12 +659,6 @@
      73851900000.0
     ],
     [
-     7279900000.0,
-     13146400000.0,
-     5892700000.0,
-     3763500000.0
-    ],
-    [
      6438900000.0,
      12528600000.0,
      5416800000.0,
@@ -879,12 +873,6 @@
      153204500000.0,
      124073600000.0,
      93993700000.0
-    ],
-    [
-     141229900000.0,
-     153204500000.0,
-     124073600000.0,
-     93993700000.0
     ]
    ],
    "index": [
@@ -896,7 +884,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -932,7 +919,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -994,12 +980,6 @@
      73851900000.0
     ],
     [
-     7279900000.0,
-     13146400000.0,
-     5892700000.0,
-     3763500000.0
-    ],
-    [
      6438900000.0,
      12528600000.0,
      5416800000.0,
@@ -1214,12 +1194,6 @@
      153204500000.0,
      124073600000.0,
      93993700000.0
-    ],
-    [
-     141229900000.0,
-     153204500000.0,
-     124073600000.0,
-     93993700000.0
     ]
    ],
    "index": [
@@ -1231,7 +1205,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1267,12 +1240,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:10:18Z",
+ "fetched_at": "2026-12-10T05:01:40Z",
  "key": "statements|yahoo|VOLTAS|annual|v1",
  "version": "v1"
 }

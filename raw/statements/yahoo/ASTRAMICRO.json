@@ -745,13 +745,6 @@
      null
     ],
     [
-     3497006000.0,
-     2855419000.0,
-     2062929000.0,
-     1426705000.0,
-     null
-    ],
-    [
      3059658000.0,
      2504980000.0,
      1813207000.0,
@@ -1009,13 +1002,6 @@
      9088202000.0,
      8138037000.0,
      null
-    ],
-    [
-     11628016000.0,
-     10511792000.0,
-     9088202000.0,
-     8138037000.0,
-     null
     ]
    ],
    "index": [
@@ -1027,7 +1013,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     3497006000.0,
-     2855419000.0,
-     2062929000.0,
-     1426705000.0,
-     null
-    ],
-    [
      3059658000.0,
      2504980000.0,
      1813207000.0,
@@ -1399,13 +1376,6 @@
      9088202000.0,
      8138037000.0,
      null
-    ],
-    [
-     11628016000.0,
-     10511792000.0,
-     9088202000.0,
-     8138037000.0,
-     null
     ]
    ],
    "index": [
@@ -1417,7 +1387,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:14:04Z",
+ "fetched_at": "2026-12-10T02:05:14Z",
  "key": "statements|yahoo|ASTRAMICRO|annual|v1",
  "version": "v1"
 }

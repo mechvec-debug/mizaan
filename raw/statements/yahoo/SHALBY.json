@@ -745,13 +745,6 @@
      null
     ],
     [
-     1659090000.0,
-     1567590000.0,
-     1948330000.0,
-     1581030000.0,
-     null
-    ],
-    [
      959220000.0,
      909990000.0,
      1425890000.0,
@@ -1030,13 +1023,6 @@
      9282210000.0,
      7996300000.0,
      null
-    ],
-    [
-     11351980000.0,
-     10807680000.0,
-     9282210000.0,
-     7996300000.0,
-     null
     ]
    ],
    "index": [
@@ -1048,7 +1034,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     1659090000.0,
-     1567590000.0,
-     1948330000.0,
-     1581030000.0,
-     null
-    ],
-    [
      959220000.0,
      909990000.0,
      1425890000.0,
@@ -1444,13 +1421,6 @@
      9282210000.0,
      7996300000.0,
      null
-    ],
-    [
-     11351980000.0,
-     10807680000.0,
-     9282210000.0,
-     7996300000.0,
-     null
     ]
    ],
    "index": [
@@ -1462,7 +1432,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1502,12 +1471,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:36:10Z",
+ "fetched_at": "2026-12-10T04:27:26Z",
  "key": "statements|yahoo|SHALBY|annual|v1",
  "version": "v1"
 }

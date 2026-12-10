@@ -657,13 +657,6 @@
      null
     ],
     [
-     1864811000.0,
-     907456000.0,
-     1625200000.0,
-     1427160000.0,
-     null
-    ],
-    [
      1472452000.0,
      561888000.0,
      1227810000.0,
@@ -925,13 +918,6 @@
     [
      7679952000.0,
      4978294000.0,
-     7011300000.0,
-     6617704000.0,
-     null
-    ],
-    [
-     7679952000.0,
-     4978294000.0,
      7011260000.0,
      6617704000.0,
      null
@@ -946,7 +932,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     1864811000.0,
-     907456000.0,
-     1625200000.0,
-     1427160000.0,
-     null
-    ],
-    [
      1472452000.0,
      561888000.0,
      1227810000.0,
@@ -1323,13 +1300,6 @@
     [
      7679952000.0,
      4978294000.0,
-     7011300000.0,
-     6617704000.0,
-     null
-    ],
-    [
-     7679952000.0,
-     4978294000.0,
      7011260000.0,
      6617704000.0,
      null
@@ -1344,7 +1314,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:41:36Z",
+ "fetched_at": "2026-12-10T04:32:52Z",
  "key": "statements|yahoo|SKMEGGPROD|annual|v1",
  "version": "v1"
 }

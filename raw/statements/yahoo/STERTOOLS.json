@@ -713,13 +713,6 @@
      null
     ],
     [
-     973558000.0,
-     1212230000.0,
-     1147106000.0,
-     1034342000.0,
-     null
-    ],
-    [
      574671000.0,
      864051000.0,
      816596000.0,
@@ -984,13 +977,6 @@
      9229052000.0,
      7628671000.0,
      null
-    ],
-    [
-     8108463000.0,
-     10236830000.0,
-     9229052000.0,
-     7628671000.0,
-     null
     ]
    ],
    "index": [
@@ -1002,7 +988,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     973558000.0,
-     1212230000.0,
-     1147106000.0,
-     1034342000.0,
-     null
-    ],
-    [
      574671000.0,
      864051000.0,
      816596000.0,
@@ -1382,13 +1359,6 @@
      9229052000.0,
      7628671000.0,
      null
-    ],
-    [
-     8108463000.0,
-     10236830000.0,
-     9229052000.0,
-     7628671000.0,
-     null
     ]
    ],
    "index": [
@@ -1400,7 +1370,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:46:50Z",
+ "fetched_at": "2026-12-10T04:38:06Z",
  "key": "statements|yahoo|STERTOOLS|annual|v1",
  "version": "v1"
 }

@@ -673,13 +673,6 @@
      null
     ],
     [
-     1208331000.0,
-     24765000.0,
-     626257000.0,
-     1267128000.0,
-     null
-    ],
-    [
      640989000.0,
      -484321000.0,
      209204000.0,
@@ -923,13 +916,6 @@
      4294298000.0,
      4415202000.0,
      null
-    ],
-    [
-     6761192000.0,
-     4762794000.0,
-     4294298000.0,
-     4415202000.0,
-     null
     ]
    ],
    "index": [
@@ -941,7 +927,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -976,7 +961,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1047,13 +1031,6 @@
      null
     ],
     [
-     1208331000.0,
-     24765000.0,
-     626257000.0,
-     1267128000.0,
-     null
-    ],
-    [
      640989000.0,
      -484321000.0,
      209204000.0,
@@ -1297,13 +1274,6 @@
      4294298000.0,
      4415202000.0,
      null
-    ],
-    [
-     6761192000.0,
-     4762794000.0,
-     4294298000.0,
-     4415202000.0,
-     null
     ]
    ],
    "index": [
@@ -1315,7 +1285,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1350,12 +1319,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:56:54Z",
+ "fetched_at": "2026-12-10T03:48:10Z",
  "key": "statements|yahoo|NAVKARCORP|annual|v1",
  "version": "v1"
 }

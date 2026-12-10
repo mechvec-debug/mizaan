@@ -640,12 +640,6 @@
      6910104000.0
     ],
     [
-     1043230000.0,
-     952951000.0,
-     785501000.0,
-     550046000.0
-    ],
-    [
      741595000.0,
      788896000.0,
      661499000.0,
@@ -842,12 +836,6 @@
      11896859000.0,
      9333027000.0,
      7511462000.0
-    ],
-    [
-     14991903000.0,
-     11896859000.0,
-     9333027000.0,
-     7511462000.0
     ]
    ],
    "index": [
@@ -859,7 +847,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -892,7 +879,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -954,12 +940,6 @@
      6910104000.0
     ],
     [
-     1043230000.0,
-     952951000.0,
-     785501000.0,
-     550046000.0
-    ],
-    [
      741595000.0,
      788896000.0,
      661499000.0,
@@ -1156,12 +1136,6 @@
      11896859000.0,
      9333027000.0,
      7511462000.0
-    ],
-    [
-     14991903000.0,
-     11896859000.0,
-     9333027000.0,
-     7511462000.0
     ]
    ],
    "index": [
@@ -1173,7 +1147,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1206,12 +1179,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:25:46Z",
+ "fetched_at": "2026-12-10T04:17:02Z",
  "key": "statements|yahoo|RITCO|annual|v1",
  "version": "v1"
 }

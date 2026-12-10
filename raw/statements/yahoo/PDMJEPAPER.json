@@ -720,12 +720,6 @@
      4552041000.0
     ],
     [
-     1438697000.0,
-     1437783000.0,
-     1483107000.0,
-     932161000.0
-    ],
-    [
      1284641000.0,
      1306744000.0,
      1356593000.0,
@@ -952,12 +946,6 @@
      8058180000.0,
      7821193000.0,
      7564741000.0
-    ],
-    [
-     8048173000.0,
-     8058180000.0,
-     7821193000.0,
-     7564741000.0
     ]
    ],
    "index": [
@@ -969,7 +957,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1007,7 +994,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1069,12 +1055,6 @@
      4552041000.0
     ],
     [
-     1438697000.0,
-     1437783000.0,
-     1483107000.0,
-     932161000.0
-    ],
-    [
      1284641000.0,
      1306744000.0,
      1356593000.0,
@@ -1301,12 +1281,6 @@
      8058180000.0,
      7821193000.0,
      7564741000.0
-    ],
-    [
-     8048173000.0,
-     8058180000.0,
-     7821193000.0,
-     7564741000.0
     ]
    ],
    "index": [
@@ -1318,7 +1292,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1356,12 +1329,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:10:04Z",
+ "fetched_at": "2026-12-10T04:01:20Z",
  "key": "statements|yahoo|PDMJEPAPER|annual|v1",
  "version": "v1"
 }

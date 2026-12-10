@@ -833,13 +833,6 @@
      null
     ],
     [
-     79160000000.0,
-     96671000000.0,
-     88422000000.0,
-     74431000000.0,
-     null
-    ],
-    [
      58555000000.0,
      79613000000.0,
      73581000000.0,
@@ -1118,13 +1111,6 @@
      279164000000.0,
      245879000000.0,
      null
-    ],
-    [
-     335933000000.0,
-     325535000000.0,
-     279164000000.0,
-     245879000000.0,
-     null
     ]
    ],
    "index": [
@@ -1136,7 +1122,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1176,7 +1161,6 @@
     "Salaries And Wages",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1247,13 +1231,6 @@
      null
     ],
     [
-     79160000000.0,
-     96671000000.0,
-     88422000000.0,
-     74431000000.0,
-     null
-    ],
-    [
      58555000000.0,
      79613000000.0,
      73581000000.0,
@@ -1532,13 +1509,6 @@
      279164000000.0,
      245879000000.0,
      null
-    ],
-    [
-     335933000000.0,
-     325535000000.0,
-     279164000000.0,
-     245879000000.0,
-     null
     ]
    ],
    "index": [
@@ -1550,7 +1520,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1590,12 +1559,11 @@
     "Salaries And Wages",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:43:54Z",
+ "fetched_at": "2026-12-10T02:35:04Z",
  "key": "statements|yahoo|DRREDDY|annual|v1",
  "version": "v1"
 }

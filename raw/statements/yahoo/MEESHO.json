@@ -520,12 +520,6 @@
      300360000.0
     ],
     [
-     -11534890000.0,
-     -14139410000.0,
-     -2631590000.0,
-     -16405270000.0
-    ],
-    [
      -12003100000.0,
      -14479680000.0,
      -3212690000.0,
@@ -746,12 +740,6 @@
      93899030000.0,
      76151480000.0,
      57345190000.0
-    ],
-    [
-     126263480000.0,
-     93899030000.0,
-     76151480000.0,
-     57345190000.0
     ]
    ],
    "index": [
@@ -762,7 +750,6 @@
     "Total Unusual Items Excluding Goodwill",
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -799,7 +786,6 @@
     "Selling And Marketing Expense",
     "General And Administrative Expense",
     "Rent And Landing Fees",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -855,12 +841,6 @@
      300360000.0
     ],
     [
-     -11534890000.0,
-     -14139410000.0,
-     -2631590000.0,
-     -16405270000.0
-    ],
-    [
      -12003100000.0,
      -14479680000.0,
      -3212690000.0,
@@ -1081,12 +1061,6 @@
      93899030000.0,
      76151480000.0,
      57345190000.0
-    ],
-    [
-     126263480000.0,
-     93899030000.0,
-     76151480000.0,
-     57345190000.0
     ]
    ],
    "index": [
@@ -1097,7 +1071,6 @@
     "Total Unusual Items Excluding Goodwill",
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1134,12 +1107,11 @@
     "Selling And Marketing Expense",
     "General And Administrative Expense",
     "Rent And Landing Fees",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:50:06Z",
+ "fetched_at": "2026-12-10T03:41:22Z",
  "key": "statements|yahoo|MEESHO|annual|v1",
  "version": "v1"
 }

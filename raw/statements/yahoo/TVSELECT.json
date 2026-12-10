@@ -673,13 +673,6 @@
      null
     ],
     [
-     241100000.0,
-     136400000.0,
-     121600000.0,
-     213100000.0,
-     null
-    ],
-    [
      74300000.0,
      -14300000.0,
      12800000.0,
@@ -937,13 +930,6 @@
      3656400000.0,
      3528400000.0,
      null
-    ],
-    [
-     4549200000.0,
-     4302700000.0,
-     3656400000.0,
-     3528400000.0,
-     null
     ]
    ],
    "index": [
@@ -955,7 +941,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -992,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,13 +1047,6 @@
      null
     ],
     [
-     241100000.0,
-     136400000.0,
-     121600000.0,
-     213100000.0,
-     null
-    ],
-    [
      74300000.0,
      -14300000.0,
      12800000.0,
@@ -1327,13 +1304,6 @@
      3656400000.0,
      3528400000.0,
      null
-    ],
-    [
-     4549200000.0,
-     4302700000.0,
-     3656400000.0,
-     3528400000.0,
-     null
     ]
    ],
    "index": [
@@ -1345,7 +1315,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:01:56Z",
+ "fetched_at": "2026-12-10T04:53:12Z",
  "key": "statements|yahoo|TVSELECT|annual|v1",
  "version": "v1"
 }

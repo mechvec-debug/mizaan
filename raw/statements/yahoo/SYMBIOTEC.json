@@ -624,12 +624,6 @@
      3091740000.0
     ],
     [
-     2319730000.0,
-     2061120000.0,
-     1770410000.0,
-     721730000.0
-    ],
-    [
      1786900000.0,
      1630110000.0,
      1382190000.0,
@@ -844,12 +838,6 @@
      7515540000.0,
      7162470000.0,
      5457770000.0
-    ],
-    [
-     8691490000.0,
-     7515540000.0,
-     7162470000.0,
-     5457770000.0
     ]
    ],
    "index": [
@@ -861,7 +849,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -897,7 +884,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -959,12 +945,6 @@
      3091740000.0
     ],
     [
-     2319730000.0,
-     2061120000.0,
-     1770410000.0,
-     721730000.0
-    ],
-    [
      1786900000.0,
      1630110000.0,
      1382190000.0,
@@ -1179,12 +1159,6 @@
      7515540000.0,
      7162470000.0,
      5457770000.0
-    ],
-    [
-     8691490000.0,
-     7515540000.0,
-     7162470000.0,
-     5457770000.0
     ]
    ],
    "index": [
@@ -1196,7 +1170,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1232,12 +1205,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:21:56Z",
+ "fetched_at": "2026-12-10T05:13:13Z",
  "key": "statements|yahoo|SYMBIOTEC|annual|v1",
  "version": "v1"
 }

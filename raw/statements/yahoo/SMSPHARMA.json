@@ -705,13 +705,6 @@
      null
     ],
     [
-     1786721000.0,
-     1441096000.0,
-     1202402000.0,
-     584689000.0,
-     null
-    ],
-    [
      1387528000.0,
      1097723000.0,
      887245000.0,
@@ -976,13 +969,6 @@
      7064565000.0,
      5197468000.0,
      null
-    ],
-    [
-     8832318000.0,
-     7792740000.0,
-     7064565000.0,
-     5197468000.0,
-     null
     ]
    ],
    "index": [
@@ -994,7 +980,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     1786721000.0,
-     1441096000.0,
-     1202402000.0,
-     584689000.0,
-     null
-    ],
-    [
      1387528000.0,
      1097723000.0,
      887245000.0,
@@ -1374,13 +1351,6 @@
      7064565000.0,
      5197468000.0,
      null
-    ],
-    [
-     8832318000.0,
-     7792740000.0,
-     7064565000.0,
-     5197468000.0,
-     null
     ]
    ],
    "index": [
@@ -1392,7 +1362,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:42:10Z",
+ "fetched_at": "2026-12-10T04:33:26Z",
  "key": "statements|yahoo|SMSPHARMA|annual|v1",
  "version": "v1"
 }

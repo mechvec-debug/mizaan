@@ -672,12 +672,6 @@
      3217390000.0
     ],
     [
-     402140000.0,
-     896050000.0,
-     799350000.0,
-     659190000.0
-    ],
-    [
      176250000.0,
      822630000.0,
      736720000.0,
@@ -886,12 +880,6 @@
      4949240000.0,
      4463880000.0,
      4186060000.0
-    ],
-    [
-     3630830000.0,
-     4949240000.0,
-     4463880000.0,
-     4186060000.0
     ]
    ],
    "index": [
@@ -903,7 +891,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -938,7 +925,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1000,12 +986,6 @@
      3217390000.0
     ],
     [
-     402140000.0,
-     896050000.0,
-     799350000.0,
-     659190000.0
-    ],
-    [
      176250000.0,
      822630000.0,
      736720000.0,
@@ -1214,12 +1194,6 @@
      4949240000.0,
      4463880000.0,
      4186060000.0
-    ],
-    [
-     3630830000.0,
-     4949240000.0,
-     4463880000.0,
-     4186060000.0
     ]
    ],
    "index": [
@@ -1231,7 +1205,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1266,12 +1239,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:57:16Z",
+ "fetched_at": "2026-12-10T02:48:26Z",
  "key": "statements|yahoo|GEMAROMA|annual|v1",
  "version": "v1"
 }

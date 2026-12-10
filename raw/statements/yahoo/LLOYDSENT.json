@@ -761,13 +761,6 @@
      null
     ],
     [
-     5343100000.0,
-     2004800000.0,
-     2232736000.0,
-     640396000.0,
-     null
-    ],
-    [
      5114800000.0,
      1897900000.0,
      2178924000.0,
@@ -1039,13 +1032,6 @@
      9380894000.0,
      3774106000.0,
      null
-    ],
-    [
-     16782600000.0,
-     14300700000.0,
-     9380894000.0,
-     3774106000.0,
-     null
     ]
    ],
    "index": [
@@ -1057,7 +1043,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1096,7 +1081,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1167,13 +1151,6 @@
      null
     ],
     [
-     5343100000.0,
-     2004800000.0,
-     2232736000.0,
-     640396000.0,
-     null
-    ],
-    [
      5114800000.0,
      1897900000.0,
      2178924000.0,
@@ -1445,13 +1422,6 @@
      9380894000.0,
      3774106000.0,
      null
-    ],
-    [
-     16782600000.0,
-     14300700000.0,
-     9380894000.0,
-     3774106000.0,
-     null
     ]
    ],
    "index": [
@@ -1463,7 +1433,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1502,12 +1471,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:41:54Z",
+ "fetched_at": "2026-12-10T03:33:10Z",
  "key": "statements|yahoo|LLOYDSENT|annual|v1",
  "version": "v1"
 }

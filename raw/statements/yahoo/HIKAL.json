@@ -610,12 +610,6 @@
      11422690000.0
     ],
     [
-     1459000000.0,
-     3309000000.0,
-     2663000000.0,
-     2553110000.0
-    ],
-    [
      -179000000.0,
      1965000000.0,
      1487000000.0,
@@ -842,12 +836,6 @@
      18435000000.0,
      17687000000.0,
      20047050000.0
-    ],
-    [
-     16952000000.0,
-     18435000000.0,
-     17687000000.0,
-     20047050000.0
     ]
    ],
    "index": [
@@ -859,7 +847,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -897,7 +884,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -959,12 +945,6 @@
      11422690000.0
     ],
     [
-     1459000000.0,
-     3309000000.0,
-     2663000000.0,
-     2553110000.0
-    ],
-    [
      -179000000.0,
      1965000000.0,
      1487000000.0,
@@ -1191,12 +1171,6 @@
      18435000000.0,
      17687000000.0,
      20047050000.0
-    ],
-    [
-     16952000000.0,
-     18435000000.0,
-     17687000000.0,
-     20047050000.0
     ]
    ],
    "index": [
@@ -1208,7 +1182,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1246,12 +1219,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:10:12Z",
+ "fetched_at": "2026-12-10T03:01:28Z",
  "key": "statements|yahoo|HIKAL|annual|v1",
  "version": "v1"
 }

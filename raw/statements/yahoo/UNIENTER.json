@@ -488,12 +488,6 @@
      14555000.0
     ],
     [
-     215096000.0,
-     22987000.0,
-     -30902000.0,
-     -28625000.0
-    ],
-    [
      208253000.0,
      15440000.0,
      -39227000.0,
@@ -684,12 +678,6 @@
      1115113000.0,
      506479000.0,
      14719000.0
-    ],
-    [
-     320027000.0,
-     1115113000.0,
-     506479000.0,
-     14719000.0
     ]
    ],
    "index": [
@@ -701,7 +689,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -733,7 +720,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -795,12 +781,6 @@
      14555000.0
     ],
     [
-     215096000.0,
-     22987000.0,
-     -30902000.0,
-     -28625000.0
-    ],
-    [
      208253000.0,
      15440000.0,
      -39227000.0,
@@ -991,12 +971,6 @@
      1115113000.0,
      506479000.0,
      14719000.0
-    ],
-    [
-     320027000.0,
-     1115113000.0,
-     506479000.0,
-     14719000.0
     ]
    ],
    "index": [
@@ -1008,7 +982,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,12 +1013,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:03:26Z",
+ "fetched_at": "2026-12-10T04:54:42Z",
  "key": "statements|yahoo|UNIENTER|annual|v1",
  "version": "v1"
 }

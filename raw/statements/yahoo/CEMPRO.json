@@ -697,13 +697,6 @@
      null
     ],
     [
-     11231800000.0,
-     8569800000.0,
-     7386031000.0,
-     4051257000.0,
-     null
-    ],
-    [
      9572900000.0,
      6625300000.0,
      5307201000.0,
@@ -961,13 +954,6 @@
      77173382000.0,
      50902017000.0,
      null
-    ],
-    [
-     100605800000.0,
-     92461600000.0,
-     77173382000.0,
-     50902017000.0,
-     null
     ]
    ],
    "index": [
@@ -979,7 +965,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     11231800000.0,
-     8569800000.0,
-     7386031000.0,
-     4051257000.0,
-     null
-    ],
-    [
      9572900000.0,
      6625300000.0,
      5307201000.0,
@@ -1351,13 +1328,6 @@
      77173382000.0,
      50902017000.0,
      null
-    ],
-    [
-     100605800000.0,
-     92461600000.0,
-     77173382000.0,
-     50902017000.0,
-     null
     ]
    ],
    "index": [
@@ -1369,7 +1339,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1406,12 +1375,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:31:18Z",
+ "fetched_at": "2026-12-10T02:22:28Z",
  "key": "statements|yahoo|CEMPRO|annual|v1",
  "version": "v1"
 }

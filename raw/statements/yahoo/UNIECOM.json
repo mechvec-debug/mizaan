@@ -601,13 +601,6 @@
      null
     ],
     [
-     395080000.0,
-     318830000.0,
-     202700000.0,
-     94423760.0,
-     null
-    ],
-    [
      295580000.0,
      246860000.0,
      178680000.0,
@@ -872,13 +865,6 @@
      1035810000.0,
      900578270.0,
      null
-    ],
-    [
-     2043380000.0,
-     1347900000.0,
-     1035810000.0,
-     900578270.0,
-     null
     ]
    ],
    "index": [
@@ -890,7 +876,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -928,7 +913,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -999,13 +983,6 @@
      null
     ],
     [
-     395080000.0,
-     318830000.0,
-     202700000.0,
-     94423760.0,
-     null
-    ],
-    [
      295580000.0,
      246860000.0,
      178680000.0,
@@ -1270,13 +1247,6 @@
      1035810000.0,
      900578270.0,
      null
-    ],
-    [
-     2043380000.0,
-     1347900000.0,
-     1035810000.0,
-     900578270.0,
-     null
     ]
    ],
    "index": [
@@ -1288,7 +1258,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1326,12 +1295,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:03:16Z",
+ "fetched_at": "2026-12-10T04:54:32Z",
  "key": "statements|yahoo|UNIECOM|annual|v1",
  "version": "v1"
 }

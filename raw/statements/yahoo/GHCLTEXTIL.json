@@ -547,12 +547,6 @@
      0.0
     ],
     [
-     1550400000.0,
-     1158200000.0,
-     878700000.0,
-     -100000.0
-    ],
-    [
      971400000.0,
      651700000.0,
      405100000.0,
@@ -773,12 +767,6 @@
      11510300000.0,
      10450600000.0,
      0.0
-    ],
-    [
-     13076800000.0,
-     11510300000.0,
-     10450600000.0,
-     0.0
     ]
    ],
    "index": [
@@ -790,7 +778,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -827,7 +814,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -889,12 +875,6 @@
      0.0
     ],
     [
-     1550400000.0,
-     1158200000.0,
-     878700000.0,
-     -100000.0
-    ],
-    [
      971400000.0,
      651700000.0,
      405100000.0,
@@ -1115,12 +1095,6 @@
      11510300000.0,
      10450600000.0,
      0.0
-    ],
-    [
-     13076800000.0,
-     11510300000.0,
-     10450600000.0,
-     0.0
     ]
    ],
    "index": [
@@ -1132,7 +1106,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1169,12 +1142,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:58:06Z",
+ "fetched_at": "2026-12-10T02:49:16Z",
  "key": "statements|yahoo|GHCLTEXTIL|annual|v1",
  "version": "v1"
 }

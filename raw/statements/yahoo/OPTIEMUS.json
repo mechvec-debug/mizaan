@@ -745,13 +745,6 @@
      null
     ],
     [
-     1380898000.0,
-     1290907000.0,
-     1016898000.0,
-     719329000.0,
-     null
-    ],
-    [
      1137456000.0,
      1067074000.0,
      840420000.0,
@@ -1027,13 +1020,6 @@
     [
      17529833000.0,
      18685388000.0,
-     15277228000.0,
-     11419665000.0,
-     null
-    ],
-    [
-     17529833000.0,
-     18685388000.0,
      14767327000.0,
      11419665000.0,
      null
@@ -1048,7 +1034,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     1380898000.0,
-     1290907000.0,
-     1016898000.0,
-     719329000.0,
-     null
-    ],
-    [
      1137456000.0,
      1067074000.0,
      840420000.0,
@@ -1441,13 +1418,6 @@
     [
      17529833000.0,
      18685388000.0,
-     15277228000.0,
-     11419665000.0,
-     null
-    ],
-    [
-     17529833000.0,
-     18685388000.0,
      14767327000.0,
      11419665000.0,
      null
@@ -1462,7 +1432,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1502,12 +1471,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:05:44Z",
+ "fetched_at": "2026-12-10T03:57:00Z",
  "key": "statements|yahoo|OPTIEMUS|annual|v1",
  "version": "v1"
 }

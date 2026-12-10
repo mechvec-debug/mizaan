@@ -675,13 +675,6 @@
      null
     ],
     [
-     19387000000.0,
-     16402200000.0,
-     20904600000.0,
-     12668300000.0,
-     null
-    ],
-    [
      14665000000.0,
      11837300000.0,
      16537100000.0,
@@ -953,13 +946,6 @@
      148694200000.0,
      145200300000.0,
      null
-    ],
-    [
-     161884100000.0,
-     145429700000.0,
-     148694200000.0,
-     145200300000.0,
-     null
     ]
    ],
    "index": [
@@ -971,7 +957,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1010,7 +995,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1081,13 +1065,6 @@
      null
     ],
     [
-     19387000000.0,
-     16402200000.0,
-     20904600000.0,
-     12668300000.0,
-     null
-    ],
-    [
      14665000000.0,
      11837300000.0,
      16537100000.0,
@@ -1359,13 +1336,6 @@
      148694200000.0,
      145200300000.0,
      null
-    ],
-    [
-     161884100000.0,
-     145429700000.0,
-     148694200000.0,
-     145200300000.0,
-     null
     ]
    ],
    "index": [
@@ -1377,7 +1347,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1416,12 +1385,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:27:28Z",
+ "fetched_at": "2026-12-10T03:18:45Z",
  "key": "statements|yahoo|JKTYRE|annual|v1",
  "version": "v1"
 }

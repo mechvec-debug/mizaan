@@ -689,13 +689,6 @@
      null
     ],
     [
-     629215000.0,
-     393342000.0,
-     277212000.0,
-     244871000.0,
-     null
-    ],
-    [
      514782000.0,
      297356000.0,
      189446000.0,
@@ -946,13 +939,6 @@
      1334249000.0,
      1242627000.0,
      null
-    ],
-    [
-     2430217000.0,
-     1802950000.0,
-     1334249000.0,
-     1242627000.0,
-     null
     ]
    ],
    "index": [
@@ -964,7 +950,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     629215000.0,
-     393342000.0,
-     277212000.0,
-     244871000.0,
-     null
-    ],
-    [
      514782000.0,
      297356000.0,
      189446000.0,
@@ -1328,13 +1305,6 @@
      1334249000.0,
      1242627000.0,
      null
-    ],
-    [
-     2430217000.0,
-     1802950000.0,
-     1334249000.0,
-     1242627000.0,
-     null
     ]
    ],
    "index": [
@@ -1346,7 +1316,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:43:50Z",
+ "fetched_at": "2026-12-10T04:35:06Z",
  "key": "statements|yahoo|SOUTHWEST|annual|v1",
  "version": "v1"
 }

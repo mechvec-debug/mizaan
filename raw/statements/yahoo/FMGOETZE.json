@@ -657,13 +657,6 @@
      null
     ],
     [
-     3355508000.0,
-     3280245000.0,
-     2700081000.0,
-     2285080000.0,
-     null
-    ],
-    [
      2478061000.0,
      2405374000.0,
      1853885000.0,
@@ -928,13 +921,6 @@
      16623582000.0,
      15976590000.0,
      null
-    ],
-    [
-     19243706000.0,
-     17675136000.0,
-     16623582000.0,
-     15976590000.0,
-     null
     ]
    ],
    "index": [
@@ -946,7 +932,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     3355508000.0,
-     3280245000.0,
-     2700081000.0,
-     2285080000.0,
-     null
-    ],
-    [
      2478061000.0,
      2405374000.0,
      1853885000.0,
@@ -1326,13 +1303,6 @@
      16623582000.0,
      15976590000.0,
      null
-    ],
-    [
-     19243706000.0,
-     17675136000.0,
-     16623582000.0,
-     15976590000.0,
-     null
     ]
    ],
    "index": [
@@ -1344,7 +1314,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:53:52Z",
+ "fetched_at": "2026-12-10T02:45:02Z",
  "key": "statements|yahoo|FMGOETZE|annual|v1",
  "version": "v1"
 }

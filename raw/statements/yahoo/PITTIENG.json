@@ -712,12 +712,6 @@
      7999410000.0
     ],
     [
-     3379294000.0,
-     2957234000.0,
-     2194740000.0,
-     1561149000.0
-    ],
-    [
      2332693000.0,
      2152068000.0,
      1607473000.0,
@@ -932,12 +926,6 @@
      16912365000.0,
      12343045000.0,
      10947620000.0
-    ],
-    [
-     18976751000.0,
-     16912365000.0,
-     12343045000.0,
-     10947620000.0
     ]
    ],
    "index": [
@@ -949,7 +937,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -985,7 +972,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1047,12 +1033,6 @@
      7999410000.0
     ],
     [
-     3379294000.0,
-     2957234000.0,
-     2194740000.0,
-     1561149000.0
-    ],
-    [
      2332693000.0,
      2152068000.0,
      1607473000.0,
@@ -1267,12 +1247,6 @@
      16912365000.0,
      12343045000.0,
      10947620000.0
-    ],
-    [
-     18976751000.0,
-     16912365000.0,
-     12343045000.0,
-     10947620000.0
     ]
    ],
    "index": [
@@ -1284,7 +1258,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1320,12 +1293,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:11:58Z",
+ "fetched_at": "2026-12-10T04:03:14Z",
  "key": "statements|yahoo|PITTIENG|annual|v1",
  "version": "v1"
 }

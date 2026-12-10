@@ -656,12 +656,6 @@
      62702600000.0
     ],
     [
-     5387200000.0,
-     6071300000.0,
-     5841600000.0,
-     6127100000.0
-    ],
-    [
      4087500000.0,
      4843900000.0,
      4668900000.0,
@@ -888,12 +882,6 @@
      73852400000.0,
      77620500000.0,
      79746300000.0
-    ],
-    [
-     75002800000.0,
-     73852400000.0,
-     77620500000.0,
-     79746300000.0
     ]
    ],
    "index": [
@@ -905,7 +893,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -943,7 +930,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1005,12 +991,6 @@
      62702600000.0
     ],
     [
-     5387200000.0,
-     6071300000.0,
-     5841600000.0,
-     6127100000.0
-    ],
-    [
      4087500000.0,
      4843900000.0,
      4668900000.0,
@@ -1237,12 +1217,6 @@
      73852400000.0,
      77620500000.0,
      79746300000.0
-    ],
-    [
-     75002800000.0,
-     73852400000.0,
-     77620500000.0,
-     79746300000.0
     ]
    ],
    "index": [
@@ -1254,7 +1228,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1292,12 +1265,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:50:40Z",
+ "fetched_at": "2026-12-10T04:41:56Z",
  "key": "statements|yahoo|SURYAROSNI|annual|v1",
  "version": "v1"
 }

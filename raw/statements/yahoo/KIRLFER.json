@@ -713,13 +713,6 @@
      null
     ],
     [
-     8864600000.0,
-     8055200000.0,
-     8103900000.0,
-     8797100000.0,
-     null
-    ],
-    [
      6195500000.0,
      5496900000.0,
      5710100000.0,
@@ -1012,13 +1005,6 @@
      60264800000.0,
      58082100000.0,
      null
-    ],
-    [
-     66491200000.0,
-     64687500000.0,
-     60264800000.0,
-     58082100000.0,
-     null
     ]
    ],
    "index": [
@@ -1030,7 +1016,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1072,7 +1057,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1143,13 +1127,6 @@
      null
     ],
     [
-     8864600000.0,
-     8055200000.0,
-     8103900000.0,
-     8797100000.0,
-     null
-    ],
-    [
      6195500000.0,
      5496900000.0,
      5710100000.0,
@@ -1442,13 +1419,6 @@
      60264800000.0,
      58082100000.0,
      null
-    ],
-    [
-     66491200000.0,
-     64687500000.0,
-     60264800000.0,
-     58082100000.0,
-     null
     ]
    ],
    "index": [
@@ -1460,7 +1430,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1502,12 +1471,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:33:52Z",
+ "fetched_at": "2026-12-10T03:25:08Z",
  "key": "statements|yahoo|KIRLFER|annual|v1",
  "version": "v1"
 }

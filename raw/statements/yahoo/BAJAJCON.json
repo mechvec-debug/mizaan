@@ -689,13 +689,6 @@
      null
     ],
     [
-     2483090000.0,
-     1634596000.0,
-     1998376000.0,
-     1781532000.0,
-     null
-    ],
-    [
      2329597000.0,
      1533006000.0,
      1899283000.0,
@@ -953,13 +946,6 @@
      9679790000.0,
      9490516000.0,
      null
-    ],
-    [
-     11534311000.0,
-     9497469000.0,
-     9679790000.0,
-     9490516000.0,
-     null
     ]
    ],
    "index": [
@@ -971,7 +957,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +993,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,13 +1063,6 @@
      null
     ],
     [
-     2483090000.0,
-     1634596000.0,
-     1998376000.0,
-     1781532000.0,
-     null
-    ],
-    [
      2329597000.0,
      1533006000.0,
      1899283000.0,
@@ -1343,13 +1320,6 @@
      9679790000.0,
      9490516000.0,
      null
-    ],
-    [
-     11534311000.0,
-     9497469000.0,
-     9679790000.0,
-     9490516000.0,
-     null
     ]
    ],
    "index": [
@@ -1361,7 +1331,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1398,12 +1367,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:17:38Z",
+ "fetched_at": "2026-12-10T02:08:48Z",
  "key": "statements|yahoo|BAJAJCON|annual|v1",
  "version": "v1"
 }

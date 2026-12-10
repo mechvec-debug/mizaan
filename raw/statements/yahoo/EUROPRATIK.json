@@ -656,12 +656,6 @@
      1686520000.0
     ],
     [
-     1129011000.0,
-     1091259000.0,
-     889860000.0,
-     836120000.0
-    ],
-    [
      1066899000.0,
      1036691000.0,
      855450000.0,
@@ -888,12 +882,6 @@
      2842257000.0,
      2216980000.0,
      2635840000.0
-    ],
-    [
-     3349618000.0,
-     2842257000.0,
-     2216980000.0,
-     2635840000.0
     ]
    ],
    "index": [
@@ -905,7 +893,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -943,7 +930,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1005,12 +991,6 @@
      1686520000.0
     ],
     [
-     1129011000.0,
-     1091259000.0,
-     889860000.0,
-     836120000.0
-    ],
-    [
      1066899000.0,
      1036691000.0,
      855450000.0,
@@ -1237,12 +1217,6 @@
      2842257000.0,
      2216980000.0,
      2635840000.0
-    ],
-    [
-     3349618000.0,
-     2842257000.0,
-     2216980000.0,
-     2635840000.0
     ]
    ],
    "index": [
@@ -1254,7 +1228,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1292,12 +1265,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:50:32Z",
+ "fetched_at": "2026-12-10T02:41:42Z",
  "key": "statements|yahoo|EUROPRATIK|annual|v1",
  "version": "v1"
 }

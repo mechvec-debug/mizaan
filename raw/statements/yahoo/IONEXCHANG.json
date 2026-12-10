@@ -737,13 +737,6 @@
      null
     ],
     [
-     2798588000.0,
-     3408189000.0,
-     3155477000.0,
-     2955104000.0,
-     null
-    ],
-    [
      2172563000.0,
      2963295000.0,
      2791426000.0,
@@ -1008,13 +1001,6 @@
      23378702000.0,
      19785984000.0,
      null
-    ],
-    [
-     28986155000.0,
-     27159979000.0,
-     23378702000.0,
-     19785984000.0,
-     null
     ]
    ],
    "index": [
@@ -1026,7 +1012,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     2798588000.0,
-     3408189000.0,
-     3155477000.0,
-     2955104000.0,
-     null
-    ],
-    [
      2172563000.0,
      2963295000.0,
      2791426000.0,
@@ -1406,13 +1383,6 @@
      23378702000.0,
      19785984000.0,
      null
-    ],
-    [
-     28986155000.0,
-     27159979000.0,
-     23378702000.0,
-     19785984000.0,
-     null
     ]
    ],
    "index": [
@@ -1424,7 +1394,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:21:38Z",
+ "fetched_at": "2026-12-10T03:12:54Z",
  "key": "statements|yahoo|IONEXCHANG|annual|v1",
  "version": "v1"
 }

@@ -672,12 +672,6 @@
      2701926000.0
     ],
     [
-     1144849000.0,
-     469149000.0,
-     379542000.0,
-     230017000.0
-    ],
-    [
      1048347000.0,
      389004000.0,
      316752000.0,
@@ -904,12 +898,6 @@
      4894154000.0,
      4038028000.0,
      3341351000.0
-    ],
-    [
-     7095770000.0,
-     4894154000.0,
-     4038028000.0,
-     3341351000.0
     ]
    ],
    "index": [
@@ -921,7 +909,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -959,7 +946,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1021,12 +1007,6 @@
      2701926000.0
     ],
     [
-     1144849000.0,
-     469149000.0,
-     379542000.0,
-     230017000.0
-    ],
-    [
      1048347000.0,
      389004000.0,
      316752000.0,
@@ -1253,12 +1233,6 @@
      4894154000.0,
      4038028000.0,
      3341351000.0
-    ],
-    [
-     7095770000.0,
-     4894154000.0,
-     4038028000.0,
-     3341351000.0
     ]
    ],
    "index": [
@@ -1270,7 +1244,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1308,12 +1281,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:52:40Z",
+ "fetched_at": "2026-12-10T03:43:56Z",
  "key": "statements|yahoo|MODISONLTD|annual|v1",
  "version": "v1"
 }

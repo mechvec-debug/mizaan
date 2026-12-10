@@ -736,12 +736,6 @@
      19162063000.0
     ],
     [
-     6326366000.0,
-     4825310000.0,
-     5653406000.0,
-     6001440000.0
-    ],
-    [
      4500232000.0,
      3442618000.0,
      4647555000.0,
@@ -968,12 +962,6 @@
      45079228000.0,
      38626939000.0,
      36321512000.0
-    ],
-    [
-     53752767000.0,
-     45079228000.0,
-     38626939000.0,
-     36321512000.0
     ]
    ],
    "index": [
@@ -985,7 +973,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1023,7 +1010,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1085,12 +1071,6 @@
      19162063000.0
     ],
     [
-     6326366000.0,
-     4825310000.0,
-     5653406000.0,
-     6001440000.0
-    ],
-    [
      4500232000.0,
      3442618000.0,
      4647555000.0,
@@ -1317,12 +1297,6 @@
      45079228000.0,
      38626939000.0,
      36321512000.0
-    ],
-    [
-     53752767000.0,
-     45079228000.0,
-     38626939000.0,
-     36321512000.0
     ]
    ],
    "index": [
@@ -1334,7 +1308,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1372,12 +1345,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:31:38Z",
+ "fetched_at": "2026-12-10T02:22:48Z",
  "key": "statements|yahoo|CENTURYPLY|annual|v1",
  "version": "v1"
 }

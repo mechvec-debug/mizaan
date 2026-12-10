@@ -728,12 +728,6 @@
      3250195000.0
     ],
     [
-     778827000.0,
-     820290000.0,
-     918036000.0,
-     761046000.0
-    ],
-    [
      699070000.0,
      753598000.0,
      851972000.0,
@@ -954,12 +948,6 @@
      4352765000.0,
      4595544000.0,
      5599893000.0
-    ],
-    [
-     5446923000.0,
-     4352765000.0,
-     4595544000.0,
-     5599893000.0
     ]
    ],
    "index": [
@@ -971,7 +959,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +995,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1070,12 +1056,6 @@
      3250195000.0
     ],
     [
-     778827000.0,
-     820290000.0,
-     918036000.0,
-     761046000.0
-    ],
-    [
      699070000.0,
      753598000.0,
      851972000.0,
@@ -1296,12 +1276,6 @@
      4352765000.0,
      4595544000.0,
      5599893000.0
-    ],
-    [
-     5446923000.0,
-     4352765000.0,
-     4595544000.0,
-     5599893000.0
     ]
    ],
    "index": [
@@ -1313,7 +1287,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1350,12 +1323,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:33:18Z",
+ "fetched_at": "2026-12-10T02:24:28Z",
  "key": "statements|yahoo|CHEVIOT|annual|v1",
  "version": "v1"
 }

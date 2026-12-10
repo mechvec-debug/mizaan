@@ -664,12 +664,6 @@
      891260000.0
     ],
     [
-     6793720000.0,
-     7461590000.0,
-     4997510000.0,
-     4105040000.0
-    ],
-    [
      6509240000.0,
      7132150000.0,
      4632900000.0,
@@ -884,12 +878,6 @@
      13883440000.0,
      11967750000.0,
      9853990000.0
-    ],
-    [
-     15690420000.0,
-     13883440000.0,
-     11967750000.0,
-     9853990000.0
     ]
    ],
    "index": [
@@ -901,7 +889,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -937,7 +924,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -999,12 +985,6 @@
      891260000.0
     ],
     [
-     6793720000.0,
-     7461590000.0,
-     4997510000.0,
-     4105040000.0
-    ],
-    [
      6509240000.0,
      7132150000.0,
      4632900000.0,
@@ -1219,12 +1199,6 @@
      13883440000.0,
      11967750000.0,
      9853990000.0
-    ],
-    [
-     15690420000.0,
-     13883440000.0,
-     11967750000.0,
-     9853990000.0
     ]
    ],
    "index": [
@@ -1236,7 +1210,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1272,12 +1245,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:17:10Z",
+ "fetched_at": "2026-12-10T03:08:26Z",
  "key": "statements|yahoo|INDIAMART|annual|v1",
  "version": "v1"
 }

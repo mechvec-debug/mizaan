@@ -753,13 +753,6 @@
      null
     ],
     [
-     10971700000.0,
-     9778600000.0,
-     9650500000.0,
-     10278500000.0,
-     null
-    ],
-    [
      6230300000.0,
      5435900000.0,
      5869300000.0,
@@ -1024,13 +1017,6 @@
      61916900000.0,
      64921600000.0,
      null
-    ],
-    [
-     81617800000.0,
-     71294200000.0,
-     61916900000.0,
-     64921600000.0,
-     null
     ]
    ],
    "index": [
@@ -1042,7 +1028,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     10971700000.0,
-     9778600000.0,
-     9650500000.0,
-     10278500000.0,
-     null
-    ],
-    [
      6230300000.0,
      5435900000.0,
      5869300000.0,
@@ -1422,13 +1399,6 @@
      61916900000.0,
      64921600000.0,
      null
-    ],
-    [
-     81617800000.0,
-     71294200000.0,
-     61916900000.0,
-     64921600000.0,
-     null
     ]
    ],
    "index": [
@@ -1440,7 +1410,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1478,12 +1447,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T09:58:56Z",
+ "fetched_at": "2026-12-10T01:50:06Z",
  "key": "statements|yahoo|AARTIIND|annual|v1",
  "version": "v1"
 }

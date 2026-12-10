@@ -721,13 +721,6 @@
      null
     ],
     [
-     3308604000.0,
-     2644989000.0,
-     2411589000.0,
-     2254436000.0,
-     null
-    ],
-    [
      2534646000.0,
      1911607000.0,
      1686444000.0,
@@ -999,13 +992,6 @@
      42765651000.0,
      42903343000.0,
      null
-    ],
-    [
-     41527784000.0,
-     42422482000.0,
-     42765651000.0,
-     42903343000.0,
-     null
     ]
    ],
    "index": [
@@ -1017,7 +1003,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1056,7 +1041,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1127,13 +1111,6 @@
      null
     ],
     [
-     3308604000.0,
-     2644989000.0,
-     2411589000.0,
-     2254436000.0,
-     null
-    ],
-    [
      2534646000.0,
      1911607000.0,
      1686444000.0,
@@ -1405,13 +1382,6 @@
      42765651000.0,
      42903343000.0,
      null
-    ],
-    [
-     41527784000.0,
-     42422482000.0,
-     42765651000.0,
-     42903343000.0,
-     null
     ]
    ],
    "index": [
@@ -1423,7 +1393,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:53:02Z",
+ "fetched_at": "2026-12-10T02:44:12Z",
  "key": "statements|yahoo|FILATEX|annual|v1",
  "version": "v1"
 }

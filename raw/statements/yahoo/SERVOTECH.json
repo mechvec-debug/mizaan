@@ -729,13 +729,6 @@
      null
     ],
     [
-     694979000.0,
-     570712000.0,
-     220866000.0,
-     190943000.0,
-     null
-    ],
-    [
      511018000.0,
      512061000.0,
      190474000.0,
@@ -1000,13 +993,6 @@
      3536835000.0,
      2784809000.0,
      null
-    ],
-    [
-     6716368000.0,
-     6744362000.0,
-     3536835000.0,
-     2784809000.0,
-     null
     ]
    ],
    "index": [
@@ -1018,7 +1004,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1056,7 +1041,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1127,13 +1111,6 @@
      null
     ],
     [
-     694979000.0,
-     570712000.0,
-     220866000.0,
-     190943000.0,
-     null
-    ],
-    [
      511018000.0,
      512061000.0,
      190474000.0,
@@ -1398,13 +1375,6 @@
      3536835000.0,
      2784809000.0,
      null
-    ],
-    [
-     6716368000.0,
-     6744362000.0,
-     3536835000.0,
-     2784809000.0,
-     null
     ]
    ],
    "index": [
@@ -1416,7 +1386,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:34:50Z",
+ "fetched_at": "2026-12-10T04:26:06Z",
  "key": "statements|yahoo|SERVOTECH|annual|v1",
  "version": "v1"
 }

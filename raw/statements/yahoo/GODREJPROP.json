@@ -769,13 +769,6 @@
      null
     ],
     [
-     26080800000.0,
-     17902000000.0,
-     9318900000.0,
-     8936100000.0,
-     null
-    ],
-    [
      24925000000.0,
      17165400000.0,
      8873300000.0,
@@ -1047,13 +1040,6 @@
      29213600000.0,
      21664200000.0,
      null
-    ],
-    [
-     50256100000.0,
-     47989100000.0,
-     29213600000.0,
-     21664200000.0,
-     null
     ]
    ],
    "index": [
@@ -1065,7 +1051,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1104,7 +1089,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1175,13 +1159,6 @@
      null
     ],
     [
-     26080800000.0,
-     17902000000.0,
-     9318900000.0,
-     8936100000.0,
-     null
-    ],
-    [
      24925000000.0,
      17165400000.0,
      8873300000.0,
@@ -1453,13 +1430,6 @@
      29213600000.0,
      21664200000.0,
      null
-    ],
-    [
-     50256100000.0,
-     47989100000.0,
-     29213600000.0,
-     21664200000.0,
-     null
     ]
    ],
    "index": [
@@ -1471,7 +1441,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1510,12 +1479,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:01:40Z",
+ "fetched_at": "2026-12-10T02:52:50Z",
  "key": "statements|yahoo|GODREJPROP|annual|v1",
  "version": "v1"
 }

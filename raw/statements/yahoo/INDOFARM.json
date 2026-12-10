@@ -664,12 +664,6 @@
      2324900000.0
     ],
     [
-     627638000.0,
-     583442000.0,
-     607428000.0,
-     565440000.0
-    ],
-    [
      505115000.0,
      475294000.0,
      504292000.0,
@@ -896,12 +890,6 @@
      3865742000.0,
      3746875000.0,
      3702300000.0
-    ],
-    [
-     4394695000.0,
-     3865742000.0,
-     3746875000.0,
-     3702300000.0
     ]
    ],
    "index": [
@@ -913,7 +901,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -951,7 +938,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1013,12 +999,6 @@
      2324900000.0
     ],
     [
-     627638000.0,
-     583442000.0,
-     607428000.0,
-     565440000.0
-    ],
-    [
      505115000.0,
      475294000.0,
      504292000.0,
@@ -1245,12 +1225,6 @@
      3865742000.0,
      3746875000.0,
      3702300000.0
-    ],
-    [
-     4394695000.0,
-     3865742000.0,
-     3746875000.0,
-     3702300000.0
     ]
    ],
    "index": [
@@ -1262,7 +1236,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1300,12 +1273,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:18:30Z",
+ "fetched_at": "2026-12-10T03:09:46Z",
  "key": "statements|yahoo|INDOFARM|annual|v1",
  "version": "v1"
 }

@@ -681,13 +681,6 @@
      null
     ],
     [
-     1942338000.0,
-     1340392000.0,
-     1208495000.0,
-     1652762000.0,
-     null
-    ],
-    [
      1446739000.0,
      924621000.0,
      893134000.0,
@@ -945,13 +938,6 @@
      11132037000.0,
      10692676000.0,
      null
-    ],
-    [
-     14268400000.0,
-     13775308000.0,
-     11132037000.0,
-     10692676000.0,
-     null
     ]
    ],
    "index": [
@@ -963,7 +949,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     1942338000.0,
-     1340392000.0,
-     1208495000.0,
-     1652762000.0,
-     null
-    ],
-    [
      1446739000.0,
      924621000.0,
      893134000.0,
@@ -1335,13 +1312,6 @@
      11132037000.0,
      10692676000.0,
      null
-    ],
-    [
-     14268400000.0,
-     13775308000.0,
-     11132037000.0,
-     10692676000.0,
-     null
     ]
    ],
    "index": [
@@ -1353,7 +1323,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:08:26Z",
+ "fetched_at": "2026-12-10T01:59:36Z",
  "key": "statements|yahoo|APCOTEXIND|annual|v1",
  "version": "v1"
 }

@@ -761,13 +761,6 @@
      null
     ],
     [
-     1295800000.0,
-     1158100000.0,
-     1134200000.0,
-     1109300000.0,
-     null
-    ],
-    [
      1020600000.0,
      880200000.0,
      905500000.0,
@@ -1032,13 +1025,6 @@
      6708300000.0,
      6604800000.0,
      null
-    ],
-    [
-     8483400000.0,
-     7559400000.0,
-     6708300000.0,
-     6604800000.0,
-     null
     ]
    ],
    "index": [
@@ -1050,7 +1036,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     1295800000.0,
-     1158100000.0,
-     1134200000.0,
-     1109300000.0,
-     null
-    ],
-    [
      1020600000.0,
      880200000.0,
      905500000.0,
@@ -1430,13 +1407,6 @@
      6708300000.0,
      6604800000.0,
      null
-    ],
-    [
-     8483400000.0,
-     7559400000.0,
-     6708300000.0,
-     6604800000.0,
-     null
     ]
    ],
    "index": [
@@ -1448,7 +1418,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:58:24Z",
+ "fetched_at": "2026-12-10T03:49:40Z",
  "key": "statements|yahoo|NEOGEN|annual|v1",
  "version": "v1"
 }

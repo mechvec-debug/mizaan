@@ -689,13 +689,6 @@
      null
     ],
     [
-     778414000.0,
-     990472000.0,
-     438252000.0,
-     1219365000.0,
-     null
-    ],
-    [
      502930000.0,
      711294000.0,
      123779000.0,
@@ -960,13 +953,6 @@
      4729283000.0,
      6457961000.0,
      null
-    ],
-    [
-     6110314000.0,
-     5426024000.0,
-     4729283000.0,
-     6457961000.0,
-     null
     ]
    ],
    "index": [
@@ -978,7 +964,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     778414000.0,
-     990472000.0,
-     438252000.0,
-     1219365000.0,
-     null
-    ],
-    [
      502930000.0,
      711294000.0,
      123779000.0,
@@ -1358,13 +1335,6 @@
      4729283000.0,
      6457961000.0,
      null
-    ],
-    [
-     6110314000.0,
-     5426024000.0,
-     4729283000.0,
-     6457961000.0,
-     null
     ]
    ],
    "index": [
@@ -1376,7 +1346,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:17:58Z",
+ "fetched_at": "2026-12-10T02:09:08Z",
  "key": "statements|yahoo|BAJAJHCARE|annual|v1",
  "version": "v1"
 }

@@ -728,12 +728,6 @@
      67451300000.0
     ],
     [
-     19377600000.0,
-     19859300000.0,
-     19660200000.0,
-     15256000000.0
-    ],
-    [
      15456700000.0,
      16317400000.0,
      16351400000.0,
@@ -960,12 +954,6 @@
      114574800000.0,
      111002100000.0,
      104153800000.0
-    ],
-    [
-     117896800000.0,
-     114574800000.0,
-     111002100000.0,
-     104153800000.0
     ]
    ],
    "index": [
@@ -977,7 +965,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1015,7 +1002,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1077,12 +1063,6 @@
      67451300000.0
     ],
     [
-     19377600000.0,
-     19859300000.0,
-     19660200000.0,
-     15256000000.0
-    ],
-    [
      15456700000.0,
      16317400000.0,
      16351400000.0,
@@ -1309,12 +1289,6 @@
      114574800000.0,
      111002100000.0,
      104153800000.0
-    ],
-    [
-     117896800000.0,
-     114574800000.0,
-     111002100000.0,
-     104153800000.0
     ]
    ],
    "index": [
@@ -1326,7 +1300,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1364,12 +1337,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:21:16Z",
+ "fetched_at": "2026-12-10T02:12:26Z",
  "key": "statements|yahoo|BERGEPAINT|annual|v1",
  "version": "v1"
 }

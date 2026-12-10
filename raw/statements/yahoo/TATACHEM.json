@@ -682,13 +682,6 @@
      null
     ],
     [
-     2460000000.0,
-     21180000000.0,
-     22400000000.0,
-     39570000000.0,
-     null
-    ],
-    [
      -9550000000.0,
      9950000000.0,
      12600000000.0,
@@ -974,13 +967,6 @@
      153020000000.0,
      166800000000.0,
      null
-    ],
-    [
-     143970000000.0,
-     147750000000.0,
-     153020000000.0,
-     166800000000.0,
-     null
     ]
    ],
    "index": [
@@ -992,7 +978,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1033,7 +1018,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1104,13 +1088,6 @@
      null
     ],
     [
-     2460000000.0,
-     21180000000.0,
-     22400000000.0,
-     39570000000.0,
-     null
-    ],
-    [
      -9550000000.0,
      9950000000.0,
      12600000000.0,
@@ -1396,13 +1373,6 @@
      153020000000.0,
      166800000000.0,
      null
-    ],
-    [
-     143970000000.0,
-     147750000000.0,
-     153020000000.0,
-     166800000000.0,
-     null
     ]
    ],
    "index": [
@@ -1414,7 +1384,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1455,12 +1424,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:53:55Z",
+ "fetched_at": "2026-12-10T04:45:10Z",
  "key": "statements|yahoo|TATACHEM|annual|v1",
  "version": "v1"
 }

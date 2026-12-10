@@ -649,13 +649,6 @@
      null
     ],
     [
-     294100000.0,
-     473400000.0,
-     622200000.0,
-     633300000.0,
-     null
-    ],
-    [
      94600000.0,
      251800000.0,
      400800000.0,
@@ -913,13 +906,6 @@
      3202100000.0,
      3129000000.0,
      null
-    ],
-    [
-     3066000000.0,
-     3048000000.0,
-     3202100000.0,
-     3129000000.0,
-     null
     ]
    ],
    "index": [
@@ -931,7 +917,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -968,7 +953,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1039,13 +1023,6 @@
      null
     ],
     [
-     294100000.0,
-     473400000.0,
-     622200000.0,
-     633300000.0,
-     null
-    ],
-    [
      94600000.0,
      251800000.0,
      400800000.0,
@@ -1303,13 +1280,6 @@
      3202100000.0,
      3129000000.0,
      null
-    ],
-    [
-     3066000000.0,
-     3048000000.0,
-     3202100000.0,
-     3129000000.0,
-     null
     ]
    ],
    "index": [
@@ -1321,7 +1291,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1358,12 +1327,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:58:14Z",
+ "fetched_at": "2026-12-10T03:49:30Z",
  "key": "statements|yahoo|NELCO|annual|v1",
  "version": "v1"
 }

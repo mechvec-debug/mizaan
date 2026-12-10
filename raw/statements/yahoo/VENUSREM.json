@@ -673,13 +673,6 @@
      null
     ],
     [
-     1598610000.0,
-     943979000.0,
-     711801000.0,
-     703462000.0,
-     null
-    ],
-    [
      1341900000.0,
      718918000.0,
      447370000.0,
@@ -930,13 +923,6 @@
      5914496000.0,
      5533797000.0,
      null
-    ],
-    [
-     7345425000.0,
-     6472892000.0,
-     5914496000.0,
-     5533797000.0,
-     null
     ]
    ],
    "index": [
@@ -948,7 +934,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     1598610000.0,
-     943979000.0,
-     711801000.0,
-     703462000.0,
-     null
-    ],
-    [
      1341900000.0,
      718918000.0,
      447370000.0,
@@ -1312,13 +1289,6 @@
      5914496000.0,
      5533797000.0,
      null
-    ],
-    [
-     7345425000.0,
-     6472892000.0,
-     5914496000.0,
-     5533797000.0,
-     null
     ]
    ],
    "index": [
@@ -1330,7 +1300,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1366,12 +1335,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:06:54Z",
+ "fetched_at": "2026-12-10T04:58:16Z",
  "key": "statements|yahoo|VENUSREM|annual|v1",
  "version": "v1"
 }

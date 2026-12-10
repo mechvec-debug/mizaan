@@ -680,12 +680,6 @@
      3503229000.0
     ],
     [
-     930891000.0,
-     1186143000.0,
-     991075000.0,
-     797924000.0
-    ],
-    [
      843296000.0,
      1102806000.0,
      860488000.0,
@@ -918,12 +912,6 @@
      7976276000.0,
      7476394000.0,
      7201875000.0
-    ],
-    [
-     8543771000.0,
-     7976276000.0,
-     7476394000.0,
-     7201875000.0
     ]
    ],
    "index": [
@@ -935,7 +923,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -974,7 +961,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1036,12 +1022,6 @@
      3503229000.0
     ],
     [
-     930891000.0,
-     1186143000.0,
-     991075000.0,
-     797924000.0
-    ],
-    [
      843296000.0,
      1102806000.0,
      860488000.0,
@@ -1274,12 +1254,6 @@
      7976276000.0,
      7476394000.0,
      7201875000.0
-    ],
-    [
-     8543771000.0,
-     7976276000.0,
-     7476394000.0,
-     7201875000.0
     ]
    ],
    "index": [
@@ -1291,7 +1265,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1330,12 +1303,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:01:32Z",
+ "fetched_at": "2026-12-10T04:52:48Z",
  "key": "statements|yahoo|TTKHLTCARE|annual|v1",
  "version": "v1"
 }

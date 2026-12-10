@@ -682,13 +682,6 @@
      null
     ],
     [
-     70927900000.0,
-     86166500000.0,
-     78003800000.0,
-     41884100000.0,
-     null
-    ],
-    [
      35223800000.0,
      63196100000.0,
      61724800000.0,
@@ -967,13 +960,6 @@
      325297900000.0,
      309828300000.0,
      null
-    ],
-    [
-     399694000000.0,
-     336540700000.0,
-     325297900000.0,
-     309828300000.0,
-     null
     ]
    ],
    "index": [
@@ -985,7 +971,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1025,7 +1010,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1096,13 +1080,6 @@
      null
     ],
     [
-     70927900000.0,
-     86166500000.0,
-     78003800000.0,
-     41884100000.0,
-     null
-    ],
-    [
      35223800000.0,
      63196100000.0,
      61724800000.0,
@@ -1381,13 +1358,6 @@
      325297900000.0,
      309828300000.0,
      null
-    ],
-    [
-     399694000000.0,
-     336540700000.0,
-     325297900000.0,
-     309828300000.0,
-     null
     ]
    ],
    "index": [
@@ -1399,7 +1369,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1439,12 +1408,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:06:36Z",
+ "fetched_at": "2026-12-10T01:57:46Z",
  "key": "statements|yahoo|AMBUJACEM|annual|v1",
  "version": "v1"
 }

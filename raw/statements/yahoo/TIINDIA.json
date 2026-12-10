@@ -777,13 +777,6 @@
      null
     ],
     [
-     25733000000.0,
-     22071100000.0,
-     21998800000.0,
-     20187700000.0,
-     null
-    ],
-    [
      19090200000.0,
      17148900000.0,
      17460600000.0,
@@ -1076,13 +1069,6 @@
      163349200000.0,
      144309500000.0,
      null
-    ],
-    [
-     222211800000.0,
-     189151400000.0,
-     163349200000.0,
-     144309500000.0,
-     null
     ]
    ],
    "index": [
@@ -1094,7 +1080,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1136,7 +1121,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1207,13 +1191,6 @@
      null
     ],
     [
-     25733000000.0,
-     22071100000.0,
-     21998800000.0,
-     20187700000.0,
-     null
-    ],
-    [
      19090200000.0,
      17148900000.0,
      17460600000.0,
@@ -1506,13 +1483,6 @@
      163349200000.0,
      144309500000.0,
      null
-    ],
-    [
-     222211800000.0,
-     189151400000.0,
-     163349200000.0,
-     144309500000.0,
-     null
     ]
    ],
    "index": [
@@ -1524,7 +1494,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1566,12 +1535,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:58:22Z",
+ "fetched_at": "2026-12-10T04:49:38Z",
  "key": "statements|yahoo|TIINDIA|annual|v1",
  "version": "v1"
 }

@@ -697,13 +697,6 @@
      null
     ],
     [
-     474693000.0,
-     342624000.0,
-     544716000.0,
-     655030000.0,
-     null
-    ],
-    [
      316838000.0,
      185047000.0,
      436779000.0,
@@ -961,13 +954,6 @@
      6854980000.0,
      7785870000.0,
      null
-    ],
-    [
-     7348360000.0,
-     6277944000.0,
-     6854980000.0,
-     7785870000.0,
-     null
     ]
    ],
    "index": [
@@ -979,7 +965,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     474693000.0,
-     342624000.0,
-     544716000.0,
-     655030000.0,
-     null
-    ],
-    [
      316838000.0,
      185047000.0,
      436779000.0,
@@ -1351,13 +1328,6 @@
      6854980000.0,
      7785870000.0,
      null
-    ],
-    [
-     7348360000.0,
-     6277944000.0,
-     6854980000.0,
-     7785870000.0,
-     null
     ]
    ],
    "index": [
@@ -1369,7 +1339,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1406,12 +1375,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:24:06Z",
+ "fetched_at": "2026-12-10T02:15:16Z",
  "key": "statements|yahoo|BIRLACABLE|annual|v1",
  "version": "v1"
 }

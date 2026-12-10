@@ -638,12 +638,6 @@
      4274600000.0
     ],
     [
-     12527790000.0,
-     9988520000.0,
-     7116250000.0,
-     3072060000.0
-    ],
-    [
      8728670000.0,
      6988620000.0,
      4900930000.0,
@@ -870,12 +864,6 @@
      14942580000.0,
      13895810000.0,
      9285670000.0
-    ],
-    [
-     19084170000.0,
-     14942580000.0,
-     13895810000.0,
-     9285670000.0
     ]
    ],
    "index": [
@@ -887,7 +875,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -925,7 +912,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -987,12 +973,6 @@
      4274600000.0
     ],
     [
-     12527790000.0,
-     9988520000.0,
-     7116250000.0,
-     3072060000.0
-    ],
-    [
      8728670000.0,
      6988620000.0,
      4900930000.0,
@@ -1219,12 +1199,6 @@
      14942580000.0,
      13895810000.0,
      9285670000.0
-    ],
-    [
-     19084170000.0,
-     14942580000.0,
-     13895810000.0,
-     9285670000.0
     ]
    ],
    "index": [
@@ -1236,7 +1210,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1274,12 +1247,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:33:58Z",
+ "fetched_at": "2026-12-10T02:25:08Z",
  "key": "statements|yahoo|CLEANMAX|annual|v1",
  "version": "v1"
 }

@@ -801,13 +801,6 @@
      null
     ],
     [
-     72248100000.0,
-     70978800000.0,
-     61399900000.0,
-     39860300000.0,
-     null
-    ],
-    [
      54641600000.0,
      55066800000.0,
      46480800000.0,
@@ -1093,13 +1086,6 @@
      287045000000.0,
      246171300000.0,
      null
-    ],
-    [
-     333847400000.0,
-     313781300000.0,
-     287045000000.0,
-     246171300000.0,
-     null
     ]
    ],
    "index": [
@@ -1111,7 +1097,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1152,7 +1137,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1223,13 +1207,6 @@
      null
     ],
     [
-     72248100000.0,
-     70978800000.0,
-     61399900000.0,
-     39860300000.0,
-     null
-    ],
-    [
      54641600000.0,
      55066800000.0,
      46480800000.0,
@@ -1515,13 +1492,6 @@
      287045000000.0,
      246171300000.0,
      null
-    ],
-    [
-     333847400000.0,
-     313781300000.0,
-     287045000000.0,
-     246171300000.0,
-     null
     ]
    ],
    "index": [
@@ -1533,7 +1503,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1574,12 +1543,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:15:08Z",
+ "fetched_at": "2026-12-10T02:06:18Z",
  "key": "statements|yahoo|AUROPHARMA|annual|v1",
  "version": "v1"
 }

@@ -728,12 +728,6 @@
      52973500000.0
     ],
     [
-     10573900000.0,
-     17109800000.0,
-     17808800000.0,
-     8439700000.0
-    ],
-    [
      8292700000.0,
      15092800000.0,
      15904200000.0,
@@ -948,12 +942,6 @@
      77870400000.0,
      77684600000.0,
      75052200000.0
-    ],
-    [
-     80226500000.0,
-     77870400000.0,
-     77684600000.0,
-     75052200000.0
     ]
    ],
    "index": [
@@ -965,7 +953,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1001,7 +988,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,12 +1049,6 @@
      52973500000.0
     ],
     [
-     10573900000.0,
-     17109800000.0,
-     17808800000.0,
-     8439700000.0
-    ],
-    [
      8292700000.0,
      15092800000.0,
      15904200000.0,
@@ -1283,12 +1263,6 @@
      77870400000.0,
      77684600000.0,
      75052200000.0
-    ],
-    [
-     80226500000.0,
-     77870400000.0,
-     77684600000.0,
-     75052200000.0
     ]
    ],
    "index": [
@@ -1300,7 +1274,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1336,12 +1309,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:31:42Z",
+ "fetched_at": "2026-12-10T03:22:58Z",
  "key": "statements|yahoo|KANSAINER|annual|v1",
  "version": "v1"
 }

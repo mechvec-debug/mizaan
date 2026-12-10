@@ -561,12 +561,6 @@
      461720000.0
     ],
     [
-     -96820000.0,
-     91790000.0,
-     65210000.0,
-     60120000.0
-    ],
-    [
      -130470000.0,
      57070000.0,
      36820000.0,
@@ -787,12 +781,6 @@
      626350000.0,
      498810000.0,
      679450000.0
-    ],
-    [
-     494000000.0,
-     626350000.0,
-     498810000.0,
-     679450000.0
     ]
    ],
    "index": [
@@ -804,7 +792,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -841,7 +828,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -903,12 +889,6 @@
      461720000.0
     ],
     [
-     -96820000.0,
-     91790000.0,
-     65210000.0,
-     60120000.0
-    ],
-    [
      -130470000.0,
      57070000.0,
      36820000.0,
@@ -1129,12 +1109,6 @@
      626350000.0,
      498810000.0,
      679450000.0
-    ],
-    [
-     494000000.0,
-     626350000.0,
-     498810000.0,
-     679450000.0
     ]
    ],
    "index": [
@@ -1146,7 +1120,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1183,12 +1156,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:20:56Z",
+ "fetched_at": "2026-12-10T05:12:13Z",
  "key": "statements|yahoo|MVELECTRO|annual|v1",
  "version": "v1"
 }

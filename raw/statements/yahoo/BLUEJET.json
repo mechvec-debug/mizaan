@@ -697,13 +697,6 @@
      null
     ],
     [
-     3627520000.0,
-     4239840000.0,
-     2483450000.0,
-     2430420000.0,
-     null
-    ],
-    [
      3387500000.0,
      4061950000.0,
      2202540000.0,
@@ -961,13 +954,6 @@
      7103160000.0,
      7205300000.0,
      null
-    ],
-    [
-     9444330000.0,
-     10260950000.0,
-     7103160000.0,
-     7205300000.0,
-     null
     ]
    ],
    "index": [
@@ -979,7 +965,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     3627520000.0,
-     4239840000.0,
-     2483450000.0,
-     2430420000.0,
-     null
-    ],
-    [
      3387500000.0,
      4061950000.0,
      2202540000.0,
@@ -1351,13 +1328,6 @@
      7103160000.0,
      7205300000.0,
      null
-    ],
-    [
-     9444330000.0,
-     10260950000.0,
-     7103160000.0,
-     7205300000.0,
-     null
     ]
    ],
    "index": [
@@ -1369,7 +1339,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1406,12 +1375,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:25:44Z",
+ "fetched_at": "2026-12-10T02:16:54Z",
  "key": "statements|yahoo|BLUEJET|annual|v1",
  "version": "v1"
 }

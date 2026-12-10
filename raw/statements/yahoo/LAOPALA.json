@@ -673,13 +673,6 @@
      null
     ],
     [
-     1419603000.0,
-     1516628000.0,
-     1746278000.0,
-     1877371000.0,
-     null
-    ],
-    [
      1211037000.0,
      1333474000.0,
      1529448000.0,
@@ -937,13 +930,6 @@
      3626746000.0,
      4499171000.0,
      null
-    ],
-    [
-     3054129000.0,
-     3240954000.0,
-     3626746000.0,
-     4499171000.0,
-     null
     ]
    ],
    "index": [
@@ -955,7 +941,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -992,7 +977,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1063,13 +1047,6 @@
      null
     ],
     [
-     1419603000.0,
-     1516628000.0,
-     1746278000.0,
-     1877371000.0,
-     null
-    ],
-    [
      1211037000.0,
      1333474000.0,
      1529448000.0,
@@ -1327,13 +1304,6 @@
      3626746000.0,
      4499171000.0,
      null
-    ],
-    [
-     3054129000.0,
-     3240954000.0,
-     3626746000.0,
-     4499171000.0,
-     null
     ]
    ],
    "index": [
@@ -1345,7 +1315,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1351,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:39:42Z",
+ "fetched_at": "2026-12-10T03:30:58Z",
  "key": "statements|yahoo|LAOPALA|annual|v1",
  "version": "v1"
 }

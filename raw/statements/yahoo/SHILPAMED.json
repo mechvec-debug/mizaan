@@ -777,13 +777,6 @@
      null
     ],
     [
-     4616300000.0,
-     3108600000.0,
-     2459242000.0,
-     1134743000.0,
-     null
-    ],
-    [
      3419100000.0,
      1978700000.0,
      1380543000.0,
@@ -1052,13 +1045,6 @@
     [
      15379900000.0,
      12847900000.0,
-     11516030000.0,
-     10434464000.0,
-     null
-    ],
-    [
-     15379900000.0,
-     12847900000.0,
      11508368000.0,
      10434464000.0,
      null
@@ -1073,7 +1059,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1112,7 +1097,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1183,13 +1167,6 @@
      null
     ],
     [
-     4616300000.0,
-     3108600000.0,
-     2459242000.0,
-     1134743000.0,
-     null
-    ],
-    [
      3419100000.0,
      1978700000.0,
      1380543000.0,
@@ -1458,13 +1435,6 @@
     [
      15379900000.0,
      12847900000.0,
-     11516030000.0,
-     10434464000.0,
-     null
-    ],
-    [
-     15379900000.0,
-     12847900000.0,
      11508368000.0,
      10434464000.0,
      null
@@ -1479,7 +1449,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1518,12 +1487,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:37:14Z",
+ "fetched_at": "2026-12-10T04:28:30Z",
  "key": "statements|yahoo|SHILPAMED|annual|v1",
  "version": "v1"
 }

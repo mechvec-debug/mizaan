@@ -736,12 +736,6 @@
      29623271000.0
     ],
     [
-     38522600000.0,
-     35584400000.0,
-     28240100000.0,
-     20374322000.0
-    ],
-    [
      29660800000.0,
      29372200000.0,
      24257600000.0,
@@ -980,12 +974,6 @@
      122074400000.0,
      102592900000.0,
      87494330000.0
-    ],
-    [
-     142776400000.0,
-     122074400000.0,
-     102592900000.0,
-     87494330000.0
     ]
    ],
    "index": [
@@ -997,7 +985,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1037,7 +1024,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1099,12 +1085,6 @@
      29623271000.0
     ],
     [
-     38522600000.0,
-     35584400000.0,
-     28240100000.0,
-     20374322000.0
-    ],
-    [
      29660800000.0,
      29372200000.0,
      24257600000.0,
@@ -1343,12 +1323,6 @@
      122074400000.0,
      102592900000.0,
      87494330000.0
-    ],
-    [
-     142776400000.0,
-     122074400000.0,
-     102592900000.0,
-     87494330000.0
     ]
    ],
    "index": [
@@ -1360,7 +1334,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1400,12 +1373,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:46:32Z",
+ "fetched_at": "2026-12-10T03:37:48Z",
  "key": "statements|yahoo|MANKIND|annual|v1",
  "version": "v1"
 }

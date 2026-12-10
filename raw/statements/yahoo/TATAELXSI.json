@@ -657,13 +657,6 @@
      null
     ],
     [
-     9351377000.0,
-     11522562000.0,
-     11683861000.0,
-     10350887000.0,
-     null
-    ],
-    [
      8413380000.0,
      10473854000.0,
      10689367000.0,
@@ -914,13 +907,6 @@
      35521457000.0,
      31447225000.0,
      null
-    ],
-    [
-     37574237000.0,
-     37290483000.0,
-     35521457000.0,
-     31447225000.0,
-     null
     ]
    ],
    "index": [
@@ -932,7 +918,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -968,7 +953,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1039,13 +1023,6 @@
      null
     ],
     [
-     9351377000.0,
-     11522562000.0,
-     11683861000.0,
-     10350887000.0,
-     null
-    ],
-    [
      8413380000.0,
      10473854000.0,
      10689367000.0,
@@ -1296,13 +1273,6 @@
      35521457000.0,
      31447225000.0,
      null
-    ],
-    [
-     37574237000.0,
-     37290483000.0,
-     35521457000.0,
-     31447225000.0,
-     null
     ]
    ],
    "index": [
@@ -1314,7 +1284,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1350,12 +1319,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:54:24Z",
+ "fetched_at": "2026-12-10T04:45:40Z",
  "key": "statements|yahoo|TATAELXSI|annual|v1",
  "version": "v1"
 }

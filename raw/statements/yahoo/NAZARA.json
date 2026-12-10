@@ -713,13 +713,6 @@
      null
     ],
     [
-     2983200000.0,
-     2055000000.0,
-     1772300000.0,
-     1506700000.0,
-     null
-    ],
-    [
      677600000.0,
      878100000.0,
      1102400000.0,
@@ -1005,13 +998,6 @@
      11382800000.0,
      10910200000.0,
      null
-    ],
-    [
-     18289800000.0,
-     16239100000.0,
-     11382800000.0,
-     10910200000.0,
-     null
     ]
    ],
    "index": [
@@ -1023,7 +1009,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     2983200000.0,
-     2055000000.0,
-     1772300000.0,
-     1506700000.0,
-     null
-    ],
-    [
      677600000.0,
      878100000.0,
      1102400000.0,
@@ -1427,13 +1404,6 @@
      11382800000.0,
      10910200000.0,
      null
-    ],
-    [
-     18289800000.0,
-     16239100000.0,
-     11382800000.0,
-     10910200000.0,
-     null
     ]
    ],
    "index": [
@@ -1445,7 +1415,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:57:14Z",
+ "fetched_at": "2026-12-10T03:48:30Z",
  "key": "statements|yahoo|NAZARA|annual|v1",
  "version": "v1"
 }

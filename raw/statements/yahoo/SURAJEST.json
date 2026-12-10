@@ -713,13 +713,6 @@
      null
     ],
     [
-     2193405000.0,
-     2049644000.0,
-     2323840000.0,
-     1499590000.0,
-     null
-    ],
-    [
      2146736000.0,
      1999994000.0,
      2300940000.0,
@@ -984,13 +977,6 @@
      4122140000.0,
      3057440000.0,
      null
-    ],
-    [
-     5456188000.0,
-     5391038000.0,
-     4122140000.0,
-     3057440000.0,
-     null
     ]
    ],
    "index": [
@@ -1002,7 +988,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     2193405000.0,
-     2049644000.0,
-     2323840000.0,
-     1499590000.0,
-     null
-    ],
-    [
      2146736000.0,
      1999994000.0,
      2300940000.0,
@@ -1382,13 +1359,6 @@
      4122140000.0,
      3057440000.0,
      null
-    ],
-    [
-     5456188000.0,
-     5391038000.0,
-     4122140000.0,
-     3057440000.0,
-     null
     ]
    ],
    "index": [
@@ -1400,7 +1370,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:50:20Z",
+ "fetched_at": "2026-12-10T04:41:36Z",
  "key": "statements|yahoo|SURAJEST|annual|v1",
  "version": "v1"
 }

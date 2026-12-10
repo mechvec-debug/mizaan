@@ -785,13 +785,6 @@
      null
     ],
     [
-     27062000000.0,
-     29239400000.0,
-     20570000000.0,
-     8625300000.0,
-     null
-    ],
-    [
      23516500000.0,
      25728700000.0,
      17091300000.0,
@@ -1063,13 +1056,6 @@
      168956100000.0,
      94870600000.0,
      null
-    ],
-    [
-     162092200000.0,
-     133218200000.0,
-     168956100000.0,
-     94870600000.0,
-     null
     ]
    ],
    "index": [
@@ -1081,7 +1067,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1120,7 +1105,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1191,13 +1175,6 @@
      null
     ],
     [
-     27062000000.0,
-     29239400000.0,
-     20570000000.0,
-     8625300000.0,
-     null
-    ],
-    [
      23516500000.0,
      25728700000.0,
      17091300000.0,
@@ -1469,13 +1446,6 @@
      168956100000.0,
      94870600000.0,
      null
-    ],
-    [
-     162092200000.0,
-     133218200000.0,
-     168956100000.0,
-     94870600000.0,
-     null
     ]
    ],
    "index": [
@@ -1487,7 +1457,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1526,12 +1495,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:12:48Z",
+ "fetched_at": "2026-12-10T05:04:10Z",
  "key": "statements|yahoo|WELCORP|annual|v1",
  "version": "v1"
 }

@@ -697,13 +697,6 @@
      null
     ],
     [
-     555402000.0,
-     511425000.0,
-     440978000.0,
-     457114000.0,
-     null
-    ],
-    [
      455779000.0,
      414431000.0,
      344060000.0,
@@ -975,13 +968,6 @@
      2491402000.0,
      2383993000.0,
      null
-    ],
-    [
-     2999612000.0,
-     2764662000.0,
-     2491402000.0,
-     2383993000.0,
-     null
     ]
    ],
    "index": [
@@ -993,7 +979,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     555402000.0,
-     511425000.0,
-     440978000.0,
-     457114000.0,
-     null
-    ],
-    [
      455779000.0,
      414431000.0,
      344060000.0,
@@ -1381,13 +1358,6 @@
      2491402000.0,
      2383993000.0,
      null
-    ],
-    [
-     2999612000.0,
-     2764662000.0,
-     2491402000.0,
-     2383993000.0,
-     null
     ]
    ],
    "index": [
@@ -1399,7 +1369,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:21:08Z",
+ "fetched_at": "2026-12-10T05:12:24Z",
  "key": "statements|yahoo|PRADPME|annual|v1",
  "version": "v1"
 }

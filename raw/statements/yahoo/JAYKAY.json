@@ -745,13 +745,6 @@
      null
     ],
     [
-     2412451000.0,
-     167267000.0,
-     173856000.0,
-     136964000.0,
-     null
-    ],
-    [
      2257512000.0,
      120549000.0,
      146768000.0,
@@ -1023,13 +1016,6 @@
      526619000.0,
      469553000.0,
      null
-    ],
-    [
-     2396490000.0,
-     806398000.0,
-     526619000.0,
-     469553000.0,
-     null
     ]
    ],
    "index": [
@@ -1041,7 +1027,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     2412451000.0,
-     167267000.0,
-     173856000.0,
-     136964000.0,
-     null
-    ],
-    [
      2257512000.0,
      120549000.0,
      146768000.0,
@@ -1429,13 +1406,6 @@
      526619000.0,
      469553000.0,
      null
-    ],
-    [
-     2396490000.0,
-     806398000.0,
-     526619000.0,
-     469553000.0,
-     null
     ]
    ],
    "index": [
@@ -1447,7 +1417,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:25:18Z",
+ "fetched_at": "2026-12-10T03:16:34Z",
  "key": "statements|yahoo|JAYKAY|annual|v1",
  "version": "v1"
 }

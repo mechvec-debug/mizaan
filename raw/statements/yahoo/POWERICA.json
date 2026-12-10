@@ -631,12 +631,6 @@
      15682800000.0
     ],
     [
-     4287100000.0,
-     3886900000.0,
-     4841700000.0,
-     3512800000.0
-    ],
-    [
      3119300000.0,
      2722300000.0,
      3561900000.0,
@@ -869,12 +863,6 @@
      26425700000.0,
      21993900000.0,
      23606800000.0
-    ],
-    [
-     30015600000.0,
-     26425700000.0,
-     21993900000.0,
-     23606800000.0
     ]
    ],
    "index": [
@@ -886,7 +874,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -925,7 +912,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -987,12 +973,6 @@
      15682800000.0
     ],
     [
-     4287100000.0,
-     3886900000.0,
-     4841700000.0,
-     3512800000.0
-    ],
-    [
      3119300000.0,
      2722300000.0,
      3561900000.0,
@@ -1225,12 +1205,6 @@
      26425700000.0,
      21993900000.0,
      23606800000.0
-    ],
-    [
-     30015600000.0,
-     26425700000.0,
-     21993900000.0,
-     23606800000.0
     ]
    ],
    "index": [
@@ -1242,7 +1216,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1281,12 +1254,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:14:08Z",
+ "fetched_at": "2026-12-10T04:05:24Z",
  "key": "statements|yahoo|POWERICA|annual|v1",
  "version": "v1"
 }

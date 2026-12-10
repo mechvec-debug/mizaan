@@ -761,13 +761,6 @@
      null
     ],
     [
-     7287000000.0,
-     6040000000.0,
-     5283000000.0,
-     4738000000.0,
-     null
-    ],
-    [
      4992000000.0,
      3997000000.0,
      3625000000.0,
@@ -1046,13 +1039,6 @@
      45801000000.0,
      42279000000.0,
      null
-    ],
-    [
-     60661000000.0,
-     49645000000.0,
-     45801000000.0,
-     42279000000.0,
-     null
     ]
    ],
    "index": [
@@ -1064,7 +1050,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1104,7 +1089,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1175,13 +1159,6 @@
      null
     ],
     [
-     7287000000.0,
-     6040000000.0,
-     5283000000.0,
-     4738000000.0,
-     null
-    ],
-    [
      4992000000.0,
      3997000000.0,
      3625000000.0,
@@ -1460,13 +1437,6 @@
      45801000000.0,
      42279000000.0,
      null
-    ],
-    [
-     60661000000.0,
-     49645000000.0,
-     45801000000.0,
-     42279000000.0,
-     null
     ]
    ],
    "index": [
@@ -1478,7 +1448,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1518,12 +1487,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:51:30Z",
+ "fetched_at": "2026-12-10T03:42:46Z",
  "key": "statements|yahoo|MINDACORP|annual|v1",
  "version": "v1"
 }

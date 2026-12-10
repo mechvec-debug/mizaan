@@ -672,12 +672,6 @@
      8390600000.0
     ],
     [
-     2243258000.0,
-     2167156000.0,
-     1520633000.0,
-     2058500000.0
-    ],
-    [
      1979632000.0,
      1897254000.0,
      1262740000.0,
@@ -910,12 +904,6 @@
      11616671000.0,
      10333690000.0,
      12343400000.0
-    ],
-    [
-     12217851000.0,
-     11616671000.0,
-     10333690000.0,
-     12343400000.0
     ]
    ],
    "index": [
@@ -927,7 +915,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -966,7 +953,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1028,12 +1014,6 @@
      8390600000.0
     ],
     [
-     2243258000.0,
-     2167156000.0,
-     1520633000.0,
-     2058500000.0
-    ],
-    [
      1979632000.0,
      1897254000.0,
      1262740000.0,
@@ -1266,12 +1246,6 @@
      11616671000.0,
      10333690000.0,
      12343400000.0
-    ],
-    [
-     12217851000.0,
-     11616671000.0,
-     10333690000.0,
-     12343400000.0
     ]
    ],
    "index": [
@@ -1283,7 +1257,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1322,12 +1295,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:22:36Z",
+ "fetched_at": "2026-12-10T02:13:46Z",
  "key": "statements|yahoo|BHARATRAS|annual|v1",
  "version": "v1"
 }

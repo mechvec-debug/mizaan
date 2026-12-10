@@ -624,12 +624,6 @@
      6386640000.0
     ],
     [
-     4195470000.0,
-     3782380000.0,
-     3676920000.0,
-     2792980000.0
-    ],
-    [
      3431620000.0,
      3163310000.0,
      3085140000.0,
@@ -862,12 +856,6 @@
      16532640000.0,
      15535080000.0,
      13617870000.0
-    ],
-    [
-     19519840000.0,
-     16532640000.0,
-     15535080000.0,
-     13617870000.0
     ]
    ],
    "index": [
@@ -879,7 +867,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -918,7 +905,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -980,12 +966,6 @@
      6386640000.0
     ],
     [
-     4195470000.0,
-     3782380000.0,
-     3676920000.0,
-     2792980000.0
-    ],
-    [
      3431620000.0,
      3163310000.0,
      3085140000.0,
@@ -1218,12 +1198,6 @@
      16532640000.0,
      15535080000.0,
      13617870000.0
-    ],
-    [
-     19519840000.0,
-     16532640000.0,
-     15535080000.0,
-     13617870000.0
     ]
    ],
    "index": [
@@ -1235,7 +1209,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1274,12 +1247,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:00:14Z",
+ "fetched_at": "2026-12-10T03:51:30Z",
  "key": "statements|yahoo|NIITMTS|annual|v1",
  "version": "v1"
 }

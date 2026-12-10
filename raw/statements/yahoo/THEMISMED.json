@@ -720,12 +720,6 @@
      1209968000.0
     ],
     [
-     211430000.0,
-     580959000.0,
-     733170000.0,
-     909999000.0
-    ],
-    [
      108219000.0,
      481672000.0,
      610707000.0,
@@ -946,12 +940,6 @@
      4000801000.0,
      3766324000.0,
      3444550000.0
-    ],
-    [
-     3398267000.0,
-     4000801000.0,
-     3766324000.0,
-     3444550000.0
     ]
    ],
    "index": [
@@ -963,7 +951,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +987,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1062,12 +1048,6 @@
      1209968000.0
     ],
     [
-     211430000.0,
-     580959000.0,
-     733170000.0,
-     909999000.0
-    ],
-    [
      108219000.0,
      481672000.0,
      610707000.0,
@@ -1288,12 +1268,6 @@
      4000801000.0,
      3766324000.0,
      3444550000.0
-    ],
-    [
-     3398267000.0,
-     4000801000.0,
-     3766324000.0,
-     3444550000.0
     ]
    ],
    "index": [
@@ -1305,7 +1279,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1342,12 +1315,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:57:52Z",
+ "fetched_at": "2026-12-10T04:49:08Z",
  "key": "statements|yahoo|THEMISMED|annual|v1",
  "version": "v1"
 }

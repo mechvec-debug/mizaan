@@ -713,13 +713,6 @@
      null
     ],
     [
-     83688400000.0,
-     68288000000.0,
-     59239300000.0,
-     46658800000.0,
-     null
-    ],
-    [
      75138500000.0,
      60042100000.0,
      51665700000.0,
@@ -977,13 +970,6 @@
      375990300000.0,
      337377200000.0,
      null
-    ],
-    [
-     470483900000.0,
-     407124800000.0,
-     375990300000.0,
-     337377200000.0,
-     null
     ]
    ],
    "index": [
@@ -995,7 +981,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     83688400000.0,
-     68288000000.0,
-     59239300000.0,
-     46658800000.0,
-     null
-    ],
-    [
      75138500000.0,
      60042100000.0,
      51665700000.0,
@@ -1367,13 +1344,6 @@
      375990300000.0,
      337377200000.0,
      null
-    ],
-    [
-     470483900000.0,
-     407124800000.0,
-     375990300000.0,
-     337377200000.0,
-     null
     ]
    ],
    "index": [
@@ -1385,7 +1355,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:09:18Z",
+ "fetched_at": "2026-12-10T03:00:28Z",
  "key": "statements|yahoo|HEROMOTOCO|annual|v1",
  "version": "v1"
 }

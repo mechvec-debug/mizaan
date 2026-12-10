@@ -737,13 +737,6 @@
      null
     ],
     [
-     3133400000.0,
-     2453600000.0,
-     2151800000.0,
-     2869600000.0,
-     null
-    ],
-    [
      2179800000.0,
      1308700000.0,
      1183700000.0,
@@ -1001,13 +994,6 @@
      25503000000.0,
      26563600000.0,
      null
-    ],
-    [
-     31611000000.0,
-     27736200000.0,
-     25503000000.0,
-     26563600000.0,
-     null
     ]
    ],
    "index": [
@@ -1019,7 +1005,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1056,7 +1041,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1127,13 +1111,6 @@
      null
     ],
     [
-     3133400000.0,
-     2453600000.0,
-     2151800000.0,
-     2869600000.0,
-     null
-    ],
-    [
      2179800000.0,
      1308700000.0,
      1183700000.0,
@@ -1391,13 +1368,6 @@
      25503000000.0,
      26563600000.0,
      null
-    ],
-    [
-     31611000000.0,
-     27736200000.0,
-     25503000000.0,
-     26563600000.0,
-     null
     ]
    ],
    "index": [
@@ -1409,7 +1379,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:31:46Z",
+ "fetched_at": "2026-12-10T04:23:02Z",
  "key": "statements|yahoo|SANGAMIND|annual|v1",
  "version": "v1"
 }

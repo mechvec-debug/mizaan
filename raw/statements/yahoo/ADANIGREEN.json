@@ -761,13 +761,6 @@
      null
     ],
     [
-     112330000000.0,
-     95500000000.0,
-     77630000000.0,
-     53610000000.0,
-     null
-    ],
-    [
      78610000000.0,
      70520000000.0,
      58600000000.0,
@@ -1039,13 +1032,6 @@
      92200000000.0,
      77750000000.0,
      null
-    ],
-    [
-     123260000000.0,
-     110470000000.0,
-     92200000000.0,
-     77750000000.0,
-     null
     ]
    ],
    "index": [
@@ -1057,7 +1043,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1096,7 +1081,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1167,13 +1151,6 @@
      null
     ],
     [
-     112330000000.0,
-     95500000000.0,
-     77630000000.0,
-     53610000000.0,
-     null
-    ],
-    [
      78610000000.0,
      70520000000.0,
      58600000000.0,
@@ -1445,13 +1422,6 @@
      92200000000.0,
      77750000000.0,
      null
-    ],
-    [
-     123260000000.0,
-     110470000000.0,
-     92200000000.0,
-     77750000000.0,
-     null
     ]
    ],
    "index": [
@@ -1463,7 +1433,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1502,12 +1471,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:00:46Z",
+ "fetched_at": "2026-12-10T01:51:56Z",
  "key": "statements|yahoo|ADANIGREEN|annual|v1",
  "version": "v1"
 }

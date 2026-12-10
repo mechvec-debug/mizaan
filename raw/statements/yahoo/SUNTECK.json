@@ -697,13 +697,6 @@
      null
     ],
     [
-     3415556000.0,
-     2368053000.0,
-     1719098000.0,
-     977196000.0,
-     null
-    ],
-    [
      3270750000.0,
      2239305000.0,
      1623766000.0,
@@ -975,13 +968,6 @@
      5592240000.0,
      3523017000.0,
      null
-    ],
-    [
-     11118567000.0,
-     8477887000.0,
-     5592240000.0,
-     3523017000.0,
-     null
     ]
    ],
    "index": [
@@ -993,7 +979,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     3415556000.0,
-     2368053000.0,
-     1719098000.0,
-     977196000.0,
-     null
-    ],
-    [
      3270750000.0,
      2239305000.0,
      1623766000.0,
@@ -1381,13 +1358,6 @@
      5592240000.0,
      3523017000.0,
      null
-    ],
-    [
-     11118567000.0,
-     8477887000.0,
-     5592240000.0,
-     3523017000.0,
-     null
     ]
    ],
    "index": [
@@ -1399,7 +1369,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1438,12 +1407,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:49:40Z",
+ "fetched_at": "2026-12-10T04:40:56Z",
  "key": "statements|yahoo|SUNTECK|annual|v1",
  "version": "v1"
 }

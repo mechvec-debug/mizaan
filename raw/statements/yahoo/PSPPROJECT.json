@@ -705,13 +705,6 @@
      null
     ],
     [
-     1970950000.0,
-     1867787000.0,
-     2740574000.0,
-     2483279000.0,
-     null
-    ],
-    [
      1105258000.0,
      1141273000.0,
      2091894000.0,
@@ -983,13 +976,6 @@
      24879373000.0,
      19252246000.0,
      null
-    ],
-    [
-     31187171000.0,
-     24932823000.0,
-     24879373000.0,
-     19252246000.0,
-     null
     ]
    ],
    "index": [
@@ -1001,7 +987,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     1970950000.0,
-     1867787000.0,
-     2740574000.0,
-     2483279000.0,
-     null
-    ],
-    [
      1105258000.0,
      1141273000.0,
      2091894000.0,
@@ -1389,13 +1366,6 @@
      24879373000.0,
      19252246000.0,
      null
-    ],
-    [
-     31187171000.0,
-     24932823000.0,
-     24879373000.0,
-     19252246000.0,
-     null
     ]
    ],
    "index": [
@@ -1407,7 +1377,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:17:32Z",
+ "fetched_at": "2026-12-10T04:08:48Z",
  "key": "statements|yahoo|PSPPROJECT|annual|v1",
  "version": "v1"
 }

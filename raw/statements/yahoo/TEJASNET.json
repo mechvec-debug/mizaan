@@ -681,13 +681,6 @@
      null
     ],
     [
-     -6720400000.0,
-     12795900000.0,
-     3289500000.0,
-     940400000.0,
-     null
-    ],
-    [
      -10747700000.0,
      9264000000.0,
      1465000000.0,
@@ -959,13 +952,6 @@
      23143200000.0,
      9195700000.0,
      null
-    ],
-    [
-     10974700000.0,
-     84549600000.0,
-     23143200000.0,
-     9195700000.0,
-     null
     ]
    ],
    "index": [
@@ -977,7 +963,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     -6720400000.0,
-     12795900000.0,
-     3289500000.0,
-     940400000.0,
-     null
-    ],
-    [
      -10747700000.0,
      9264000000.0,
      1465000000.0,
@@ -1365,13 +1342,6 @@
      23143200000.0,
      9195700000.0,
      null
-    ],
-    [
-     10974700000.0,
-     84549600000.0,
-     23143200000.0,
-     9195700000.0,
-     null
     ]
    ],
    "index": [
@@ -1383,7 +1353,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:56:58Z",
+ "fetched_at": "2026-12-10T04:48:14Z",
  "key": "statements|yahoo|TEJASNET|annual|v1",
  "version": "v1"
 }

@@ -752,12 +752,6 @@
      63764700000.0
     ],
     [
-     50262300000.0,
-     54270200000.0,
-     44179800000.0,
-     47577300000.0
-    ],
-    [
      21994900000.0,
      27987000000.0,
      19483100000.0,
@@ -996,12 +990,6 @@
      229886600000.0,
      207846800000.0,
      178382600000.0
-    ],
-    [
-     247830700000.0,
-     229886600000.0,
-     207846800000.0,
-     178382600000.0
     ]
    ],
    "index": [
@@ -1013,7 +1001,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1053,7 +1040,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1115,12 +1101,6 @@
      63764700000.0
     ],
     [
-     50262300000.0,
-     54270200000.0,
-     44179800000.0,
-     47577300000.0
-    ],
-    [
      21994900000.0,
      27987000000.0,
      19483100000.0,
@@ -1359,12 +1339,6 @@
      229886600000.0,
      207846800000.0,
      178382600000.0
-    ],
-    [
-     247830700000.0,
-     229886600000.0,
-     207846800000.0,
-     178382600000.0
     ]
    ],
    "index": [
@@ -1376,7 +1350,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1416,12 +1389,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:54:04Z",
+ "fetched_at": "2026-12-10T04:45:20Z",
  "key": "statements|yahoo|TATACOMM|annual|v1",
  "version": "v1"
 }

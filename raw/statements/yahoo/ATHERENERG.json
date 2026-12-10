@@ -656,12 +656,6 @@
      16231000000.0
     ],
     [
-     -2738200000.0,
-     -5352700000.0,
-     -8270000000.0,
-     -6887000000.0
-    ],
-    [
      -4467100000.0,
      -7062900000.0,
      -9737000000.0,
@@ -882,12 +876,6 @@
      22506200000.0,
      17511000000.0,
      17796000000.0
-    ],
-    [
-     36625200000.0,
-     22506200000.0,
-     17511000000.0,
-     17796000000.0
     ]
    ],
    "index": [
@@ -899,7 +887,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -936,7 +923,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -998,12 +984,6 @@
      16231000000.0
     ],
     [
-     -2738200000.0,
-     -5352700000.0,
-     -8270000000.0,
-     -6887000000.0
-    ],
-    [
      -4467100000.0,
      -7062900000.0,
      -9737000000.0,
@@ -1224,12 +1204,6 @@
      22506200000.0,
      17511000000.0,
      17796000000.0
-    ],
-    [
-     36625200000.0,
-     22506200000.0,
-     17511000000.0,
-     17796000000.0
     ]
    ],
    "index": [
@@ -1241,7 +1215,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1278,12 +1251,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:14:24Z",
+ "fetched_at": "2026-12-10T02:05:34Z",
  "key": "statements|yahoo|ATHERENERG|annual|v1",
  "version": "v1"
 }

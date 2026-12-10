@@ -687,12 +687,6 @@
      5704820000.0
     ],
     [
-     1335290000.0,
-     610320000.0,
-     1634860000.0,
-     448700000.0
-    ],
-    [
      -41620000.0,
      -423740000.0,
      558010000.0,
@@ -925,12 +919,6 @@
      8979630000.0,
      9411920000.0,
      7914720000.0
-    ],
-    [
-     11980690000.0,
-     8979630000.0,
-     9411920000.0,
-     7914720000.0
     ]
    ],
    "index": [
@@ -942,7 +930,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -981,7 +968,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1043,12 +1029,6 @@
      5704820000.0
     ],
     [
-     1335290000.0,
-     610320000.0,
-     1634860000.0,
-     448700000.0
-    ],
-    [
      -41620000.0,
      -423740000.0,
      558010000.0,
@@ -1281,12 +1261,6 @@
      8979630000.0,
      9411920000.0,
      7914720000.0
-    ],
-    [
-     11980690000.0,
-     8979630000.0,
-     9411920000.0,
-     7914720000.0
     ]
    ],
    "index": [
@@ -1298,7 +1272,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1337,12 +1310,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:02:36Z",
+ "fetched_at": "2026-12-10T01:53:46Z",
  "key": "statements|yahoo|AEQUS|annual|v1",
  "version": "v1"
 }

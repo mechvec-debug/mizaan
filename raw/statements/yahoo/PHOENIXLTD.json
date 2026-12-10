@@ -793,13 +793,6 @@
      null
     ],
     [
-     27788666000.0,
-     23248228000.0,
-     23089957000.0,
-     22404350000.0,
-     null
-    ],
-    [
      24185579000.0,
      19983055000.0,
      20387914000.0,
@@ -1064,13 +1057,6 @@
      38991356000.0,
      26011990000.0,
      null
-    ],
-    [
-     43154648000.0,
-     37193324000.0,
-     38991356000.0,
-     26011990000.0,
-     null
     ]
    ],
    "index": [
@@ -1082,7 +1068,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1120,7 +1105,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1191,13 +1175,6 @@
      null
     ],
     [
-     27788666000.0,
-     23248228000.0,
-     23089957000.0,
-     22404350000.0,
-     null
-    ],
-    [
      24185579000.0,
      19983055000.0,
      20387914000.0,
@@ -1462,13 +1439,6 @@
      38991356000.0,
      26011990000.0,
      null
-    ],
-    [
-     43154648000.0,
-     37193324000.0,
-     38991356000.0,
-     26011990000.0,
-     null
     ]
    ],
    "index": [
@@ -1480,7 +1450,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1518,12 +1487,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:11:18Z",
+ "fetched_at": "2026-12-10T04:02:34Z",
  "key": "statements|yahoo|PHOENIXLTD|annual|v1",
  "version": "v1"
 }

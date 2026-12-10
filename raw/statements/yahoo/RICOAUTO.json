@@ -769,13 +769,6 @@
      null
     ],
     [
-     2241000000.0,
-     1991300000.0,
-     2313000000.0,
-     2370700000.0,
-     null
-    ],
-    [
      1234000000.0,
      975700000.0,
      1128000000.0,
@@ -1040,13 +1033,6 @@
      21254700000.0,
      22589500000.0,
      null
-    ],
-    [
-     24386200000.0,
-     21624900000.0,
-     21254700000.0,
-     22589500000.0,
-     null
     ]
    ],
    "index": [
@@ -1058,7 +1044,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1096,7 +1081,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1167,13 +1151,6 @@
      null
     ],
     [
-     2241000000.0,
-     1991300000.0,
-     2313000000.0,
-     2370700000.0,
-     null
-    ],
-    [
      1234000000.0,
      975700000.0,
      1128000000.0,
@@ -1438,13 +1415,6 @@
      21254700000.0,
      22589500000.0,
      null
-    ],
-    [
-     24386200000.0,
-     21624900000.0,
-     21254700000.0,
-     22589500000.0,
-     null
     ]
    ],
    "index": [
@@ -1456,7 +1426,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1494,12 +1463,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:25:16Z",
+ "fetched_at": "2026-12-10T04:16:32Z",
  "key": "statements|yahoo|RICOAUTO|annual|v1",
  "version": "v1"
 }

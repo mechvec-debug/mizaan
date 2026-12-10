@@ -745,13 +745,6 @@
      null
     ],
     [
-     4472154000.0,
-     2529508000.0,
-     2710764000.0,
-     1463811000.0,
-     null
-    ],
-    [
      2900433000.0,
      1223358000.0,
      1362869000.0,
@@ -988,13 +981,6 @@
      7259674000.0,
      4343312000.0,
      null
-    ],
-    [
-     9427385000.0,
-     6455440000.0,
-     7259674000.0,
-     4343312000.0,
-     null
     ]
    ],
    "index": [
@@ -1006,7 +992,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     4472154000.0,
-     2529508000.0,
-     2710764000.0,
-     1463811000.0,
-     null
-    ],
-    [
      2900433000.0,
      1223358000.0,
      1362869000.0,
@@ -1354,13 +1331,6 @@
      7259674000.0,
      4343312000.0,
      null
-    ],
-    [
-     9427385000.0,
-     6455440000.0,
-     7259674000.0,
-     4343312000.0,
-     null
     ]
    ],
    "index": [
@@ -1372,7 +1342,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1406,12 +1375,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:33:56Z",
+ "fetched_at": "2026-12-10T04:25:12Z",
  "key": "statements|yahoo|SEAMECLTD|annual|v1",
  "version": "v1"
 }

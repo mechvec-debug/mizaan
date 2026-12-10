@@ -728,12 +728,6 @@
      8357200000.0
     ],
     [
-     5816400000.0,
-     6086200000.0,
-     5226200000.0,
-     3567200000.0
-    ],
-    [
      4774000000.0,
      5478600000.0,
      4717000000.0,
@@ -960,12 +954,6 @@
      21970000000.0,
      19065300000.0,
      15013800000.0
-    ],
-    [
-     23370900000.0,
-     21970000000.0,
-     19065300000.0,
-     15013800000.0
     ]
    ],
    "index": [
@@ -977,7 +965,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1015,7 +1002,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1077,12 +1063,6 @@
      8357200000.0
     ],
     [
-     5816400000.0,
-     6086200000.0,
-     5226200000.0,
-     3567200000.0
-    ],
-    [
      4774000000.0,
      5478600000.0,
      4717000000.0,
@@ -1309,12 +1289,6 @@
      21970000000.0,
      19065300000.0,
      15013800000.0
-    ],
-    [
-     23370900000.0,
-     21970000000.0,
-     19065300000.0,
-     15013800000.0
     ]
    ],
    "index": [
@@ -1326,7 +1300,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1364,12 +1337,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:46:14Z",
+ "fetched_at": "2026-12-10T02:37:24Z",
  "key": "statements|yahoo|ELECON|annual|v1",
  "version": "v1"
 }

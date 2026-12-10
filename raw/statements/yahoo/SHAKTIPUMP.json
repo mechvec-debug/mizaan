@@ -705,13 +705,6 @@
      null
     ],
     [
-     4407300000.0,
-     6132100000.0,
-     2229600000.0,
-     620197000.0,
-     null
-    ],
-    [
      4124100000.0,
      5932200000.0,
      2039300000.0,
@@ -969,13 +962,6 @@
      13427500000.0,
      9433498000.0,
      null
-    ],
-    [
-     26615100000.0,
-     24791100000.0,
-     13427500000.0,
-     9433498000.0,
-     null
     ]
    ],
    "index": [
@@ -987,7 +973,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     4407300000.0,
-     6132100000.0,
-     2229600000.0,
-     620197000.0,
-     null
-    ],
-    [
      4124100000.0,
      5932200000.0,
      2039300000.0,
@@ -1359,13 +1336,6 @@
      13427500000.0,
      9433498000.0,
      null
-    ],
-    [
-     26615100000.0,
-     24791100000.0,
-     13427500000.0,
-     9433498000.0,
-     null
     ]
    ],
    "index": [
@@ -1377,7 +1347,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:36:00Z",
+ "fetched_at": "2026-12-10T04:27:16Z",
  "key": "statements|yahoo|SHAKTIPUMP|annual|v1",
  "version": "v1"
 }

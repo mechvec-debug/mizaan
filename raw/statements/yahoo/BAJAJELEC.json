@@ -753,13 +753,6 @@
      null
     ],
     [
-     1067799000.0,
-     3790158000.0,
-     3423833000.0,
-     4189427000.0,
-     null
-    ],
-    [
      -347366000.0,
      2349445000.0,
      2327984000.0,
@@ -1045,13 +1038,6 @@
      46223460000.0,
      48677728000.0,
      null
-    ],
-    [
-     44482817000.0,
-     48159133000.0,
-     46223460000.0,
-     48677728000.0,
-     null
     ]
    ],
    "index": [
@@ -1063,7 +1049,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1104,7 +1089,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1175,13 +1159,6 @@
      null
     ],
     [
-     1067799000.0,
-     3790158000.0,
-     3423833000.0,
-     4189427000.0,
-     null
-    ],
-    [
      -347366000.0,
      2349445000.0,
      2327984000.0,
@@ -1467,13 +1444,6 @@
      46223460000.0,
      48677728000.0,
      null
-    ],
-    [
-     44482817000.0,
-     48159133000.0,
-     46223460000.0,
-     48677728000.0,
-     null
     ]
    ],
    "index": [
@@ -1485,7 +1455,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1526,12 +1495,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:17:48Z",
+ "fetched_at": "2026-12-10T02:08:58Z",
  "key": "statements|yahoo|BAJAJELEC|annual|v1",
  "version": "v1"
 }

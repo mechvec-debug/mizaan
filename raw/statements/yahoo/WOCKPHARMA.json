@@ -721,13 +721,6 @@
      null
     ],
     [
-     6730000000.0,
-     4520000000.0,
-     940000000.0,
-     -810000000.0,
-     null
-    ],
-    [
      4460000000.0,
      2350000000.0,
      -1290000000.0,
@@ -1006,13 +999,6 @@
      27890000000.0,
      26460000000.0,
      null
-    ],
-    [
-     33170000000.0,
-     29150000000.0,
-     27890000000.0,
-     26460000000.0,
-     null
     ]
    ],
    "index": [
@@ -1024,7 +1010,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     6730000000.0,
-     4520000000.0,
-     940000000.0,
-     -810000000.0,
-     null
-    ],
-    [
      4460000000.0,
      2350000000.0,
      -1290000000.0,
@@ -1420,13 +1397,6 @@
      27890000000.0,
      26460000000.0,
      null
-    ],
-    [
-     33170000000.0,
-     29150000000.0,
-     27890000000.0,
-     26460000000.0,
-     null
     ]
    ],
    "index": [
@@ -1438,7 +1408,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1478,12 +1447,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:14:22Z",
+ "fetched_at": "2026-12-10T05:05:44Z",
  "key": "statements|yahoo|WOCKPHARMA|annual|v1",
  "version": "v1"
 }

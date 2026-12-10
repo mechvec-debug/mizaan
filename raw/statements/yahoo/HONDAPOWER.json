@@ -624,12 +624,6 @@
      8002800000.0
     ],
     [
-     1090900000.0,
-     1299600000.0,
-     1443900000.0,
-     1367600000.0
-    ],
-    [
      858500000.0,
      1081600000.0,
      1241700000.0,
@@ -850,12 +844,6 @@
      7887800000.0,
      9779800000.0,
      12280800000.0
-    ],
-    [
-     8589300000.0,
-     7887800000.0,
-     9779800000.0,
-     12280800000.0
     ]
    ],
    "index": [
@@ -867,7 +855,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -904,7 +891,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -966,12 +952,6 @@
      8002800000.0
     ],
     [
-     1090900000.0,
-     1299600000.0,
-     1443900000.0,
-     1367600000.0
-    ],
-    [
      858500000.0,
      1081600000.0,
      1241700000.0,
@@ -1192,12 +1172,6 @@
      7887800000.0,
      9779800000.0,
      12280800000.0
-    ],
-    [
-     8589300000.0,
-     7887800000.0,
-     9779800000.0,
-     12280800000.0
     ]
    ],
    "index": [
@@ -1209,7 +1183,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1246,12 +1219,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:13:12Z",
+ "fetched_at": "2026-12-10T03:04:28Z",
  "key": "statements|yahoo|HONDAPOWER|annual|v1",
  "version": "v1"
 }

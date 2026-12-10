@@ -632,12 +632,6 @@
      2200240000.0
     ],
     [
-     12066480000.0,
-     8926950000.0,
-     7331710000.0,
-     4534570000.0
-    ],
-    [
      3773900000.0,
      2566970000.0,
      2604510000.0,
@@ -852,12 +846,6 @@
      13740560000.0,
      10393640000.0,
      7113920000.0
-    ],
-    [
-     17958050000.0,
-     13740560000.0,
-     10393640000.0,
-     7113920000.0
     ]
    ],
    "index": [
@@ -869,7 +857,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -905,7 +892,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -967,12 +953,6 @@
      2200240000.0
     ],
     [
-     12066480000.0,
-     8926950000.0,
-     7331710000.0,
-     4534570000.0
-    ],
-    [
      3773900000.0,
      2566970000.0,
      2604510000.0,
@@ -1187,12 +1167,6 @@
      13740560000.0,
      10393640000.0,
      7113920000.0
-    ],
-    [
-     17958050000.0,
-     13740560000.0,
-     10393640000.0,
-     7113920000.0
     ]
    ],
    "index": [
@@ -1204,7 +1178,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1240,12 +1213,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:42:00Z",
+ "fetched_at": "2026-12-10T04:33:16Z",
  "key": "statements|yahoo|SMARTWORKS|annual|v1",
  "version": "v1"
 }

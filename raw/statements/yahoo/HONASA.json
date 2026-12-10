@@ -673,13 +673,6 @@
      null
     ],
     [
-     3139500000.0,
-     1465120000.0,
-     1864440000.0,
-     -1099740000.0,
-     null
-    ],
-    [
      2695480000.0,
      1015060000.0,
      1558270000.0,
@@ -958,13 +951,6 @@
      19199040000.0,
      14927480000.0,
      null
-    ],
-    [
-     23919420000.0,
-     20669490000.0,
-     19199040000.0,
-     14927480000.0,
-     null
     ]
    ],
    "index": [
@@ -976,7 +962,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     3139500000.0,
-     1465120000.0,
-     1864440000.0,
-     -1099740000.0,
-     null
-    ],
-    [
      2695480000.0,
      1015060000.0,
      1558270000.0,
@@ -1372,13 +1349,6 @@
      19199040000.0,
      14927480000.0,
      null
-    ],
-    [
-     23919420000.0,
-     20669490000.0,
-     19199040000.0,
-     14927480000.0,
-     null
     ]
    ],
    "index": [
@@ -1390,7 +1360,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:13:02Z",
+ "fetched_at": "2026-12-10T03:04:18Z",
  "key": "statements|yahoo|HONASA|annual|v1",
  "version": "v1"
 }

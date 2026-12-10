@@ -697,13 +697,6 @@
      null
     ],
     [
-     729900000.0,
-     935100000.0,
-     488100000.0,
-     254600000.0,
-     null
-    ],
-    [
      652200000.0,
      861000000.0,
      409700000.0,
@@ -979,13 +972,6 @@
     [
      2003700000.0,
      2432000000.0,
-     1485100000.0,
-     1086900000.0,
-     null
-    ],
-    [
-     2003700000.0,
-     2432000000.0,
      1483500000.0,
      1086900000.0,
      null
@@ -1000,7 +986,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     729900000.0,
-     935100000.0,
-     488100000.0,
-     254600000.0,
-     null
-    ],
-    [
      652200000.0,
      861000000.0,
      409700000.0,
@@ -1393,13 +1370,6 @@
     [
      2003700000.0,
      2432000000.0,
-     1485100000.0,
-     1086900000.0,
-     null
-    ],
-    [
-     2003700000.0,
-     2432000000.0,
      1483500000.0,
      1086900000.0,
      null
@@ -1414,7 +1384,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:11:00Z",
+ "fetched_at": "2026-12-10T02:02:10Z",
  "key": "statements|yahoo|ARROWGREEN|annual|v1",
  "version": "v1"
 }

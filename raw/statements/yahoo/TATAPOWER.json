@@ -801,13 +801,6 @@
      null
     ],
     [
-     163853600000.0,
-     147989700000.0,
-     137683700000.0,
-     129403200000.0,
-     null
-    ],
-    [
      115742700000.0,
      106821100000.0,
      99820000000.0,
@@ -1086,13 +1079,6 @@
      603880300000.0,
      541176100000.0,
      null
-    ],
-    [
-     610486100000.0,
-     641277500000.0,
-     603880300000.0,
-     541176100000.0,
-     null
     ]
    ],
    "index": [
@@ -1104,7 +1090,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1144,7 +1129,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1215,13 +1199,6 @@
      null
     ],
     [
-     163853600000.0,
-     147989700000.0,
-     137683700000.0,
-     129403200000.0,
-     null
-    ],
-    [
      115742700000.0,
      106821100000.0,
      99820000000.0,
@@ -1500,13 +1477,6 @@
      603880300000.0,
      541176100000.0,
      null
-    ],
-    [
-     610486100000.0,
-     641277500000.0,
-     603880300000.0,
-     541176100000.0,
-     null
     ]
    ],
    "index": [
@@ -1518,7 +1488,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1558,12 +1527,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:54:34Z",
+ "fetched_at": "2026-12-10T04:45:50Z",
  "key": "statements|yahoo|TATAPOWER|annual|v1",
  "version": "v1"
 }

@@ -697,13 +697,6 @@
      null
     ],
     [
-     561500000.0,
-     448900000.0,
-     379670000.0,
-     385900000.0,
-     null
-    ],
-    [
      459700000.0,
      369200000.0,
      311050000.0,
@@ -982,13 +975,6 @@
      1943800000.0,
      1578710000.0,
      null
-    ],
-    [
-     3038800000.0,
-     2378400000.0,
-     1943800000.0,
-     1578710000.0,
-     null
     ]
    ],
    "index": [
@@ -1000,7 +986,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     561500000.0,
-     448900000.0,
-     379670000.0,
-     385900000.0,
-     null
-    ],
-    [
      459700000.0,
      369200000.0,
      311050000.0,
@@ -1396,13 +1373,6 @@
      1943800000.0,
      1578710000.0,
      null
-    ],
-    [
-     3038800000.0,
-     2378400000.0,
-     1943800000.0,
-     1578710000.0,
-     null
     ]
    ],
    "index": [
@@ -1414,7 +1384,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:55:06Z",
+ "fetched_at": "2026-12-10T02:46:16Z",
  "key": "statements|yahoo|GALAPREC|annual|v1",
  "version": "v1"
 }

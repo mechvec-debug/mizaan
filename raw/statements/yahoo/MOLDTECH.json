@@ -642,13 +642,6 @@
      null
     ],
     [
-     196412000.0,
-     235350000.0,
-     443972000.0,
-     441830000.0,
-     null
-    ],
-    [
      136759000.0,
      170148000.0,
      380208000.0,
@@ -899,13 +892,6 @@
      1607418000.0,
      1468756000.0,
      null
-    ],
-    [
-     1816767000.0,
-     1458490000.0,
-     1607418000.0,
-     1468756000.0,
-     null
     ]
    ],
    "index": [
@@ -916,7 +902,6 @@
     "Total Unusual Items Excluding Goodwill",
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -952,7 +937,6 @@
     "Selling And Marketing Expense",
     "General And Administrative Expense",
     "Rent And Landing Fees",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1016,13 +1000,6 @@
      null
     ],
     [
-     196412000.0,
-     235350000.0,
-     443972000.0,
-     441830000.0,
-     null
-    ],
-    [
      136759000.0,
      170148000.0,
      380208000.0,
@@ -1273,13 +1250,6 @@
      1607418000.0,
      1468756000.0,
      null
-    ],
-    [
-     1816767000.0,
-     1458490000.0,
-     1607418000.0,
-     1468756000.0,
-     null
     ]
    ],
    "index": [
@@ -1290,7 +1260,6 @@
     "Total Unusual Items Excluding Goodwill",
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1326,12 +1295,11 @@
     "Selling And Marketing Expense",
     "General And Administrative Expense",
     "Rent And Landing Fees",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:53:10Z",
+ "fetched_at": "2026-12-10T03:44:26Z",
  "key": "statements|yahoo|MOLDTECH|annual|v1",
  "version": "v1"
 }

@@ -737,13 +737,6 @@
      null
     ],
     [
-     2922358000.0,
-     2631438000.0,
-     3508984000.0,
-     6206534000.0,
-     null
-    ],
-    [
      2358561000.0,
      2147075000.0,
      3055248000.0,
@@ -1029,13 +1022,6 @@
      16083432000.0,
      23315559000.0,
      null
-    ],
-    [
-     14000638000.0,
-     13858283000.0,
-     16083432000.0,
-     23315559000.0,
-     null
     ]
    ],
    "index": [
@@ -1047,7 +1033,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1088,7 +1073,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1159,13 +1143,6 @@
      null
     ],
     [
-     2922358000.0,
-     2631438000.0,
-     3508984000.0,
-     6206534000.0,
-     null
-    ],
-    [
      2358561000.0,
      2147075000.0,
      3055248000.0,
@@ -1451,13 +1428,6 @@
      16083432000.0,
      23315559000.0,
      null
-    ],
-    [
-     14000638000.0,
-     13858283000.0,
-     16083432000.0,
-     23315559000.0,
-     null
     ]
    ],
    "index": [
@@ -1469,7 +1439,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1510,12 +1479,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:18:32Z",
+ "fetched_at": "2026-12-10T02:09:42Z",
  "key": "statements|yahoo|BALAMINES|annual|v1",
  "version": "v1"
 }

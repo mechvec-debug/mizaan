@@ -705,13 +705,6 @@
      null
     ],
     [
-     1291353000.0,
-     1326389000.0,
-     1638688000.0,
-     1368816000.0,
-     null
-    ],
-    [
      1053586000.0,
      1105781000.0,
      1426701000.0,
@@ -969,13 +962,6 @@
      6218353000.0,
      5503977000.0,
      null
-    ],
-    [
-     5389790000.0,
-     5645714000.0,
-     6218353000.0,
-     5503977000.0,
-     null
     ]
    ],
    "index": [
@@ -987,7 +973,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     1291353000.0,
-     1326389000.0,
-     1638688000.0,
-     1368816000.0,
-     null
-    ],
-    [
      1053586000.0,
      1105781000.0,
      1426701000.0,
@@ -1359,13 +1336,6 @@
      6218353000.0,
      5503977000.0,
      null
-    ],
-    [
-     5389790000.0,
-     5645714000.0,
-     6218353000.0,
-     5503977000.0,
-     null
     ]
    ],
    "index": [
@@ -1377,7 +1347,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:22:56Z",
+ "fetched_at": "2026-12-10T02:14:06Z",
  "key": "statements|yahoo|BHARATWIRE|annual|v1",
  "version": "v1"
 }

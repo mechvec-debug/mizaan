@@ -705,13 +705,6 @@
      null
     ],
     [
-     1485300000.0,
-     1338100000.0,
-     1143800000.0,
-     921510000.0,
-     null
-    ],
-    [
      1415800000.0,
      1266500000.0,
      1074810000.0,
@@ -976,13 +969,6 @@
      7802300000.0,
      7968250000.0,
      null
-    ],
-    [
-     10555600000.0,
-     9226800000.0,
-     7802300000.0,
-     7968250000.0,
-     null
     ]
    ],
    "index": [
@@ -994,7 +980,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1032,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1103,13 +1087,6 @@
      null
     ],
     [
-     1485300000.0,
-     1338100000.0,
-     1143800000.0,
-     921510000.0,
-     null
-    ],
-    [
      1415800000.0,
      1266500000.0,
      1074810000.0,
@@ -1374,13 +1351,6 @@
      7802300000.0,
      7968250000.0,
      null
-    ],
-    [
-     10555600000.0,
-     9226800000.0,
-     7802300000.0,
-     7968250000.0,
-     null
     ]
    ],
    "index": [
@@ -1392,7 +1362,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1430,12 +1399,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:23:18Z",
+ "fetched_at": "2026-12-10T03:14:34Z",
  "key": "statements|yahoo|IVALUE|annual|v1",
  "version": "v1"
 }

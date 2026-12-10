@@ -624,12 +624,6 @@
      753493000.0
     ],
     [
-     487643000.0,
-     928841000.0,
-     823204000.0,
-     466255000.0
-    ],
-    [
      286890000.0,
      810806000.0,
      748224000.0,
@@ -856,12 +850,6 @@
      2487056000.0,
      2241514000.0,
      1544006000.0
-    ],
-    [
-     2223494000.0,
-     2487056000.0,
-     2241514000.0,
-     1544006000.0
     ]
    ],
    "index": [
@@ -873,7 +861,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -911,7 +898,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -973,12 +959,6 @@
      753493000.0
     ],
     [
-     487643000.0,
-     928841000.0,
-     823204000.0,
-     466255000.0
-    ],
-    [
      286890000.0,
      810806000.0,
      748224000.0,
@@ -1205,12 +1185,6 @@
      2487056000.0,
      2241514000.0,
      1544006000.0
-    ],
-    [
-     2223494000.0,
-     2487056000.0,
-     2241514000.0,
-     1544006000.0
     ]
    ],
    "index": [
@@ -1222,7 +1196,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1260,12 +1233,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:15:48Z",
+ "fetched_at": "2026-12-10T02:06:58Z",
  "key": "statements|yahoo|AVANTEL|annual|v1",
  "version": "v1"
 }

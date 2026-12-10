@@ -769,13 +769,6 @@
      null
     ],
     [
-     16100500000.0,
-     16407400000.0,
-     13443400000.0,
-     10096500000.0,
-     null
-    ],
-    [
      12976800000.0,
      13519600000.0,
      10422500000.0,
@@ -1047,13 +1040,6 @@
      48660300000.0,
      33968100000.0,
      null
-    ],
-    [
-     56600800000.0,
-     50340400000.0,
-     48660300000.0,
-     33968100000.0,
-     null
     ]
    ],
    "index": [
@@ -1065,7 +1051,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1104,7 +1089,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1175,13 +1159,6 @@
      null
     ],
     [
-     16100500000.0,
-     16407400000.0,
-     13443400000.0,
-     10096500000.0,
-     null
-    ],
-    [
      12976800000.0,
      13519600000.0,
      10422500000.0,
@@ -1453,13 +1430,6 @@
      48660300000.0,
      33968100000.0,
      null
-    ],
-    [
-     56600800000.0,
-     50340400000.0,
-     48660300000.0,
-     33968100000.0,
-     null
     ]
    ],
    "index": [
@@ -1471,7 +1441,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1510,12 +1479,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:27:48Z",
+ "fetched_at": "2026-12-10T02:18:58Z",
  "key": "statements|yahoo|BRIGADE|annual|v1",
  "version": "v1"
 }

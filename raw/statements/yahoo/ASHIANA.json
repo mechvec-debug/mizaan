@@ -769,13 +769,6 @@
      null
     ],
     [
-     1390124000.0,
-     162699000.0,
-     1191281000.0,
-     457798000.0,
-     null
-    ],
-    [
      1221690000.0,
      25794000.0,
      1096513000.0,
@@ -1047,13 +1040,6 @@
      9346099000.0,
      3996074000.0,
      null
-    ],
-    [
-     11318961000.0,
-     5244804000.0,
-     9346099000.0,
-     3996074000.0,
-     null
     ]
    ],
    "index": [
@@ -1065,7 +1051,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1104,7 +1089,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1175,13 +1159,6 @@
      null
     ],
     [
-     1390124000.0,
-     162699000.0,
-     1191281000.0,
-     457798000.0,
-     null
-    ],
-    [
      1221690000.0,
      25794000.0,
      1096513000.0,
@@ -1453,13 +1430,6 @@
      9346099000.0,
      3996074000.0,
      null
-    ],
-    [
-     11318961000.0,
-     5244804000.0,
-     9346099000.0,
-     3996074000.0,
-     null
     ]
    ],
    "index": [
@@ -1471,7 +1441,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1510,12 +1479,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:12:20Z",
+ "fetched_at": "2026-12-10T02:03:30Z",
  "key": "statements|yahoo|ASHIANA|annual|v1",
  "version": "v1"
 }

@@ -736,12 +736,6 @@
      2676100000.0
     ],
     [
-     1471610000.0,
-     629540000.0,
-     826350000.0,
-     849540000.0
-    ],
-    [
      1114820000.0,
      353420000.0,
      550360000.0,
@@ -974,12 +968,6 @@
      7073940000.0,
      6789500000.0,
      5626660000.0
-    ],
-    [
-     7580250000.0,
-     7073940000.0,
-     6789500000.0,
-     5626660000.0
     ]
    ],
    "index": [
@@ -991,7 +979,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1030,7 +1017,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1092,12 +1078,6 @@
      2676100000.0
     ],
     [
-     1471610000.0,
-     629540000.0,
-     826350000.0,
-     849540000.0
-    ],
-    [
      1114820000.0,
      353420000.0,
      550360000.0,
@@ -1330,12 +1310,6 @@
      7073940000.0,
      6789500000.0,
      5626660000.0
-    ],
-    [
-     7580250000.0,
-     7073940000.0,
-     6789500000.0,
-     5626660000.0
     ]
    ],
    "index": [
@@ -1347,7 +1321,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1386,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:25:36Z",
+ "fetched_at": "2026-12-10T04:16:52Z",
  "key": "statements|yahoo|RISHABH|annual|v1",
  "version": "v1"
 }

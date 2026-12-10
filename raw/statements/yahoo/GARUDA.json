@@ -649,13 +649,6 @@
      null
     ],
     [
-     1660584000.0,
-     672612000.0,
-     500735000.0,
-     559594000.0,
-     null
-    ],
-    [
      1656826000.0,
      668494000.0,
      496624000.0,
@@ -913,13 +906,6 @@
      1541783000.0,
      1596697000.0,
      null
-    ],
-    [
-     5307152000.0,
-     2256735000.0,
-     1541783000.0,
-     1596697000.0,
-     null
     ]
    ],
    "index": [
@@ -931,7 +917,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -968,7 +953,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1039,13 +1023,6 @@
      null
     ],
     [
-     1660584000.0,
-     672612000.0,
-     500735000.0,
-     559594000.0,
-     null
-    ],
-    [
      1656826000.0,
      668494000.0,
      496624000.0,
@@ -1303,13 +1280,6 @@
      1541783000.0,
      1596697000.0,
      null
-    ],
-    [
-     5307152000.0,
-     2256735000.0,
-     1541783000.0,
-     1596697000.0,
-     null
     ]
    ],
    "index": [
@@ -1321,7 +1291,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1358,12 +1327,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:56:46Z",
+ "fetched_at": "2026-12-10T02:47:56Z",
  "key": "statements|yahoo|GARUDA|annual|v1",
  "version": "v1"
 }

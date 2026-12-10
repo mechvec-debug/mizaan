@@ -689,13 +689,6 @@
      null
     ],
     [
-     4503739000.0,
-     4670659000.0,
-     3733814000.0,
-     2963860000.0,
-     null
-    ],
-    [
      3022406000.0,
      3193704000.0,
      2549093000.0,
@@ -929,13 +922,6 @@
     [
      31900583000.0,
      32829096000.0,
-     29056493000.0,
-     23850353000.0,
-     null
-    ],
-    [
-     31900583000.0,
-     32829096000.0,
      28811126000.0,
      23850353000.0,
      null
@@ -950,7 +936,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -984,7 +969,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1055,13 +1039,6 @@
      null
     ],
     [
-     4503739000.0,
-     4670659000.0,
-     3733814000.0,
-     2963860000.0,
-     null
-    ],
-    [
      3022406000.0,
      3193704000.0,
      2549093000.0,
@@ -1295,13 +1272,6 @@
     [
      31900583000.0,
      32829096000.0,
-     29056493000.0,
-     23850353000.0,
-     null
-    ],
-    [
-     31900583000.0,
-     32829096000.0,
      28811126000.0,
      23850353000.0,
      null
@@ -1316,7 +1286,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1350,12 +1319,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:01:04Z",
+ "fetched_at": "2026-12-10T03:52:20Z",
  "key": "statements|yahoo|NITINSPIN|annual|v1",
  "version": "v1"
 }

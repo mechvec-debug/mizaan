@@ -697,13 +697,6 @@
      null
     ],
     [
-     458663000.0,
-     511814000.0,
-     392502000.0,
-     239920000.0,
-     null
-    ],
-    [
      255376000.0,
      381605000.0,
      271554000.0,
@@ -968,13 +961,6 @@
      3218424000.0,
      2860611000.0,
      null
-    ],
-    [
-     3604724000.0,
-     3550121000.0,
-     3218424000.0,
-     2860611000.0,
-     null
     ]
    ],
    "index": [
@@ -986,7 +972,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1024,7 +1009,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1095,13 +1079,6 @@
      null
     ],
     [
-     458663000.0,
-     511814000.0,
-     392502000.0,
-     239920000.0,
-     null
-    ],
-    [
      255376000.0,
      381605000.0,
      271554000.0,
@@ -1366,13 +1343,6 @@
      3218424000.0,
      2860611000.0,
      null
-    ],
-    [
-     3604724000.0,
-     3550121000.0,
-     3218424000.0,
-     2860611000.0,
-     null
     ]
    ],
    "index": [
@@ -1384,7 +1354,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1422,12 +1391,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:35:30Z",
+ "fetched_at": "2026-12-10T04:26:46Z",
  "key": "statements|yahoo|SGIL|annual|v1",
  "version": "v1"
 }

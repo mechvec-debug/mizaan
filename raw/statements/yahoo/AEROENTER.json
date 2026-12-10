@@ -729,13 +729,6 @@
      null
     ],
     [
-     1485758000.0,
-     1296596000.0,
-     3505023000.0,
-     719017000.0,
-     null
-    ],
-    [
      1156180000.0,
      1143864000.0,
      3413422000.0,
@@ -1004,13 +997,6 @@
     [
      6835693000.0,
      5736220000.0,
-     5006228000.0,
-     4648117000.0,
-     null
-    ],
-    [
-     6835693000.0,
-     5736220000.0,
      4966503000.0,
      4648117000.0,
      null
@@ -1025,7 +1011,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,7 +1049,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1135,13 +1119,6 @@
      null
     ],
     [
-     1485758000.0,
-     1296596000.0,
-     3505023000.0,
-     719017000.0,
-     null
-    ],
-    [
      1156180000.0,
      1143864000.0,
      3413422000.0,
@@ -1410,13 +1387,6 @@
     [
      6835693000.0,
      5736220000.0,
-     5006228000.0,
-     4648117000.0,
-     null
-    ],
-    [
-     6835693000.0,
-     5736220000.0,
      4966503000.0,
      4648117000.0,
      null
@@ -1431,7 +1401,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1470,12 +1439,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:02:46Z",
+ "fetched_at": "2026-12-10T01:53:56Z",
  "key": "statements|yahoo|AEROENTER|annual|v1",
  "version": "v1"
 }

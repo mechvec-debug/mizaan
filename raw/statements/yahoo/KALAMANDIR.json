@@ -633,13 +633,6 @@
      null
     ],
     [
-     2796000000.0,
-     2354200000.0,
-     2344500000.0,
-     2179800000.0,
-     null
-    ],
-    [
      2206000000.0,
      1827200000.0,
      1865400000.0,
@@ -904,13 +897,6 @@
      13735500000.0,
      13514700000.0,
      null
-    ],
-    [
-     16536700000.0,
-     14620100000.0,
-     13735500000.0,
-     13514700000.0,
-     null
     ]
    ],
    "index": [
@@ -922,7 +908,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -960,7 +945,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1031,13 +1015,6 @@
      null
     ],
     [
-     2796000000.0,
-     2354200000.0,
-     2344500000.0,
-     2179800000.0,
-     null
-    ],
-    [
      2206000000.0,
      1827200000.0,
      1865400000.0,
@@ -1302,13 +1279,6 @@
      13735500000.0,
      13514700000.0,
      null
-    ],
-    [
-     16536700000.0,
-     14620100000.0,
-     13735500000.0,
-     13514700000.0,
-     null
     ]
    ],
    "index": [
@@ -1320,7 +1290,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1358,12 +1327,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:30:52Z",
+ "fetched_at": "2026-12-10T03:22:08Z",
  "key": "statements|yahoo|KALAMANDIR|annual|v1",
  "version": "v1"
 }

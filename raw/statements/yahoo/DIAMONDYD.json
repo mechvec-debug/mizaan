@@ -664,12 +664,6 @@
      12404851000.0
     ],
     [
-     881905000.0,
-     324658000.0,
-     1482289000.0,
-     698654000.0
-    ],
-    [
      212603000.0,
      -367214000.0,
      818655000.0,
@@ -890,12 +884,6 @@
      16990841000.0,
      16101460000.0,
      16417091000.0
-    ],
-    [
-     17160463000.0,
-     16990841000.0,
-     16101460000.0,
-     16417091000.0
     ]
    ],
    "index": [
@@ -907,7 +895,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -944,7 +931,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1006,12 +992,6 @@
      12404851000.0
     ],
     [
-     881905000.0,
-     324658000.0,
-     1482289000.0,
-     698654000.0
-    ],
-    [
      212603000.0,
      -367214000.0,
      818655000.0,
@@ -1232,12 +1212,6 @@
      16990841000.0,
      16101460000.0,
      16417091000.0
-    ],
-    [
-     17160463000.0,
-     16990841000.0,
-     16101460000.0,
-     16417091000.0
     ]
    ],
    "index": [
@@ -1249,7 +1223,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1286,12 +1259,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:41:24Z",
+ "fetched_at": "2026-12-10T02:32:34Z",
  "key": "statements|yahoo|DIAMONDYD|annual|v1",
  "version": "v1"
 }

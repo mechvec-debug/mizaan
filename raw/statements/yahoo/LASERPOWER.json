@@ -505,11 +505,6 @@
      13804430000.0
     ],
     [
-     3313670000.0,
-     2613250000.0,
-     1568060000.0
-    ],
-    [
      3021020000.0,
      2294510000.0,
      1297580000.0
@@ -703,11 +698,6 @@
      23058790000.0,
      25453330000.0,
      17273520000.0
-    ],
-    [
-     23058790000.0,
-     25453330000.0,
-     17273520000.0
     ]
    ],
    "index": [
@@ -719,7 +709,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -758,7 +747,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -811,11 +799,6 @@
      13804430000.0
     ],
     [
-     3313670000.0,
-     2613250000.0,
-     1568060000.0
-    ],
-    [
      3021020000.0,
      2294510000.0,
      1297580000.0
@@ -1009,11 +992,6 @@
      23058790000.0,
      25453330000.0,
      17273520000.0
-    ],
-    [
-     23058790000.0,
-     25453330000.0,
-     17273520000.0
     ]
    ],
    "index": [
@@ -1025,7 +1003,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1064,12 +1041,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:20:14Z",
+ "fetched_at": "2026-12-10T05:11:30Z",
  "key": "statements|yahoo|LASERPOWER|annual|v1",
  "version": "v1"
 }

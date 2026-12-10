@@ -680,12 +680,6 @@
      1790201000.0
     ],
     [
-     455041000.0,
-     471069000.0,
-     400220000.0,
-     839565000.0
-    ],
-    [
      339509000.0,
      365953000.0,
      297126000.0,
@@ -906,12 +900,6 @@
      2061089000.0,
      2654642000.0,
      3012350000.0
-    ],
-    [
-     2390884000.0,
-     2061089000.0,
-     2654642000.0,
-     3012350000.0
     ]
    ],
    "index": [
@@ -923,7 +911,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -960,7 +947,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1022,12 +1008,6 @@
      1790201000.0
     ],
     [
-     455041000.0,
-     471069000.0,
-     400220000.0,
-     839565000.0
-    ],
-    [
      339509000.0,
      365953000.0,
      297126000.0,
@@ -1248,12 +1228,6 @@
      2061089000.0,
      2654642000.0,
      3012350000.0
-    ],
-    [
-     2390884000.0,
-     2061089000.0,
-     2654642000.0,
-     3012350000.0
     ]
    ],
    "index": [
@@ -1265,7 +1239,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1302,12 +1275,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:32:38Z",
+ "fetched_at": "2026-12-10T02:23:48Z",
  "key": "statements|yahoo|CHEMCON|annual|v1",
  "version": "v1"
 }

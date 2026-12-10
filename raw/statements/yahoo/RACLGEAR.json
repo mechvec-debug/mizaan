@@ -697,13 +697,6 @@
      null
     ],
     [
-     1367800000.0,
-     998300000.0,
-     993146000.0,
-     844569000.0,
-     null
-    ],
-    [
      1032600000.0,
      699000000.0,
      747644000.0,
@@ -961,13 +954,6 @@
      4095200000.0,
      3383783000.0,
      null
-    ],
-    [
-     4568800000.0,
-     3816400000.0,
-     4095200000.0,
-     3383783000.0,
-     null
     ]
    ],
    "index": [
@@ -979,7 +965,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1016,7 +1001,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1087,13 +1071,6 @@
      null
     ],
     [
-     1367800000.0,
-     998300000.0,
-     993146000.0,
-     844569000.0,
-     null
-    ],
-    [
      1032600000.0,
      699000000.0,
      747644000.0,
@@ -1351,13 +1328,6 @@
      4095200000.0,
      3383783000.0,
      null
-    ],
-    [
-     4568800000.0,
-     3816400000.0,
-     4095200000.0,
-     3383783000.0,
-     null
     ]
    ],
    "index": [
@@ -1369,7 +1339,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1406,12 +1375,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:19:32Z",
+ "fetched_at": "2026-12-10T04:10:48Z",
  "key": "statements|yahoo|RACLGEAR|annual|v1",
  "version": "v1"
 }

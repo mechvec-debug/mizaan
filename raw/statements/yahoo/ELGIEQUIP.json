@@ -737,13 +737,6 @@
      null
     ],
     [
-     6886000000.0,
-     5881000000.0,
-     5463000000.0,
-     6078600000.0,
-     null
-    ],
-    [
      6028000000.0,
      5121000000.0,
      4697000000.0,
@@ -1022,13 +1015,6 @@
      32024000000.0,
      30219550000.0,
      null
-    ],
-    [
-     39295000000.0,
-     34900000000.0,
-     32024000000.0,
-     30219550000.0,
-     null
     ]
    ],
    "index": [
@@ -1040,7 +1026,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     6886000000.0,
-     5881000000.0,
-     5463000000.0,
-     6078600000.0,
-     null
-    ],
-    [
      6028000000.0,
      5121000000.0,
      4697000000.0,
@@ -1436,13 +1413,6 @@
      32024000000.0,
      30219550000.0,
      null
-    ],
-    [
-     39295000000.0,
-     34900000000.0,
-     32024000000.0,
-     30219550000.0,
-     null
     ]
    ],
    "index": [
@@ -1454,7 +1424,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1494,12 +1463,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:46:44Z",
+ "fetched_at": "2026-12-10T02:37:54Z",
  "key": "statements|yahoo|ELGIEQUIP|annual|v1",
  "version": "v1"
 }

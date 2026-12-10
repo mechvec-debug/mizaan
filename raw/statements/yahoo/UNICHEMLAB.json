@@ -729,13 +729,6 @@
      null
     ],
     [
-     4489800000.0,
-     2998500000.0,
-     603500000.0,
-     -466671000.0,
-     null
-    ],
-    [
      3238600000.0,
      1752900000.0,
      -628100000.0,
@@ -1000,13 +993,6 @@
      17376300000.0,
      13024201000.0,
      null
-    ],
-    [
-     21594100000.0,
-     20644800000.0,
-     17376300000.0,
-     13024201000.0,
-     null
     ]
    ],
    "index": [
@@ -1018,7 +1004,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1056,7 +1041,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1127,13 +1111,6 @@
      null
     ],
     [
-     4489800000.0,
-     2998500000.0,
-     603500000.0,
-     -466671000.0,
-     null
-    ],
-    [
      3238600000.0,
      1752900000.0,
      -628100000.0,
@@ -1398,13 +1375,6 @@
      17376300000.0,
      13024201000.0,
      null
-    ],
-    [
-     21594100000.0,
-     20644800000.0,
-     17376300000.0,
-     13024201000.0,
-     null
     ]
    ],
    "index": [
@@ -1416,7 +1386,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:03:06Z",
+ "fetched_at": "2026-12-10T04:54:22Z",
  "key": "statements|yahoo|UNICHEMLAB|annual|v1",
  "version": "v1"
 }

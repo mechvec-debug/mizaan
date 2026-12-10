@@ -744,12 +744,6 @@
      198825100000.0
     ],
     [
-     29287100000.0,
-     28148500000.0,
-     23606000000.0,
-     20151600000.0
-    ],
-    [
      25797400000.0,
      24847000000.0,
      20478100000.0,
@@ -982,12 +976,6 @@
      166461200000.0,
      179476300000.0,
      277714500000.0
-    ],
-    [
-     207931100000.0,
-     166461200000.0,
-     179476300000.0,
-     277714500000.0
     ]
    ],
    "index": [
@@ -999,7 +987,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1038,7 +1025,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1100,12 +1086,6 @@
      198825100000.0
     ],
     [
-     29287100000.0,
-     28148500000.0,
-     23606000000.0,
-     20151600000.0
-    ],
-    [
      25797400000.0,
      24847000000.0,
      20478100000.0,
@@ -1338,12 +1318,6 @@
      166461200000.0,
      179476300000.0,
      277714500000.0
-    ],
-    [
-     207931100000.0,
-     166461200000.0,
-     179476300000.0,
-     277714500000.0
     ]
    ],
    "index": [
@@ -1355,7 +1329,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1394,12 +1367,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:32:18Z",
+ "fetched_at": "2026-12-10T02:23:28Z",
  "key": "statements|yahoo|CHAMBLFERT|annual|v1",
  "version": "v1"
 }

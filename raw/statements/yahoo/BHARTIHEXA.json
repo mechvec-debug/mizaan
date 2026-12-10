@@ -680,12 +680,6 @@
      32025000000.0
     ],
     [
-     49848000000.0,
-     45071000000.0,
-     32201000000.0,
-     28597000000.0
-    ],
-    [
      27716000000.0,
      24126000000.0,
      14809000000.0,
@@ -894,12 +888,6 @@
      85479000000.0,
      70888000000.0,
      65790000000.0
-    ],
-    [
-     93538000000.0,
-     85479000000.0,
-     70888000000.0,
-     65790000000.0
     ]
    ],
    "index": [
@@ -911,7 +899,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -946,7 +933,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1008,12 +994,6 @@
      32025000000.0
     ],
     [
-     49848000000.0,
-     45071000000.0,
-     32201000000.0,
-     28597000000.0
-    ],
-    [
      27716000000.0,
      24126000000.0,
      14809000000.0,
@@ -1222,12 +1202,6 @@
      85479000000.0,
      70888000000.0,
      65790000000.0
-    ],
-    [
-     93538000000.0,
-     85479000000.0,
-     70888000000.0,
-     65790000000.0
     ]
    ],
    "index": [
@@ -1239,7 +1213,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1274,12 +1247,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:23:16Z",
+ "fetched_at": "2026-12-10T02:14:26Z",
  "key": "statements|yahoo|BHARTIHEXA|annual|v1",
  "version": "v1"
 }

@@ -656,12 +656,6 @@
      2433187000.0
     ],
     [
-     599689000.0,
-     996537000.0,
-     973500000.0,
-     865335000.0
-    ],
-    [
      528472000.0,
      937196000.0,
      896753000.0,
@@ -864,12 +858,6 @@
      5200860000.0,
      4216814000.0,
      3649550000.0
-    ],
-    [
-     4567344000.0,
-     5200860000.0,
-     4216814000.0,
-     3649550000.0
     ]
    ],
    "index": [
@@ -881,7 +869,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -915,7 +902,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -977,12 +963,6 @@
      2433187000.0
     ],
     [
-     599689000.0,
-     996537000.0,
-     973500000.0,
-     865335000.0
-    ],
-    [
      528472000.0,
      937196000.0,
      896753000.0,
@@ -1185,12 +1165,6 @@
      5200860000.0,
      4216814000.0,
      3649550000.0
-    ],
-    [
-     4567344000.0,
-     5200860000.0,
-     4216814000.0,
-     3649550000.0
     ]
    ],
    "index": [
@@ -1202,7 +1176,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1236,12 +1209,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:41:14Z",
+ "fetched_at": "2026-12-10T03:32:30Z",
  "key": "statements|yahoo|LIKHITHA|annual|v1",
  "version": "v1"
 }

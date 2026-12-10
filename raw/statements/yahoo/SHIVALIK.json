@@ -681,13 +681,6 @@
      null
     ],
     [
-     498423000.0,
-     485110000.0,
-     432865000.0,
-     476080000.0,
-     null
-    ],
-    [
      310756000.0,
      327410000.0,
      309094000.0,
@@ -945,13 +938,6 @@
      2715449000.0,
      2339883000.0,
      null
-    ],
-    [
-     3616235000.0,
-     3095519000.0,
-     2715449000.0,
-     2339883000.0,
-     null
     ]
    ],
    "index": [
@@ -963,7 +949,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1000,7 +985,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1071,13 +1055,6 @@
      null
     ],
     [
-     498423000.0,
-     485110000.0,
-     432865000.0,
-     476080000.0,
-     null
-    ],
-    [
      310756000.0,
      327410000.0,
      309094000.0,
@@ -1335,13 +1312,6 @@
      2715449000.0,
      2339883000.0,
      null
-    ],
-    [
-     3616235000.0,
-     3095519000.0,
-     2715449000.0,
-     2339883000.0,
-     null
     ]
    ],
    "index": [
@@ -1353,7 +1323,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1390,12 +1359,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:37:32Z",
+ "fetched_at": "2026-12-10T04:28:48Z",
  "key": "statements|yahoo|SHIVALIK|annual|v1",
  "version": "v1"
 }

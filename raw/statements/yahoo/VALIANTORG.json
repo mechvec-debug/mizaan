@@ -737,13 +737,6 @@
      null
     ],
     [
-     996988000.0,
-     619659000.0,
-     425751000.0,
-     1771622000.0,
-     null
-    ],
-    [
      601338000.0,
      262055000.0,
      76502000.0,
@@ -987,13 +980,6 @@
      7230594000.0,
      10518048000.0,
      null
-    ],
-    [
-     7387587000.0,
-     7187618000.0,
-     7230594000.0,
-     10518048000.0,
-     null
     ]
    ],
    "index": [
@@ -1005,7 +991,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1025,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1111,13 +1095,6 @@
      null
     ],
     [
-     996988000.0,
-     619659000.0,
-     425751000.0,
-     1771622000.0,
-     null
-    ],
-    [
      601338000.0,
      262055000.0,
      76502000.0,
@@ -1361,13 +1338,6 @@
      7230594000.0,
      10518048000.0,
      null
-    ],
-    [
-     7387587000.0,
-     7187618000.0,
-     7230594000.0,
-     10518048000.0,
-     null
     ]
    ],
    "index": [
@@ -1379,7 +1349,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1414,12 +1383,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:05:36Z",
+ "fetched_at": "2026-12-10T04:56:52Z",
  "key": "statements|yahoo|VALIANTORG|annual|v1",
  "version": "v1"
 }

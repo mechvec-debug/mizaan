@@ -760,12 +760,6 @@
      13318400000.0
     ],
     [
-     12293200000.0,
-     8383800000.0,
-     3977100000.0,
-     4516200000.0
-    ],
-    [
      10175000000.0,
      7176200000.0,
      3398700000.0,
@@ -986,12 +980,6 @@
      31030300000.0,
      12378400000.0,
      21127600000.0
-    ],
-    [
-     50310300000.0,
-     31030300000.0,
-     12378400000.0,
-     21127600000.0
     ]
    ],
    "index": [
@@ -1003,7 +991,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1040,7 +1027,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1102,12 +1088,6 @@
      13318400000.0
     ],
     [
-     12293200000.0,
-     8383800000.0,
-     3977100000.0,
-     4516200000.0
-    ],
-    [
      10175000000.0,
      7176200000.0,
      3398700000.0,
@@ -1328,12 +1308,6 @@
      31030300000.0,
      12378400000.0,
      21127600000.0
-    ],
-    [
-     50310300000.0,
-     31030300000.0,
-     12378400000.0,
-     21127600000.0
     ]
    ],
    "index": [
@@ -1345,7 +1319,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1382,12 +1355,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T12:31:36Z",
+ "fetched_at": "2026-12-10T04:22:52Z",
  "key": "statements|yahoo|SANDUMA|annual|v1",
  "version": "v1"
 }

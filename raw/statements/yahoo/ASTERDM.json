@@ -745,13 +745,6 @@
      null
     ],
     [
-     9545400000.0,
-     8333100000.0,
-     13550300000.0,
-     10610500000.0,
-     null
-    ],
-    [
      6682200000.0,
      5786300000.0,
      3672800000.0,
@@ -1023,13 +1016,6 @@
      36381900000.0,
      29518000000.0,
      null
-    ],
-    [
-     45777200000.0,
-     40837900000.0,
-     36381900000.0,
-     29518000000.0,
-     null
     ]
    ],
    "index": [
@@ -1041,7 +1027,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     9545400000.0,
-     8333100000.0,
-     13550300000.0,
-     10610500000.0,
-     null
-    ],
-    [
      6682200000.0,
      5786300000.0,
      3672800000.0,
@@ -1429,13 +1406,6 @@
      36381900000.0,
      29518000000.0,
      null
-    ],
-    [
-     45777200000.0,
-     40837900000.0,
-     36381900000.0,
-     29518000000.0,
-     null
     ]
    ],
    "index": [
@@ -1447,7 +1417,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1486,12 +1455,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:13:44Z",
+ "fetched_at": "2026-12-10T02:04:54Z",
  "key": "statements|yahoo|ASTERDM|annual|v1",
  "version": "v1"
 }

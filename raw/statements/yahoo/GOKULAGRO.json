@@ -689,13 +689,6 @@
      null
     ],
     [
-     6941558000.0,
-     5379976000.0,
-     3084678000.0,
-     2644498000.0,
-     null
-    ],
-    [
      6375675000.0,
      4835415000.0,
      2765528000.0,
@@ -953,13 +946,6 @@
      137783404000.0,
      106966450000.0,
      null
-    ],
-    [
-     238542324000.0,
-     195139130000.0,
-     137783404000.0,
-     106966450000.0,
-     null
     ]
    ],
    "index": [
@@ -971,7 +957,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1008,7 +993,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1079,13 +1063,6 @@
      null
     ],
     [
-     6941558000.0,
-     5379976000.0,
-     3084678000.0,
-     2644498000.0,
-     null
-    ],
-    [
      6375675000.0,
      4835415000.0,
      2765528000.0,
@@ -1343,13 +1320,6 @@
      137783404000.0,
      106966450000.0,
      null
-    ],
-    [
-     238542324000.0,
-     195139130000.0,
-     137783404000.0,
-     106966450000.0,
-     null
     ]
    ],
    "index": [
@@ -1361,7 +1331,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1398,12 +1367,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:02:00Z",
+ "fetched_at": "2026-12-10T02:53:10Z",
  "key": "statements|yahoo|GOKULAGRO|annual|v1",
  "version": "v1"
 }

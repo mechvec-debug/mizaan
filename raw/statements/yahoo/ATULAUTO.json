@@ -713,13 +713,6 @@
      null
     ],
     [
-     832900000.0,
-     538800000.0,
-     399200000.0,
-     349100000.0,
-     null
-    ],
-    [
      648100000.0,
      358600000.0,
      218500000.0,
@@ -991,13 +984,6 @@
      5213400000.0,
      5046000000.0,
      null
-    ],
-    [
-     8110400000.0,
-     7138200000.0,
-     5213400000.0,
-     5046000000.0,
-     null
     ]
    ],
    "index": [
@@ -1009,7 +995,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     832900000.0,
-     538800000.0,
-     399200000.0,
-     349100000.0,
-     null
-    ],
-    [
      648100000.0,
      358600000.0,
      218500000.0,
@@ -1397,13 +1374,6 @@
      5213400000.0,
      5046000000.0,
      null
-    ],
-    [
-     8110400000.0,
-     7138200000.0,
-     5213400000.0,
-     5046000000.0,
-     null
     ]
    ],
    "index": [
@@ -1415,7 +1385,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1454,12 +1423,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:14:44Z",
+ "fetched_at": "2026-12-10T02:05:54Z",
  "key": "statements|yahoo|ATULAUTO|annual|v1",
  "version": "v1"
 }

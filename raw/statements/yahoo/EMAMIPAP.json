@@ -769,13 +769,6 @@
      null
     ],
     [
-     2124000000.0,
-     1406800000.0,
-     2337100000.0,
-     2155200000.0,
-     null
-    ],
-    [
      1577000000.0,
      889900000.0,
      1734400000.0,
@@ -1026,13 +1019,6 @@
      19883100000.0,
      23707300000.0,
      null
-    ],
-    [
-     19023800000.0,
-     19173100000.0,
-     19883100000.0,
-     23707300000.0,
-     null
     ]
    ],
    "index": [
@@ -1044,7 +1030,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1080,7 +1065,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1151,13 +1135,6 @@
      null
     ],
     [
-     2124000000.0,
-     1406800000.0,
-     2337100000.0,
-     2155200000.0,
-     null
-    ],
-    [
      1577000000.0,
      889900000.0,
      1734400000.0,
@@ -1408,13 +1385,6 @@
      19883100000.0,
      23707300000.0,
      null
-    ],
-    [
-     19023800000.0,
-     19173100000.0,
-     19883100000.0,
-     23707300000.0,
-     null
     ]
    ],
    "index": [
@@ -1426,7 +1396,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1462,12 +1431,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T10:47:08Z",
+ "fetched_at": "2026-12-10T02:38:18Z",
  "key": "statements|yahoo|EMAMIPAP|annual|v1",
  "version": "v1"
 }

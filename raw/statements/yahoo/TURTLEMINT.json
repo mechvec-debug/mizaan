@@ -519,12 +519,6 @@
      2635720000.0
     ],
     [
-     -1743190000.0,
-     -1578770000.0,
-     -1533570000.0,
-     -2593930000.0
-    ],
-    [
      -1905050000.0,
      -1870950000.0,
      -1808800000.0,
@@ -733,12 +727,6 @@
      6627120000.0,
      5641680000.0,
      5379750000.0
-    ],
-    [
-     10982830000.0,
-     6627120000.0,
-     5641680000.0,
-     5379750000.0
     ]
    ],
    "index": [
@@ -750,7 +738,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -785,7 +772,6 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -847,12 +833,6 @@
      2635720000.0
     ],
     [
-     -1743190000.0,
-     -1578770000.0,
-     -1533570000.0,
-     -2593930000.0
-    ],
-    [
      -1905050000.0,
      -1870950000.0,
      -1808800000.0,
@@ -1061,12 +1041,6 @@
      6627120000.0,
      5641680000.0,
      5379750000.0
-    ],
-    [
-     10982830000.0,
-     6627120000.0,
-     5641680000.0,
-     5379750000.0
     ]
    ],
    "index": [
@@ -1078,7 +1052,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1113,12 +1086,11 @@
     "General And Administrative Expense",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T13:22:14Z",
+ "fetched_at": "2026-12-10T05:13:30Z",
  "key": "statements|yahoo|TURTLEMINT|annual|v1",
  "version": "v1"
 }

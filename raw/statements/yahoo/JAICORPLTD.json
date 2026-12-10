@@ -721,13 +721,6 @@
      null
     ],
     [
-     2051153000.0,
-     944212000.0,
-     843741000.0,
-     179605000.0,
-     null
-    ],
-    [
      1933357000.0,
      830621000.0,
      720842000.0,
@@ -992,13 +985,6 @@
      4629953000.0,
      5943262000.0,
      null
-    ],
-    [
-     5143376000.0,
-     5176956000.0,
-     4629953000.0,
-     5943262000.0,
-     null
     ]
    ],
    "index": [
@@ -1010,7 +996,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1048,7 +1033,6 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   },
@@ -1119,13 +1103,6 @@
      null
     ],
     [
-     2051153000.0,
-     944212000.0,
-     843741000.0,
-     179605000.0,
-     null
-    ],
-    [
      1933357000.0,
      830621000.0,
      720842000.0,
@@ -1390,13 +1367,6 @@
      4629953000.0,
      5943262000.0,
      null
-    ],
-    [
-     5143376000.0,
-     5176956000.0,
-     4629953000.0,
-     5943262000.0,
-     null
     ]
    ],
    "index": [
@@ -1408,7 +1378,6 @@
     "Net Income From Continuing Operation Net Minority Interest",
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
-    "EBITDA",
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
@@ -1446,12 +1415,11 @@
     "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
-    "Total Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-02T11:24:08Z",
+ "fetched_at": "2026-12-10T03:15:24Z",
  "key": "statements|yahoo|JAICORPLTD|annual|v1",
  "version": "v1"
 }
