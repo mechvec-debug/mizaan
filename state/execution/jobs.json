@@ -2126,5 +2126,29 @@
    },
    "breaker_tripped": false
   }
+ },
+ {
+  "run_id": "20261210T051507Z-8e47d2",
+  "module": "annual_report",
+  "status": "succeeded",
+  "attempt": 1,
+  "trigger": "schedule",
+  "queued_at": "2026-12-10T05:15:07Z",
+  "started_at": "2026-12-10T05:15:07Z",
+  "finished_at": "2026-12-10T05:15:07Z",
+  "error": null,
+  "reason": null,
+  "summary": {
+   "date": "2026-12-10",
+   "stopped": "completed",
+   "discovered": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "requests": 0,
+   "alerts": [],
+   "remaining": 0,
+   "processed": 0,
+   "failed": 0
+  }
  }
 ]
