@@ -2580,5 +2580,159 @@
    "processed": 0,
    "failed": 0
   }
+ },
+ {
+  "run_id": "20261216T045300Z-a20a6e",
+  "module": "annual_report",
+  "status": "succeeded",
+  "attempt": 1,
+  "trigger": "schedule",
+  "queued_at": "2026-12-16T04:53:00Z",
+  "started_at": "2026-12-16T04:53:00Z",
+  "finished_at": "2026-12-16T04:53:00Z",
+  "error": null,
+  "reason": null,
+  "summary": {
+   "date": "2026-12-16",
+   "stopped": "completed",
+   "discovered": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "requests": 0,
+   "alerts": [],
+   "remaining": 0,
+   "processed": 0,
+   "failed": 0
+  }
+ },
+ {
+  "run_id": "20261216T045300Z-a20a6e",
+  "module": "technical",
+  "status": "succeeded",
+  "attempt": 1,
+  "trigger": "schedule",
+  "queued_at": "2026-12-16T04:53:00Z",
+  "started_at": "2026-12-16T04:53:00Z",
+  "finished_at": "2026-12-16T06:13:48Z",
+  "error": null,
+  "reason": null,
+  "summary": {
+   "module": "technical",
+   "run_at": "2026-12-16T10:23:00+05:30",
+   "requested": 1228,
+   "scanned": 1135,
+   "skipped": 93,
+   "failed": 0,
+   "by_state": {
+    "🟢 BUY TRIGGERED": 7,
+    "🔵 IN BUY ZONE": 99,
+    "🟡 WAIT FOR BUY ZONE": 343,
+    "✖ VOID": 642,
+    "🏁 TARGET HIT": 44
+   },
+   "by_grade": {
+    "A": 27,
+    "B": 56,
+    "C": 287,
+    "none": 765
+   },
+   "cross_lookback_bars": 3,
+   "min_bars": 250
+  }
+ },
+ {
+  "run_id": "20261216T045300Z-a20a6e",
+  "module": "fundamental",
+  "status": "succeeded",
+  "attempt": 1,
+  "trigger": "schedule",
+  "queued_at": "2026-12-16T04:53:00Z",
+  "started_at": "2026-12-16T06:13:48Z",
+  "finished_at": "2026-12-16T07:35:40Z",
+  "error": null,
+  "reason": null,
+  "summary": {
+   "module": "fundamental",
+   "display_name": "Quality Value Rebound",
+   "run_at": "2026-12-16T06:13:48+00:00",
+   "requested": 1228,
+   "evaluated": 1173,
+   "carried_forward": 0,
+   "skipped": 54,
+   "failed": 1,
+   "deferred": 0,
+   "degraded": 0,
+   "by_status": {
+    "WAIT (Fund)": 917,
+    "WAIT (Valuation)": 133,
+    "👀 WATCH": 83,
+    "WAIT (Price)": 40
+   },
+   "status": "partial",
+   "universe_version": "267cf075f1ed",
+   "universe_count": 1228,
+   "data_run_id": "20261216T045300Z-b83820",
+   "downloads": {
+    "ohlcv": 2425,
+    "info": 1228
+   },
+   "cache_hits": {
+    "ohlcv": 2456,
+    "statements": 1173
+   },
+   "breaker_tripped": false
+  }
+ },
+ {
+  "run_id": "20261216T045300Z-a20a6e",
+  "module": "shariah",
+  "status": "succeeded",
+  "attempt": 1,
+  "trigger": "schedule",
+  "queued_at": "2026-12-16T04:53:00Z",
+  "started_at": "2026-12-16T07:35:40Z",
+  "finished_at": "2026-12-16T07:35:45Z",
+  "error": null,
+  "reason": null,
+  "summary": {
+   "module": "shariah",
+   "display_name": "Shariah Compliance Screener",
+   "run_at": "2026-12-16T07:35:40+00:00",
+   "requested": 1228,
+   "evaluated": 1228,
+   "carried_forward": 0,
+   "failed": 0,
+   "by_verdict": {
+    "UNDETERMINED": 986,
+    "NON_COMPLIANT": 242
+   },
+   "undetermined_by_criterion": {
+    "Criteria 1: Core Business": 1228,
+    "Criteria 2: Impermissible Income": 1227,
+    "Criteria 6: Non-Compliant Inv": 1225,
+    "Criteria 4: Illiquid / Assets": 95,
+    "Criteria 3: Debt / Assets": 11,
+    "Criteria 5: Net Liquid < MCap": 24
+   },
+   "by_source": {
+    "yahoo": 1227,
+    "none": 1
+   },
+   "status": "ok",
+   "universe_version": "267cf075f1ed",
+   "universe_count": 1228,
+   "data_run_id": "20261216T045300Z-b83820",
+   "downloads": {
+    "ohlcv": 2425,
+    "info": 1228
+   },
+   "cache_hits": {
+    "ohlcv": 2456,
+    "statements": 2401,
+    "info": 1228,
+    "xbrl": 5
+   },
+   "breaker_tripped": false
+  }
  }
 ]
