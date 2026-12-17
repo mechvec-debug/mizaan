@@ -2670,5 +2670,148 @@
    "processed": 0,
    "failed": 0
   }
+ },
+ {
+  "run_id": "20261217T165818Z-54be0c",
+  "module_id": "annual_report",
+  "status": "ok",
+  "started_at": "2026-12-17T16:58:18Z",
+  "seconds": 0.039488121000005094,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "date": "2026-12-17",
+   "stopped": "completed",
+   "discovered": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "requests": 0,
+   "alerts": [],
+   "remaining": 0,
+   "processed": 0,
+   "failed": 0
+  }
+ },
+ {
+  "run_id": "20261217T165818Z-54be0c",
+  "module_id": "technical",
+  "status": "ok",
+  "started_at": "2026-12-17T16:58:18Z",
+  "seconds": 4858.362711998,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "module": "technical",
+   "run_at": "2026-12-17T22:28:18+05:30",
+   "requested": 1228,
+   "scanned": 1135,
+   "skipped": 92,
+   "failed": 1,
+   "by_state": {
+    "🟢 BUY TRIGGERED": 8,
+    "🔵 IN BUY ZONE": 102,
+    "🟡 WAIT FOR BUY ZONE": 326,
+    "✖ VOID": 651,
+    "🏁 TARGET HIT": 48
+   },
+   "by_grade": {
+    "A": 30,
+    "B": 52,
+    "C": 274,
+    "none": 779
+   },
+   "cross_lookback_bars": 3,
+   "min_bars": 250
+  }
+ },
+ {
+  "run_id": "20261217T165818Z-54be0c",
+  "module_id": "fundamental",
+  "status": "ok",
+  "started_at": "2026-12-17T18:19:16Z",
+  "seconds": 11950.945458025,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "module": "fundamental",
+   "display_name": "Quality Value Rebound",
+   "run_at": "2026-12-17T18:19:16+00:00",
+   "requested": 1228,
+   "evaluated": 1173,
+   "carried_forward": 0,
+   "skipped": 54,
+   "failed": 1,
+   "deferred": 0,
+   "degraded": 0,
+   "by_status": {
+    "WAIT (Fund)": 915,
+    "WAIT (Valuation)": 135,
+    "👀 WATCH": 82,
+    "WAIT (Price)": 41
+   },
+   "status": "partial",
+   "universe_version": "267cf075f1ed",
+   "universe_count": 1228,
+   "data_run_id": "20261217T165818Z-543bc6",
+   "downloads": {
+    "ohlcv": 2433,
+    "info": 1228,
+    "statements": 1173
+   },
+   "cache_hits": {
+    "ohlcv": 2455
+   },
+   "breaker_tripped": false
+  }
+ },
+ {
+  "run_id": "20261217T165818Z-54be0c",
+  "module_id": "shariah",
+  "status": "ok",
+  "started_at": "2026-12-17T21:38:27Z",
+  "seconds": 330.18888375000097,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "module": "shariah",
+   "display_name": "Shariah Compliance Screener",
+   "run_at": "2026-12-17T21:38:27+00:00",
+   "requested": 1228,
+   "evaluated": 1228,
+   "carried_forward": 0,
+   "failed": 0,
+   "by_verdict": {
+    "UNDETERMINED": 986,
+    "NON_COMPLIANT": 242
+   },
+   "undetermined_by_criterion": {
+    "Criteria 1: Core Business": 1228,
+    "Criteria 2: Impermissible Income": 1227,
+    "Criteria 6: Non-Compliant Inv": 1225,
+    "Criteria 4: Illiquid / Assets": 95,
+    "Criteria 3: Debt / Assets": 11,
+    "Criteria 5: Net Liquid < MCap": 24
+   },
+   "by_source": {
+    "yahoo": 1227,
+    "none": 1
+   },
+   "status": "ok",
+   "universe_version": "267cf075f1ed",
+   "universe_count": 1228,
+   "data_run_id": "20261217T165818Z-543bc6",
+   "downloads": {
+    "ohlcv": 2433,
+    "info": 1228,
+    "statements": 1228,
+    "xbrl": 5
+   },
+   "cache_hits": {
+    "ohlcv": 2455,
+    "info": 1228,
+    "statements": 1173
+   },
+   "breaker_tripped": false
+  }
  }
 ]

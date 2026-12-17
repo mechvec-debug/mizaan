@@ -214,6 +214,13 @@
      null
     ],
     [
+     4453000000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      157119000000.0,
      90416000000.0,
      53419000000.0,
@@ -657,6 +664,7 @@
     "Long Term Debt And Capital Lease Obligation",
     "Long Term Capital Lease Obligation",
     "Long Term Debt",
+    "Long Term Provisions",
     "Current Liabilities",
     "Other Current Liabilities",
     "Current Deferred Taxes Liabilities",
@@ -1547,7 +1555,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T05:08:22Z",
+ "fetched_at": "2026-12-17T21:38:13Z",
  "key": "statements|yahoo|ZYDUSLIFE|annual|v1",
  "version": "v1"
 }

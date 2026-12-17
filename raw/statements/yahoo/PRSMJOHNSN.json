@@ -899,6 +899,13 @@
      null
     ],
     [
+     -754500000.0,
+     -478500000.0,
+     null,
+     null,
+     null
+    ],
+    [
      1054600000.0,
      929600000.0,
      1619300000.0,
@@ -1111,6 +1118,7 @@
     "Net Income",
     "Minority Interests",
     "Net Income Including Noncontrolling Interests",
+    "Net Income Discontinuous Operations",
     "Net Income Continuous Operations",
     "Tax Provision",
     "Pretax Income",
@@ -1305,6 +1313,13 @@
      null
     ],
     [
+     -754500000.0,
+     -478500000.0,
+     null,
+     null,
+     null
+    ],
+    [
      1054600000.0,
      929600000.0,
      1619300000.0,
@@ -1517,6 +1532,7 @@
     "Net Income",
     "Minority Interests",
     "Net Income Including Noncontrolling Interests",
+    "Net Income Discontinuous Operations",
     "Net Income Continuous Operations",
     "Tax Provision",
     "Pretax Income",
@@ -1547,7 +1563,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T04:08:38Z",
+ "fetched_at": "2026-12-17T20:38:29Z",
  "key": "statements|yahoo|PRSMJOHNSN|annual|v1",
  "version": "v1"
 }

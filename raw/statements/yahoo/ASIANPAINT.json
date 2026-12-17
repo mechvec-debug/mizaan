@@ -424,6 +424,13 @@
      null
     ],
     [
+     4752800000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      2562000000.0,
      3691800000.0,
      4249600000.0,
@@ -701,6 +708,7 @@
     "Financial Assets Designatedas Fair Value Through Profitor Loss Total",
     "Long Term Equity Investment",
     "Investmentsin Associatesat Cost",
+    "Goodwill And Other Intangible Assets",
     "Other Intangible Assets",
     "Goodwill",
     "Net PPE",
@@ -882,6 +890,12 @@
      14935000000.0
     ],
     [
+     60034400000.0,
+     null,
+     null,
+     null
+    ],
+    [
      2406100000.0,
      1621100000.0,
      2476700000.0,
@@ -1020,6 +1034,7 @@
     "Net Income Including Noncontrolling Interests",
     "Net Income Continuous Operations",
     "Tax Provision",
+    "Pretax Income",
     "Other Non Operating Income Expenses",
     "Special Income Charges",
     "Other Special Charges",
@@ -1189,6 +1204,12 @@
      14935000000.0
     ],
     [
+     60034400000.0,
+     null,
+     null,
+     null
+    ],
+    [
      2406100000.0,
      1621100000.0,
      2476700000.0,
@@ -1327,6 +1348,7 @@
     "Net Income Including Noncontrolling Interests",
     "Net Income Continuous Operations",
     "Tax Provision",
+    "Pretax Income",
     "Other Non Operating Income Expenses",
     "Special Income Charges",
     "Other Special Charges",
@@ -1349,7 +1371,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T02:04:10Z",
+ "fetched_at": "2026-12-17T18:34:01Z",
  "key": "statements|yahoo|ASIANPAINT|annual|v1",
  "version": "v1"
 }

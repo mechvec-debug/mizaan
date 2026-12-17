@@ -822,6 +822,12 @@
      28019100000.0
     ],
     [
+     38792300000.0,
+     null,
+     null,
+     null
+    ],
+    [
      0.0,
      0.0,
      0.0,
@@ -892,6 +898,12 @@
      1115000000.0,
      3042300000.0,
      1271500000.0
+    ],
+    [
+     1525500000.0,
+     2023900000.0,
+     1297100000.0,
+     527000000.0
     ],
     [
      61600000.0,
@@ -1014,6 +1026,7 @@
     "Total Expenses",
     "Rent Expense Supplemental",
     "Diluted NI Availto Com Stockholders",
+    "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
     "Net Income",
     "Minority Interests",
@@ -1026,6 +1039,7 @@
     "Other Special Charges",
     "Write Off",
     "Impairment Of Capital Assets",
+    "Net Non Operating Interest Income Expense",
     "Total Other Finance Cost",
     "Interest Expense Non Operating",
     "Interest Income Non Operating",
@@ -1157,6 +1171,12 @@
      28019100000.0
     ],
     [
+     38792300000.0,
+     null,
+     null,
+     null
+    ],
+    [
      0.0,
      0.0,
      0.0,
@@ -1227,6 +1247,12 @@
      1115000000.0,
      3042300000.0,
      1271500000.0
+    ],
+    [
+     1525500000.0,
+     2023900000.0,
+     1297100000.0,
+     527000000.0
     ],
     [
      61600000.0,
@@ -1349,6 +1375,7 @@
     "Total Expenses",
     "Rent Expense Supplemental",
     "Diluted NI Availto Com Stockholders",
+    "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
     "Net Income",
     "Minority Interests",
@@ -1361,6 +1388,7 @@
     "Other Special Charges",
     "Write Off",
     "Impairment Of Capital Assets",
+    "Net Non Operating Interest Income Expense",
     "Total Other Finance Cost",
     "Interest Expense Non Operating",
     "Interest Income Non Operating",
@@ -1381,7 +1409,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T02:24:48Z",
+ "fetched_at": "2026-12-17T18:54:39Z",
  "key": "statements|yahoo|CIPLA|annual|v1",
  "version": "v1"
 }

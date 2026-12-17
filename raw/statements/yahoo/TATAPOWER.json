@@ -906,6 +906,13 @@
      null
     ],
     [
+     null,
+     null,
+     null,
+     0.0,
+     -4678300000.0
+    ],
+    [
      51175600000.0,
      47753700000.0,
      42801000000.0,
@@ -1060,6 +1067,13 @@
      null
     ],
     [
+     1275300000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      198185400000.0,
      199821400000.0,
      163566900000.0,
@@ -1105,6 +1119,7 @@
     "Net Income",
     "Minority Interests",
     "Net Income Including Noncontrolling Interests",
+    "Net Income Discontinuous Operations",
     "Net Income Continuous Operations",
     "Tax Provision",
     "Pretax Income",
@@ -1127,6 +1142,7 @@
     "Selling General And Administration",
     "Selling And Marketing Expense",
     "General And Administrative Expense",
+    "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
     "Operating Revenue"
@@ -1304,6 +1320,13 @@
      null
     ],
     [
+     null,
+     null,
+     null,
+     0.0,
+     -4678300000.0
+    ],
+    [
      51175600000.0,
      47753700000.0,
      42801000000.0,
@@ -1458,6 +1481,13 @@
      null
     ],
     [
+     1275300000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      198185400000.0,
      199821400000.0,
      163566900000.0,
@@ -1503,6 +1533,7 @@
     "Net Income",
     "Minority Interests",
     "Net Income Including Noncontrolling Interests",
+    "Net Income Discontinuous Operations",
     "Net Income Continuous Operations",
     "Tax Provision",
     "Pretax Income",
@@ -1525,13 +1556,14 @@
     "Selling General And Administration",
     "Selling And Marketing Expense",
     "General And Administrative Expense",
+    "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-10T04:45:50Z",
+ "fetched_at": "2026-12-17T21:15:41Z",
  "key": "statements|yahoo|TATAPOWER|annual|v1",
  "version": "v1"
 }

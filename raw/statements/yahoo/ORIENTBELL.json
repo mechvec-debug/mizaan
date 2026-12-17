@@ -354,6 +354,13 @@
      87519000.0
     ],
     [
+     117011000.0,
+     106451000.0,
+     null,
+     null,
+     null
+    ],
+    [
      29000.0,
      113000.0,
      197000.0,
@@ -614,6 +621,7 @@
     "Available For Sale Securities",
     "Long Term Equity Investment",
     "Investmentsin Associatesat Cost",
+    "Investmentsin Subsidiariesat Cost",
     "Goodwill And Other Intangible Assets",
     "Other Intangible Assets",
     "Net PPE",
@@ -1303,7 +1311,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T03:57:40Z",
+ "fetched_at": "2026-12-17T20:27:31Z",
  "key": "statements|yahoo|ORIENTBELL|annual|v1",
  "version": "v1"
 }

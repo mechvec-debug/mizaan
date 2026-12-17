@@ -249,6 +249,13 @@
      null
     ],
     [
+     283889000.0,
+     221061000.0,
+     null,
+     null,
+     null
+    ],
+    [
      26214000.0,
      22393000.0,
      15859000.0,
@@ -613,6 +620,7 @@
     "Current Debt And Capital Lease Obligation",
     "Current Capital Lease Obligation",
     "Current Debt",
+    "Pensionand Other Post Retirement Benefit Plans Current",
     "Current Provisions",
     "Payables",
     "Other Payable",
@@ -1427,7 +1435,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T02:22:18Z",
+ "fetched_at": "2026-12-17T18:52:09Z",
  "key": "statements|yahoo|CELLO|annual|v1",
  "version": "v1"
 }

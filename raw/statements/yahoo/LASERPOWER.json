@@ -9,6 +9,16 @@
    "columns_are_dates": true,
    "data": [
     [
+     140368342.0,
+     140368342.0,
+     140368342.0
+    ],
+    [
+     140368342.0,
+     140368342.0,
+     140368342.0
+    ],
+    [
      8010960000.0,
      4982330000.0,
      3931840000.0
@@ -380,6 +390,8 @@
     ]
    ],
    "index": [
+    "Ordinary Shares Number",
+    "Share Issued",
     "Net Debt",
     "Total Debt",
     "Tangible Book Value",
@@ -1045,7 +1057,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T05:11:30Z",
+ "fetched_at": "2026-12-17T21:41:21Z",
  "key": "statements|yahoo|LASERPOWER|annual|v1",
  "version": "v1"
 }

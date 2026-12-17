@@ -158,6 +158,13 @@
      null
     ],
     [
+     50600000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      985500000.0,
      995900000.0,
      783400000.0,
@@ -565,6 +572,7 @@
     "Total Liabilities Net Minority Interest",
     "Total Non Current Liabilities Net Minority Interest",
     "Other Non Current Liabilities",
+    "Tradeand Other Payables Non Current",
     "Non Current Deferred Revenue",
     "Non Current Deferred Taxes Liabilities",
     "Long Term Debt And Capital Lease Obligation",
@@ -1293,7 +1301,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T02:01:00Z",
+ "fetched_at": "2026-12-17T18:30:51Z",
  "key": "statements|yahoo|ARE&M|annual|v1",
  "version": "v1"
 }

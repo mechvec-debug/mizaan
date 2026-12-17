@@ -824,6 +824,12 @@
      -7466000.0
     ],
     [
+     322511000.0,
+     0.0,
+     null,
+     null
+    ],
+    [
      -186134000.0,
      -250847000.0,
      -296393000.0,
@@ -955,6 +961,7 @@
     "Other Non Operating Income Expenses",
     "Special Income Charges",
     "Other Special Charges",
+    "Restructuring And Mergern Acquisition",
     "Net Non Operating Interest Income Expense",
     "Total Other Finance Cost",
     "Interest Expense Non Operating",
@@ -1152,6 +1159,12 @@
      -7466000.0
     ],
     [
+     322511000.0,
+     0.0,
+     null,
+     null
+    ],
+    [
      -186134000.0,
      -250847000.0,
      -296393000.0,
@@ -1283,6 +1296,7 @@
     "Other Non Operating Income Expenses",
     "Special Income Charges",
     "Other Special Charges",
+    "Restructuring And Mergern Acquisition",
     "Net Non Operating Interest Income Expense",
     "Total Other Finance Cost",
     "Interest Expense Non Operating",
@@ -1303,7 +1317,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T02:41:52Z",
+ "fetched_at": "2026-12-17T19:11:43Z",
  "key": "statements|yahoo|EVEREADY|annual|v1",
  "version": "v1"
 }

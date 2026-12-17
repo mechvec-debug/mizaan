@@ -60,6 +60,10 @@
      null
     ],
     [
+     14274000000.0,
+     12616000000.0
+    ],
+    [
      494400000.0,
      494500000.0
     ],
@@ -120,6 +124,10 @@
      4578600000.0
     ],
     [
+     1644400000.0,
+     183400000.0
+    ],
+    [
      49900000.0,
      0.0
     ],
@@ -138,6 +146,10 @@
     [
      14490000.0,
      null
+    ],
+    [
+     8900000.0,
+     26900000.0
     ],
     [
      650700000.0,
@@ -164,6 +176,10 @@
      1694600000.0
     ],
     [
+     -1795000000.0,
+     -1500200000.0
+    ],
+    [
      5030600000.0,
      3194800000.0
     ],
@@ -176,6 +192,22 @@
      null
     ],
     [
+     3482100000.0,
+     2922200000.0
+    ],
+    [
+     191700000.0,
+     150000000.0
+    ],
+    [
+     2800000.0,
+     2800000.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
      20782000000.0,
      15336900000.0
     ],
@@ -184,8 +216,32 @@
      null
     ],
     [
+     0.0,
+     0.0
+    ],
+    [
+     1020200000.0,
+     250700000.0
+    ],
+    [
      5357800000.0,
      5082900000.0
+    ],
+    [
+     4704400000.0,
+     4223700000.0
+    ],
+    [
+     53400000.0,
+     19700000.0
+    ],
+    [
+     600000000.0,
+     839500000.0
+    ],
+    [
+     356600000.0,
+     170100000.0
     ],
     [
      75500000.0,
@@ -194,6 +250,14 @@
     [
      8280200000.0,
      5301500000.0
+    ],
+    [
+     -186600000.0,
+     -178300000.0
+    ],
+    [
+     8466800000.0,
+     5479800000.0
     ],
     [
      5691700000.0,
@@ -206,6 +270,14 @@
     [
      5691700000.0,
      4531400000.0
+    ],
+    [
+     5480000000.0,
+     4079500000.0
+    ],
+    [
+     211700000.0,
+     451900000.0
     ]
    ],
    "index": [
@@ -222,6 +294,7 @@
     "Total Equity Gross Minority Interest",
     "Stockholders Equity",
     "Other Equity Interest",
+    "Retained Earnings",
     "Capital Stock",
     "Common Stock",
     "Total Liabilities Net Minority Interest",
@@ -237,28 +310,45 @@
     "Pensionand Other Post Retirement Benefit Plans Current",
     "Current Provisions",
     "Payables",
+    "Other Payable",
     "Total Tax Payable",
     "Accounts Payable",
     "Total Assets",
     "Total Non Current Assets",
     "Other Non Current Assets",
+    "Non Current Prepaid Assets",
     "Non Current Deferred Taxes Assets",
     "Investmentin Financial Assets",
     "Available For Sale Securities",
     "Investment Properties",
     "Goodwill And Other Intangible Assets",
     "Net PPE",
+    "Accumulated Depreciation",
     "Gross PPE",
     "Construction In Progress",
     "Other Properties",
+    "Machinery Furniture Equipment",
+    "Buildings And Improvements",
+    "Land And Improvements",
+    "Properties",
     "Current Assets",
     "Other Current Assets",
+    "Restricted Cash",
+    "Prepaid Assets",
     "Inventory",
+    "Finished Goods",
+    "Work In Process",
+    "Raw Materials",
+    "Other Receivables",
     "Taxes Receivable",
     "Accounts Receivable",
+    "Allowance For Doubtful Accounts Receivable",
+    "Gross Accounts Receivable",
     "Cash Cash Equivalents And Short Term Investments",
     "Other Short Term Investments",
-    "Cash And Cash Equivalents"
+    "Cash And Cash Equivalents",
+    "Cash Equivalents",
+    "Cash Financial"
    ]
   },
   "financials": {
@@ -313,6 +403,10 @@
      1400000.0
     ],
     [
+     399100000.0,
+     null
+    ],
+    [
      4144849179.735165,
      1213100000.0
     ],
@@ -323,6 +417,10 @@
     [
      29685600000.0,
      5687300000.0
+    ],
+    [
+     62700000.0,
+     null
     ],
     [
      2176700000.0,
@@ -365,12 +463,28 @@
      0.0
     ],
     [
+     1674100000.0,
+     null
+    ],
+    [
+     39700000.0,
+     null
+    ],
+    [
+     286900000.0,
+     null
+    ],
+    [
      397000000.0,
      -1400000.0
     ],
     [
      2100000.0,
      1400000.0
+    ],
+    [
+     399100000.0,
+     null
     ],
     [
      3754600000.0,
@@ -389,8 +503,28 @@
      92700000.0
     ],
     [
+     0.0,
+     null
+    ],
+    [
      313800000.0,
      92700000.0
+    ],
+    [
+     246500000.0,
+     null
+    ],
+    [
+     57400000.0,
+     null
+    ],
+    [
+     189100000.0,
+     null
+    ],
+    [
+     62700000.0,
+     null
     ],
     [
      10196000000.0,
@@ -417,9 +551,11 @@
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
+    "Interest Income",
     "Normalized Income",
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
+    "Rent Expense Supplemental",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -430,13 +566,22 @@
     "Pretax Income",
     "Other Non Operating Income Expenses",
     "Special Income Charges",
+    "Other Special Charges",
+    "Write Off",
+    "Restructuring And Mergern Acquisition",
     "Net Non Operating Interest Income Expense",
     "Interest Expense Non Operating",
+    "Interest Income Non Operating",
     "Operating Income",
     "Operating Expense",
     "Other Operating Expenses",
     "Depreciation And Amortization In Income Statement",
+    "Amortization",
     "Depreciation Income Statement",
+    "Selling General And Administration",
+    "Selling And Marketing Expense",
+    "General And Administrative Expense",
+    "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
     "Operating Revenue"
@@ -494,6 +639,10 @@
      1400000.0
     ],
     [
+     399100000.0,
+     null
+    ],
+    [
      4144849179.735165,
      1213100000.0
     ],
@@ -504,6 +653,10 @@
     [
      29685600000.0,
      5687300000.0
+    ],
+    [
+     62700000.0,
+     null
     ],
     [
      2176700000.0,
@@ -546,12 +699,28 @@
      0.0
     ],
     [
+     1674100000.0,
+     null
+    ],
+    [
+     39700000.0,
+     null
+    ],
+    [
+     286900000.0,
+     null
+    ],
+    [
      397000000.0,
      -1400000.0
     ],
     [
      2100000.0,
      1400000.0
+    ],
+    [
+     399100000.0,
+     null
     ],
     [
      3754600000.0,
@@ -570,8 +739,28 @@
      92700000.0
     ],
     [
+     0.0,
+     null
+    ],
+    [
      313800000.0,
      92700000.0
+    ],
+    [
+     246500000.0,
+     null
+    ],
+    [
+     57400000.0,
+     null
+    ],
+    [
+     189100000.0,
+     null
+    ],
+    [
+     62700000.0,
+     null
     ],
     [
      10196000000.0,
@@ -598,9 +787,11 @@
     "EBIT",
     "Net Interest Income",
     "Interest Expense",
+    "Interest Income",
     "Normalized Income",
     "Net Income From Continuing And Discontinued Operation",
     "Total Expenses",
+    "Rent Expense Supplemental",
     "Diluted NI Availto Com Stockholders",
     "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
@@ -611,20 +802,29 @@
     "Pretax Income",
     "Other Non Operating Income Expenses",
     "Special Income Charges",
+    "Other Special Charges",
+    "Write Off",
+    "Restructuring And Mergern Acquisition",
     "Net Non Operating Interest Income Expense",
     "Interest Expense Non Operating",
+    "Interest Income Non Operating",
     "Operating Income",
     "Operating Expense",
     "Other Operating Expenses",
     "Depreciation And Amortization In Income Statement",
+    "Amortization",
     "Depreciation Income Statement",
+    "Selling General And Administration",
+    "Selling And Marketing Expense",
+    "General And Administrative Expense",
+    "Rent And Landing Fees",
     "Gross Profit",
     "Cost Of Revenue",
     "Operating Revenue"
    ]
   }
  },
- "fetched_at": "2026-12-10T04:32:32Z",
+ "fetched_at": "2026-12-17T21:02:23Z",
  "key": "statements|yahoo|SKFINDUS|annual|v1",
  "version": "v1"
 }

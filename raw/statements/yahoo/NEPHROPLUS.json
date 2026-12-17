@@ -151,10 +151,24 @@
      null
     ],
     [
+     -1070000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      58570000.0,
      48200000.0,
      33150000.0,
      40850000.0,
+     null
+    ],
+    [
+     1070000.0,
+     null,
+     null,
+     null,
      null
     ],
     [
@@ -515,7 +529,9 @@
     "Common Stock",
     "Total Liabilities Net Minority Interest",
     "Total Non Current Liabilities Net Minority Interest",
+    "Other Non Current Liabilities",
     "Non Current Pension And Other Postretirement Benefit Plans",
+    "Tradeand Other Payables Non Current",
     "Non Current Deferred Taxes Liabilities",
     "Long Term Debt And Capital Lease Obligation",
     "Long Term Capital Lease Obligation",
@@ -1237,7 +1253,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T03:49:50Z",
+ "fetched_at": "2026-12-17T20:19:41Z",
  "key": "statements|yahoo|NEPHROPLUS|annual|v1",
  "version": "v1"
 }

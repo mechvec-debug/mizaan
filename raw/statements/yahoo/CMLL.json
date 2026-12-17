@@ -82,6 +82,12 @@
      1996931000.0
     ],
     [
+     35000.0,
+     0.0,
+     0.0,
+     null
+    ],
+    [
      6475396000.0,
      4892971000.0,
      2959338000.0,
@@ -92,6 +98,12 @@
      3762971000.0,
      2449338000.0,
      1486931000.0
+    ],
+    [
+     594167000.0,
+     594167000.0,
+     0.0,
+     null
     ],
     [
      535833000.0,
@@ -122,6 +134,12 @@
      4376000.0,
      1586000.0,
      814000.0
+    ],
+    [
+     13799000.0,
+     2000.0,
+     106000.0,
+     null
     ],
     [
      1077406000.0,
@@ -226,6 +244,12 @@
      40886000.0
     ],
     [
+     0.0,
+     0.0,
+     0.0,
+     null
+    ],
+    [
      353749000.0,
      191181000.0,
      140015000.0,
@@ -262,6 +286,12 @@
      290000.0
     ],
     [
+     3480000.0,
+     3480000.0,
+     3480000.0,
+     null
+    ],
+    [
      969000.0,
      1369000.0,
      1704000.0,
@@ -271,6 +301,12 @@
      956000.0,
      1369000.0,
      1704000.0,
+     null
+    ],
+    [
+     13000.0,
+     0.0,
+     0.0,
      null
     ],
     [
@@ -296,6 +332,12 @@
      105325000.0,
      103477000.0,
      118801000.0
+    ],
+    [
+     106113000.0,
+     null,
+     null,
+     null
     ],
     [
      17390550000.0,
@@ -326,6 +368,18 @@
      4523539000.0,
      4079877000.0,
      2034724000.0
+    ],
+    [
+     74322000.0,
+     57740000.0,
+     null,
+     null
+    ],
+    [
+     4900000.0,
+     null,
+     null,
+     null
     ],
     [
      271564000.0,
@@ -425,13 +479,16 @@
     "Common Stock Equity",
     "Total Capitalization",
     "Total Equity Gross Minority Interest",
+    "Minority Interest",
     "Stockholders Equity",
     "Retained Earnings",
+    "Additional Paid In Capital",
     "Capital Stock",
     "Common Stock",
     "Total Liabilities Net Minority Interest",
     "Total Non Current Liabilities Net Minority Interest",
     "Non Current Pension And Other Postretirement Benefit Plans",
+    "Tradeand Other Payables Non Current",
     "Non Current Deferred Taxes Liabilities",
     "Long Term Debt And Capital Lease Obligation",
     "Long Term Capital Lease Obligation",
@@ -449,23 +506,29 @@
     "Total Non Current Assets",
     "Other Non Current Assets",
     "Non Current Prepaid Assets",
+    "Non Current Deferred Assets",
     "Investmentin Financial Assets",
     "Available For Sale Securities",
     "Financial Assets Designatedas Fair Value Through Profitor Loss Total",
     "Long Term Equity Investment",
     "Investments In Other Ventures Under Equity Method",
     "Investmentsin Associatesat Cost",
+    "Investment Properties",
     "Goodwill And Other Intangible Assets",
     "Other Intangible Assets",
+    "Goodwill",
     "Net PPE",
     "Accumulated Depreciation",
     "Gross PPE",
     "Construction In Progress",
+    "Other Properties",
     "Machinery Furniture Equipment",
     "Buildings And Improvements",
     "Land And Improvements",
     "Properties",
     "Current Assets",
+    "Other Current Assets",
+    "Current Deferred Assets",
     "Prepaid Assets",
     "Inventory",
     "Finished Goods",
@@ -1183,7 +1246,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T05:09:31Z",
+ "fetched_at": "2026-12-17T21:39:21Z",
  "key": "statements|yahoo|CMLL|annual|v1",
  "version": "v1"
 }

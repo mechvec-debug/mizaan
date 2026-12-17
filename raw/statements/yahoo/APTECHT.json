@@ -137,6 +137,13 @@
      null
     ],
     [
+     157434000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      57398000.0,
      26567000.0,
      25038000.0,
@@ -162,6 +169,13 @@
      26567000.0,
      25038000.0,
      24263000.0,
+     null
+    ],
+    [
+     1633922000.0,
+     null,
+     null,
+     null,
      null
     ],
     [
@@ -513,10 +527,12 @@
     "Capital Stock",
     "Common Stock",
     "Total Liabilities Net Minority Interest",
+    "Total Non Current Liabilities Net Minority Interest",
     "Non Current Pension And Other Postretirement Benefit Plans",
     "Long Term Debt And Capital Lease Obligation",
     "Long Term Capital Lease Obligation",
     "Long Term Provisions",
+    "Current Liabilities",
     "Other Current Liabilities",
     "Current Debt And Capital Lease Obligation",
     "Current Capital Lease Obligation",
@@ -1315,7 +1331,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T02:00:46Z",
+ "fetched_at": "2026-12-17T18:30:37Z",
  "key": "statements|yahoo|APTECHT|annual|v1",
  "version": "v1"
 }

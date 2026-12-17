@@ -165,6 +165,13 @@
      null
     ],
     [
+     52650000.0,
+     0.0,
+     null,
+     null,
+     null
+    ],
+    [
      243840000.0,
      452570000.0,
      196480000.0,
@@ -517,6 +524,7 @@
     "Total Non Current Liabilities Net Minority Interest",
     "Other Non Current Liabilities",
     "Tradeand Other Payables Non Current",
+    "Non Current Deferred Revenue",
     "Long Term Debt And Capital Lease Obligation",
     "Long Term Capital Lease Obligation",
     "Long Term Debt",
@@ -1331,7 +1339,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T04:21:52Z",
+ "fetched_at": "2026-12-17T20:51:43Z",
  "key": "statements|yahoo|SAKSOFT|annual|v1",
  "version": "v1"
 }

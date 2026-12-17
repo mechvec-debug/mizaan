@@ -848,6 +848,13 @@
      null
     ],
     [
+     258434500000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      0.0,
      0.0,
      0.0,
@@ -1048,6 +1055,7 @@
     "Total Expenses",
     "Rent Expense Supplemental",
     "Diluted NI Availto Com Stockholders",
+    "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
     "Net Income",
     "Minority Interests",
@@ -1206,6 +1214,13 @@
      null
     ],
     [
+     258434500000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      0.0,
      0.0,
      0.0,
@@ -1406,6 +1421,7 @@
     "Total Expenses",
     "Rent Expense Supplemental",
     "Diluted NI Availto Com Stockholders",
+    "Net Income Common Stockholders",
     "Otherunder Preferred Stock Dividend",
     "Net Income",
     "Minority Interests",
@@ -1435,7 +1451,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T02:18:48Z",
+ "fetched_at": "2026-12-17T18:48:39Z",
  "key": "statements|yahoo|BPCL|annual|v1",
  "version": "v1"
 }

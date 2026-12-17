@@ -424,6 +424,13 @@
      null
     ],
     [
+     5242000000.0,
+     2561000000.0,
+     1817000000.0,
+     2100000000.0,
+     null
+    ],
+    [
      null,
      null,
      59000000.0,
@@ -764,6 +771,7 @@
     "Other Non Current Assets",
     "Non Current Prepaid Assets",
     "Non Current Deferred Assets",
+    "Non Current Deferred Taxes Assets",
     "Duefrom Related Parties Non Current",
     "Non Current Accounts Receivable",
     "Financial Assets",
@@ -880,6 +888,13 @@
      null
     ],
     [
+     13790000000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      7909000000.0,
      9247000000.0,
      8260000000.0,
@@ -926,6 +941,13 @@
      131354000000.0,
      110452000000.0,
      113500000000.0,
+     null
+    ],
+    [
+     131974000000.0,
+     null,
+     null,
+     null,
      null
     ],
     [
@@ -1142,6 +1164,7 @@
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
     "EBIT",
+    "Net Interest Income",
     "Interest Expense",
     "Interest Income",
     "Normalized Income",
@@ -1149,6 +1172,7 @@
     "Total Expenses",
     "Total Operating Income As Reported",
     "Diluted NI Availto Com Stockholders",
+    "Net Income Common Stockholders",
     "Net Income",
     "Minority Interests",
     "Net Income Including Noncontrolling Interests",
@@ -1254,6 +1278,13 @@
      null
     ],
     [
+     13790000000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      7909000000.0,
      9247000000.0,
      8260000000.0,
@@ -1300,6 +1331,13 @@
      131354000000.0,
      110452000000.0,
      113500000000.0,
+     null
+    ],
+    [
+     131974000000.0,
+     null,
+     null,
+     null,
      null
     ],
     [
@@ -1516,6 +1554,7 @@
     "Reconciled Depreciation",
     "Reconciled Cost Of Revenue",
     "EBIT",
+    "Net Interest Income",
     "Interest Expense",
     "Interest Income",
     "Normalized Income",
@@ -1523,6 +1562,7 @@
     "Total Expenses",
     "Total Operating Income As Reported",
     "Diluted NI Availto Com Stockholders",
+    "Net Income Common Stockholders",
     "Net Income",
     "Minority Interests",
     "Net Income Including Noncontrolling Interests",
@@ -1555,7 +1595,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T05:05:34Z",
+ "fetched_at": "2026-12-17T21:35:25Z",
  "key": "statements|yahoo|WIPRO|annual|v1",
  "version": "v1"
 }

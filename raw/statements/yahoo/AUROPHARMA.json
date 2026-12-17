@@ -25,6 +25,13 @@
      null
     ],
     [
+     4848000000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
      80728400000.0,
      82628700000.0,
      66476300000.0,
@@ -644,6 +651,7 @@
    "index": [
     "Ordinary Shares Number",
     "Share Issued",
+    "Net Debt",
     "Total Debt",
     "Tangible Book Value",
     "Invested Capital",
@@ -1547,7 +1555,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T02:06:18Z",
+ "fetched_at": "2026-12-17T18:36:09Z",
  "key": "statements|yahoo|AUROPHARMA|annual|v1",
  "version": "v1"
 }

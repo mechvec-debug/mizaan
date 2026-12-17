@@ -355,6 +355,13 @@
     ],
     [
      13207300000.0,
+     null,
+     null,
+     null,
+     null
+    ],
+    [
+     13207300000.0,
      12202200000.0,
      11616700000.0,
      11144100000.0,
@@ -614,6 +621,7 @@
     "Financial Assets Designatedas Fair Value Through Profitor Loss Total",
     "Long Term Equity Investment",
     "Investmentsin Associatesat Cost",
+    "Goodwill And Other Intangible Assets",
     "Other Intangible Assets",
     "Net PPE",
     "Accumulated Depreciation",
@@ -1395,7 +1403,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T03:00:28Z",
+ "fetched_at": "2026-12-17T19:30:19Z",
  "key": "statements|yahoo|HEROMOTOCO|annual|v1",
  "version": "v1"
 }

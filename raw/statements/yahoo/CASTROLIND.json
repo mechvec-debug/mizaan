@@ -263,6 +263,13 @@
      null
     ],
     [
+     10501700000.0,
+     10724900000.0,
+     10961100000.0,
+     8352000000.0,
+     null
+    ],
+    [
      711900000.0,
      826900000.0,
      1035500000.0,
@@ -552,6 +559,7 @@
     "Total Tax Payable",
     "Accounts Payable",
     "Total Assets",
+    "Total Non Current Assets",
     "Other Non Current Assets",
     "Defined Pension Benefit",
     "Non Current Prepaid Assets",
@@ -1323,7 +1331,7 @@
    ]
   }
  },
- "fetched_at": "2026-12-10T02:21:28Z",
+ "fetched_at": "2026-12-17T18:51:19Z",
  "key": "statements|yahoo|CASTROLIND|annual|v1",
  "version": "v1"
 }
