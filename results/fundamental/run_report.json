@@ -1,7 +1,7 @@
 {
  "module": "fundamental",
  "display_name": "Quality Value Rebound",
- "run_at": "2026-12-18T17:11:40+00:00",
+ "run_at": "2026-12-21T20:39:09+00:00",
  "requested": 1228,
  "evaluated": 1174,
  "carried_forward": 0,
@@ -10,17 +10,17 @@
  "deferred": 0,
  "degraded": 0,
  "by_status": {
-  "WAIT (Fund)": 916,
-  "WAIT (Valuation)": 135,
-  "👀 WATCH": 84,
+  "WAIT (Fund)": 917,
+  "WAIT (Valuation)": 133,
+  "👀 WATCH": 85,
   "WAIT (Price)": 39
  },
  "status": "partial",
  "universe_version": "267cf075f1ed",
  "universe_count": 1228,
- "data_run_id": "20261218T163044Z-69a4f1",
+ "data_run_id": "20261221T195815Z-84edab",
  "downloads": {
-  "ohlcv": 1229,
+  "ohlcv": 1228,
   "info": 1228
  },
  "cache_hits": {
@@ -29,7 +29,7 @@
  },
  "breaker_tripped": false,
  "failed_detail": {
-  "ELPROINTL": "stale_price: last bar 2026-11-23 is 25 days old (suspended or delisted?); history starts 2026-04-22, later than the requested window start (recent listing)"
+  "ELPROINTL": "stale_price: last bar 2026-11-23 is 28 days old (suspended or delisted?); history starts 2026-04-22, later than the requested window start (recent listing)"
  },
  "skipped_detail": {
   "3BBLACKBIO": "only 84 daily bars (< 120)",
@@ -49,7 +49,7 @@
   "FRONTSP": "only 84 daily bars (< 120)",
   "GNRL": "only 84 daily bars (< 120)",
   "HALDYNGL": "only 84 daily bars (< 120)",
-  "HEG": "only 105 daily bars (< 120)",
+  "HEG": "only 106 daily bars (< 120)",
   "HORIZONIND": "only 80 daily bars (< 120)",
   "HTEL": "only 74 daily bars (< 120)",
   "INDOMIM": "only 97 daily bars (< 120)",
