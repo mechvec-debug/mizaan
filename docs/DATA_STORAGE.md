@@ -60,3 +60,10 @@ steps:
   refreshes that ticker's history (otherwise stored adjusted prices would silently drift).
 * Screeners get **copies**; reading never writes; writes are atomic (temp file + replace).
 * Yahoo rate limit -> back-off -> after 3 consecutive failures the circuit breaker stops the run; the next run resumes.
+
+## Refresh policy (Phase 15)
+* **Prices (ohlcv):** every day, one request per stock (the unavoidable part).
+* **Yahoo info:** `cache_freshness_hours.info` + a per-stock share of `cache_stagger_hours.info` (default 96 h). With info = 120 each stock refreshes every 5-9 days, so about 1/7 of the
+  universe per day instead of all of it. Market cap and PE are kept current from today's close (`screeners/fundamental/freshen.py`).
+* **Statements:** `statements` + `cache_stagger_hours.statements` (default 480 h): with 480, every 20-40 days per stock, spread evenly.
+* The stagger is a stable hash of the ticker, so a stock keeps its own schedule and refreshes never bunch up again after the first cycle.

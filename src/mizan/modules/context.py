@@ -24,6 +24,7 @@ class RunContext:
     xbrl_provider_factory: Callable | None = None
     report_provider_factory: Callable | None = None
     llm_factory: Callable | None = None
+    evidence_repo_dir: Path | None = None            # reports you ingested by hand (default: <project>/data/evidence, committed to git)
     registry: object | None = None
     _dm: object | None = None
 
@@ -73,6 +74,11 @@ class RunContext:
     def evidence(self):
         from ..screeners.shariah.evidence import EvidenceStore
         return EvidenceStore(self.store / "state" / "shariah_evidence")
+
+    def evidence_for_screening(self):
+        """What the Shariah screener reads: your ingested reports (repository) + the automatic AI batch (data store)."""
+        from ..screeners.shariah.evidence import EvidenceStore, LayeredEvidence
+        return LayeredEvidence([EvidenceStore(self.evidence_repo_dir or (self.root / "data" / "evidence")), self.evidence()])
 
     def xbrl_provider(self):
         if self.xbrl_provider_factory:

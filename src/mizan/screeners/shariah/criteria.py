@@ -117,6 +117,9 @@ def evaluate(p: dict, to_crore: float | None, mcap_cr: float | None, evidence: d
         out[CRITERIA[5]] = Outcome(r < t.max_non_compliant_inv_pct, f"{r:.2f}% (₹{nci:,.0f} Cr)", th6)
     elif p.get("inv_ub") is not None and p["inv_ub"] / ta * 100 < t.max_non_compliant_inv_pct:
         out[CRITERIA[5]] = Outcome(True, f"≤ {p['inv_ub'] / ta * 100:.2f}% (upper bound: all investments)", th6)
+    elif evidence.get("total_investments") is not None and to_crore and evidence["total_investments"] / cr(ta) * 100 < t.max_non_compliant_inv_pct:
+        tot = evidence["total_investments"]                      # the report's balance-sheet total is an upper bound, exactly like the statements' total
+        out[CRITERIA[5]] = Outcome(True, f"≤ {tot / cr(ta) * 100:.2f}% (upper bound: total investments ₹{tot:,.0f} Cr per annual report)", th6)
     else:
         out[CRITERIA[5]] = Outcome(None, "N/A", th6, "investment classification pending (annual-report analysis)")
 

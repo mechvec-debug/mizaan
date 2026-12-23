@@ -188,7 +188,7 @@ class TestTokenBudget(Base):
         self.assertEqual(b.stopped, "token_budget")
 
     def test_warning_alert_at_80_percent(self):
-        r = self.run_day(0, cfg=self.cfg(daily_token_budget=4000))      # 3 calls fit (82% used), a 4th would not
+        r = self.run_day(0, cfg=self.cfg(daily_token_budget=6800))      # tuned to the prompt length: three calls fit, a fourth would not (re-tune if the prompt changes)
         self.assertTrue(any("daily budget" in a for a in r.alerts))
         self.assertTrue(any("stopped early" in a for a in r.alerts))
 
@@ -343,7 +343,7 @@ class TestResultsAndEvidence(Base):
         used, _ = self.ev.for_fy("S000", "2026-03-31")
         self.assertEqual(used, {"impermissible_interest_income": 5.0})        # null stays pending; value without evidence is rejected
         rec = AnalysisStore(self.d / "state" / "annual_report" / "analyses").records("S000")[0]
-        self.assertEqual(sorted(rec["fields_rejected"]), ["haram_business_revenue", "non_compliant_investments"])
+        self.assertEqual(sorted(rec["fields_rejected"]), ["haram_business_revenue", "non_compliant_investments", "total_investments"])
         self.assertEqual(self.ev.get("S000")["impermissible_interest_income"]["source"], "ai")
         self.assertEqual(self.ev.get("S000")["impermissible_interest_income"]["model"], "fake-model")
 
@@ -376,7 +376,8 @@ class TestResultsAndEvidence(Base):
                                    "impermissible_interest_income": {"value": -1, "evidence": "x"},
                                    "non_compliant_investments": {"value": True, "evidence": "x"}})
         self.assertEqual(ok, {"haram_business_revenue": (0.0, "nil per note")})
-        self.assertEqual(set(bad), {"impermissible_interest_income", "non_compliant_investments"})
+        self.assertEqual(set(bad), {"impermissible_interest_income", "non_compliant_investments", "total_investments"})   # the 4th field was not in the answer
+        self.assertEqual(bad["total_investments"], "missing from the answer")
 
     def test_pdf_is_only_a_fallback_for_xml_without_note_text(self):
         self.rep.content["S000.xml"] = NUMERIC_ONLY

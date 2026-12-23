@@ -38,14 +38,19 @@ class ReportProvider(Protocol):
 class BseReportProvider:
     """Not exercised against the live BSE service in the build sandbox (no network)."""
 
-    def __init__(self, bse: BseXbrlProvider, parse):
-        self.bse, self.parse = bse, parse
+    def __init__(self, bse: BseXbrlProvider, parse, pdf_fallback: bool = True):
+        self.bse, self.parse, self.pdf_fallback = bse, parse, pdf_fallback
+
+    @staticmethod
+    def _is_annual_pdf(att: str, subj: str, head: str) -> bool:
+        return att.lower().endswith(".pdf") and "ANNUAL REPORT" in subj + head
 
     def find(self, symbol: str, bse_code: str | None, today: datetime | None = None) -> ReportRef | None:
+        """XML (XBRL) first; if the company has no usable XML filing, its annual-report PDF. One BSE listing serves both."""
         if not bse_code:
             return None
-        today = today or datetime.now()
-        for c in self.bse._candidates(bse_code, today)[: self.bse.max_candidates]:
+        rows = self.bse._candidates(bse_code, today or datetime.now(), accept=lambda a, s, h: True)
+        for c in [r for r in rows if self.bse._is_xbrl(r["attachment"], r["subject"], r.get("headline", ""))][: self.bse.max_candidates]:
             raw = self.bse.download(c["attachment"])
             xml = xml_from_bytes(raw) if raw else None
             try:
@@ -54,13 +59,17 @@ class BseReportProvider:
                 facts = None
             if facts and facts.get("annual"):
                 return ReportRef("xbrl", c["attachment"], c["news_date"], facts.get("fy_end"), hashlib.sha256(xml).hexdigest()[:16], "bse_xbrl")
+        if self.pdf_fallback:
+            for c in rows:
+                if self._is_annual_pdf(c["attachment"], c["subject"], c.get("headline", "")):
+                    ver = hashlib.sha256(f"{c['attachment']}|{c['news_date']}".encode()).hexdigest()[:16]
+                    return ReportRef("pdf", c["attachment"], c["news_date"], None, ver, "bse_pdf")
         return None
 
     def find_pdf(self, symbol: str, bse_code: str | None, today: datetime | None = None) -> ReportRef | None:
         if not bse_code:
             return None
-        accept = lambda att, subj, head: att.lower().endswith(".pdf") and "ANNUAL REPORT" in subj + head
-        for c in self.bse._candidates(bse_code, today or datetime.now(), accept)[:1]:
+        for c in self.bse._candidates(bse_code, today or datetime.now(), self._is_annual_pdf)[:1]:
             ver = hashlib.sha256(f"{c['attachment']}|{c['news_date']}".encode()).hexdigest()[:16]
             return ReportRef("pdf", c["attachment"], c["news_date"], None, ver, "bse_pdf")
         return None

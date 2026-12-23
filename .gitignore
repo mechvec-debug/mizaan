@@ -11,3 +11,7 @@ data_store/
 data/universe/backups/
 config/app.local.yaml
 data_store_test/
+# PDFs you download stay on your PC; only the tiny evidence files in data/evidence/ are committed
+annual_reports_inbox/
+annual_reports_ingest_state/
+annual_report_todo.csv

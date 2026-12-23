@@ -37,8 +37,8 @@ def run_fundamental(ctx) -> dict:
 
 def run_shariah(ctx) -> dict:
     from ..screeners import shariah as s
-    return s.run(ctx.universe(), ctx.data_manager(), ctx.results_dir("shariah"), ctx.mapper(), ctx.evidence(), s.ShariahParams(),
-                 xbrl_provider=ctx.xbrl_provider(), now=ctx.now())
+    return s.run(ctx.universe(), ctx.data_manager(), ctx.results_dir("shariah"), ctx.mapper(), ctx.evidence_for_screening(), s.ShariahParams(),
+                 xbrl_provider=ctx.xbrl_provider() if (ctx.cfg.get("shariah") or {}).get("use_xbrl", False) else None, now=ctx.now())
 
 
 def run_annual_report(ctx) -> dict:

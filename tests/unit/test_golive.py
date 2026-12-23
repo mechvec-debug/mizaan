@@ -344,7 +344,7 @@ class TestWorkflows(unittest.TestCase):
 
     def test_structure_and_safety(self):
         wf = self.load()
-        self.assertEqual(set(wf), {"daily_pipeline.yml", "annual_report_batch.yml", "data_maintenance.yml"})
+        self.assertEqual(set(wf), {"daily_pipeline.yml", "annual_report_batch.yml", "data_maintenance.yml", "annual_reports_intake.yml"})   # a new workflow is added deliberately
         for name, (raw, d) in wf.items():
             self.assertEqual(d["concurrency"], {"group": "mizan-data", "cancel-in-progress": False}, name)       # one writer of the data branch
             self.assertEqual(d["permissions"], {"contents": "write"}, name)

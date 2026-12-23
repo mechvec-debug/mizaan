@@ -83,3 +83,11 @@ with its reason; the same reasons are in `data_store*/results/<module>/run_repor
 
 **The test suite is slow on Windows** (it creates thousands of small files): exclude the project folder from real-time antivirus scanning, or find the slow tests with
 `python -m pytest tests -q --durations=15`.
+
+## Fixing a wrong deployment on Streamlit Community Cloud
+If the Cloud logs show `main module: 'original/fundamental/app.py'` and `ModuleNotFoundError: No module named 'gspread'`, the app was
+pointed at the OLD pre-migration file in `original/fundamental/` (a reference copy that is never meant to run). Fix:
+1. share.streamlit.io -> your app -> **⋮ -> Settings -> General** -> **Main file path** = `src/mizan/dashboard/app.py`
+2. Settings -> **Secrets**: `MIZAN_DATA_REPO_URL = "https://github.com/mechvec-debug/mizaan.git"`  (do NOT add the admin password hash there)
+3. Settings -> **Python version**: 3.12 (the version this project is tested on), then **Reboot app**.
+`runtime.txt` (python-3.12) is also committed as a hint for the Cloud.

@@ -5,7 +5,7 @@ paths:
   store: data_store                               # = checkout of the `data` branch (see docs/DATA_STORAGE.md)
   # inside the store: raw/ ledger/ state/ results/ published/   (all committed to the data branch)
 data:
-  cache_freshness_hours: { ohlcv: 20, info: 20, statements: 168, xbrl: 8760, xbrl_missing: 168 }   # info daily; statements weekly; annual XBRL ~1 year; 'no filing found' re-checked weekly
+  cache_freshness_hours: { ohlcv: 20, info: 120, statements: 480, xbrl: 8760, xbrl_missing: 168 }   # info daily; statements weekly; annual XBRL ~1 year; 'no filing found' re-checked weekly
   ohlcv:
     initial_history_years: 10         # first download; later runs only append the new day(s)
     overlap_days: 7                   # re-fetched on every incremental run to detect dividend/split revisions
@@ -26,12 +26,12 @@ data:
     rpm_by_source: { bse: 20 }          # BSE is a separate service: its own, gentler budget
 annual_report:
   # --- you must set these two from your AI provider's CURRENT limits; until then the batch refuses to run (it never guesses) ---
-  daily_token_budget: null           # total tokens (input + output) the batch may use per day
-  requests_per_minute: null          # AI requests per minute
+  daily_token_budget: 2000000           # total tokens (input + output) the batch may use per day
+  requests_per_minute: 30          # AI requests per minute
   # --- fixed by the requirements / sensible defaults ---
   max_stocks_per_day: 100            # hard ceiling: values above 100 are clamped to 100
   warn_at_fraction: 0.8              # monitor alert when 80% of the day's budget is used
-  model: gemini-2.5-flash            # the original auditor's model
+  model: gemini-3.5-flash-lite            # the original auditor's model
   max_output_tokens: 1024
   max_input_chars: 32000             # only selected note sections are sent, never a whole report
   chars_per_token: 3.0               # conservative pre-call estimate that protects the budget
@@ -46,6 +46,8 @@ annual_report:
   llm_retries: 2
   schedule_hour_utc: 11
   allow_pdf_fallback: true           # PDF only as a workaround when the XML has no usable note text
+shariah:
+  use_xbrl: false                    # BSE XBRL look-ups stay OFF until verified live (python scripts/bse_diagnose.py); Yahoo statements are used meanwhile
 execution:
   order: [annual_report, technical, fundamental, shariah]   # Shariah runs after the annual-report batch (it reads that evidence)
   retries: 1                         # extra attempts for a module that crashed

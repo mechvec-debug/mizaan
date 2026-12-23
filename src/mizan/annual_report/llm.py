@@ -3,6 +3,7 @@ build sandbox (no network/API key) - the batch logic is proven with a scripted f
 from __future__ import annotations
 
 import json
+import re
 import os
 from dataclasses import dataclass
 from typing import Protocol
@@ -38,8 +39,24 @@ def map_llm_exception(exc: Exception) -> Exception:
     return TransientProviderError(f"{type(exc).__name__}: {exc}")
 
 
+def parse_model_json(text: str):
+    """json.loads that also accepts what models commonly produce: code fences, trailing commas, raw line breaks inside strings."""
+    t = re.sub(r"^```(?:json)?\s*|\s*```$", "", (text or "").strip())
+    try:
+        return json.loads(t, strict=False)
+    except json.JSONDecodeError:
+        return json.loads(re.sub(r",\s*([}\]])", r"\1", t), strict=False)
+
+
+def was_cut_off(response) -> bool:
+    try:
+        return "MAX_TOKENS" in str(response.candidates[0].finish_reason).upper()
+    except Exception:
+        return False
+
+
 class GeminiClient:
-    def __init__(self, api_key: str | None = None, model: str = "gemini-2.5-flash"):
+    def __init__(self, api_key: str | None = None, model: str = "gemini-3.5-flash-lite"):
         self.api_key, self.model, self._client = api_key or os.environ.get("GEMINI_API_KEY"), model, None
         if not self.api_key:
             raise ValueError("GEMINI_API_KEY is not set")
@@ -49,18 +66,26 @@ class GeminiClient:
         from google.genai import types
         if self._client is None:
             self._client = genai.Client(api_key=self.api_key)
-        try:
-            r = self._client.models.generate_content(
-                model=self.model, contents=prompt,
-                config=types.GenerateContentConfig(response_mime_type="application/json", max_output_tokens=max_output_tokens))
-        except Exception as exc:
-            raise map_llm_exception(exc) from exc
-        um = getattr(r, "usage_metadata", None)
-        usage = Usage(int(getattr(um, "prompt_token_count", 0) or 0), int(getattr(um, "candidates_token_count", 0) or 0))
-        try:
-            data = json.loads(r.text)
-        except Exception as exc:
-            raise LLMOutputError(f"invalid JSON from model: {exc}", usage) from exc
-        if not isinstance(data, dict):
-            raise LLMOutputError("model returned JSON that is not an object", usage)
-        return data, usage
+        total_in = total_out = 0
+        last = None
+        for limit in (max_output_tokens, min(max_output_tokens * 4, 16384)):      # a cut-off answer is retried once with a bigger limit
+            try:
+                r = self._client.models.generate_content(
+                    model=self.model, contents=prompt,
+                    config=types.GenerateContentConfig(response_mime_type="application/json", max_output_tokens=limit))
+            except Exception as exc:
+                raise map_llm_exception(exc) from exc
+            um = getattr(r, "usage_metadata", None)
+            total_in += int(getattr(um, "prompt_token_count", 0) or 0)
+            # the model's internal "thinking" tokens are billed and count against the limit, so they count against our daily budget too
+            total_out += int((getattr(um, "candidates_token_count", 0) or 0) + (getattr(um, "thoughts_token_count", 0) or 0))
+            usage = Usage(total_in, total_out)
+            try:
+                data = parse_model_json(r.text)
+            except Exception as exc:
+                last = LLMOutputError(f"the answer was cut off at the output limit ({limit} tokens)" if was_cut_off(r) else f"invalid JSON from model: {exc}", usage)
+                continue
+            if not isinstance(data, dict):
+                raise LLMOutputError("model returned JSON that is not an object", usage)
+            return data, usage
+        raise last

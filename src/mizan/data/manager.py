@@ -12,6 +12,7 @@ Raw data is returned as COPIES - a screener cannot modify the shared store.
 from __future__ import annotations
 
 import copy
+import hashlib
 import logging
 import random
 import time
@@ -36,6 +37,9 @@ log = logging.getLogger("mizan.data")
 
 DEFAULTS = {
     "cache_freshness_hours": {"ohlcv": 20, "info": 20, "statements": 168, "xbrl": 8760, "xbrl_missing": 168},
+    # Extra lifetime added PER STOCK (0..N hours, fixed by a hash of the ticker). Without it every stock fetched on the same day expires on the same day
+    # again and the whole universe is downloaded together; with it the refreshes spread evenly over the period.
+    "cache_stagger_hours": {"info": 96, "statements": 480},
     "ohlcv": {"initial_history_years": 10, "overlap_days": 7, "drift_tolerance": 1e-4, "max_bar_age_days": 7,
               "history_complete_tolerance_days": 7},
     "throttle": {"requests_per_minute": 30, "max_retries": 3, "base_delay_seconds": 2.0, "rate_limit_delay_seconds": 20.0,
@@ -128,8 +132,21 @@ class DataManager:
     def _age_hours(iso: str, now: datetime) -> float:
         return (now - pd.Timestamp(iso).to_pydatetime()).total_seconds() / 3600.0
 
-    def _ttl(self, data_type: str) -> float:
-        return float(self.cfg["cache_freshness_hours"][data_type])
+    def _ttl(self, data_type: str, ticker: str | None = None) -> float:
+        """Hours a cached item stays fresh: the configured lifetime plus this stock's own share of the stagger window."""
+        base = float(self.cfg["cache_freshness_hours"][data_type])
+        spread = float((self.cfg.get("cache_stagger_hours") or {}).get(data_type, 0) or 0)
+        if ticker and spread:
+            frac = int(hashlib.md5(f"{data_type}|{ticker}".encode()).hexdigest()[:8], 16) / 0xFFFFFFFF
+            return base + spread * frac
+        return base
+
+    def effective_ttl_hours(self, data_type: str, ticker: str) -> float:
+        return self._ttl(data_type, ticker)
+
+    def age_hours(self, fetched_at: str) -> float:
+        """How old a cached item is, in hours."""
+        return self._age_hours(fetched_at, self._now())
 
     @contextmanager
     def _guard(self, key: CacheKey):
@@ -350,7 +367,8 @@ class DataManager:
 
     # ================================================================= info / statements
     def _blob_get(self, ticker: str, data_type: str, period: str, fetch: Callable, pack: Callable, unpack: Callable,
-                  allow_stale: bool, provider=None, psym: str | None = None, ttl_fn: Callable | None = None) -> DataResult:
+                  allow_stale: bool, provider=None, psym: str | None = None, ttl_fn: Callable | None = None,
+                  max_age_hours: float | None = None) -> DataResult:
         """Shared JSON-blob cache. `provider`/`psym` let another source (e.g. BSE) use the same cache, ledger, retry and breaker;
         `ttl_fn(data) -> hours` lets a source expire 'not found' answers sooner than real data."""
         prov = provider or self.provider
@@ -358,7 +376,9 @@ class DataManager:
         psym, now, issues, actions, stale = (psym if psym is not None else prov.provider_symbol(ticker)), self._now(), [], [], False
         with self._guard(key):
             blob = self.store.read_blob(key)
-            ttl = (ttl_fn(blob["data"]) if (blob is not None and ttl_fn) else self._ttl(data_type))
+            ttl = (ttl_fn(blob["data"]) if (blob is not None and ttl_fn) else self._ttl(data_type, ticker))
+            if max_age_hours is not None:
+                ttl = min(ttl, max_age_hours) if max_age_hours > 0 else -1.0      # 0 means: always download again
             if blob is None or self._age_hours(blob["fetched_at"], now) > ttl:
                 act = "refresh" if blob else "full"
                 try:
@@ -375,9 +395,9 @@ class DataManager:
         return DataResult(data=unpack(blob["data"]), status="stale" if stale else "fresh", key=str(key), source=key.source,
                           fetched_at=blob["fetched_at"], issues=issues, from_cache=not actions, actions=actions)
 
-    def get_info(self, ticker: str, *, allow_stale: bool = False) -> DataResult:
-        """Yahoo 'info' dict (market cap, PE, sector ...). Changes daily -> short TTL."""
-        return self._blob_get(ticker, "info", "snapshot", self.provider.fetch_info, lambda d: d, copy.deepcopy, allow_stale)
+    def get_info(self, ticker: str, *, allow_stale: bool = False, max_age_hours: float | None = None) -> DataResult:
+        """Yahoo 'info' dict (market cap, PE, sector ...). max_age_hours=0 forces a fresh download for this one stock."""
+        return self._blob_get(ticker, "info", "snapshot", self.provider.fetch_info, lambda d: d, copy.deepcopy, allow_stale, max_age_hours=max_age_hours)
 
     def get_statements(self, ticker: str, *, allow_stale: bool = False) -> DataResult:
         """{'income_stmt','balance_sheet','financials'} -> DataFrame|None. Changes quarterly -> long TTL."""

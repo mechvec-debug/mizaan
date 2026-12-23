@@ -51,14 +51,66 @@ def _read(path, want, optional=()):
         return [{**{k: "" for k in optional}, **{k: (row[i].strip() if i < len(row) else "") for k, i in idx.items()}} for row in rd]
 
 
-def build_map(nse_csv, bse_csv) -> tuple[list[dict], dict]:
-    nse = _read(nse_csv, {"symbol": ["symbol"], "isin": ["isin"], "name": ["name of company", "company"]}, optional=("name",))
-    bse = _read(bse_csv, {"code": ["security code", "scrip code", "code"], "isin": ["isin"]})
+NSE_LIST_URL = "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
+BSE_LIST_URL = "https://api.bseindia.com/BseIndiaAPI/api/ListofScripData/w?Group=&Scripcode=&industry=&segment=Equity&status=Active"
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "*/*"}
+
+
+def _norm(d: dict) -> dict:
+    return {str(k).strip().lower(): ("" if v is None else str(v).strip()) for k, v in d.items()}
+
+
+def _pick(row: dict, names) -> str:
+    return next((row[n] for n in names if row.get(n)), "")
+
+
+def nse_rows_from_csv_text(text: str) -> list[dict]:
+    """NSE EQUITY_L.csv text -> [{symbol, isin, name}] (header spaces tolerated)."""
+    rows = [_norm(r) for r in csv.DictReader(io.StringIO(text.lstrip("\ufeff")))]
+    out = [{"symbol": _pick(r, ["symbol"]), "isin": _pick(r, ["isin number", "isin"]), "name": _pick(r, ["name of company", "company"])} for r in rows]
+    if not any(r["symbol"] and r["isin"] for r in out):
+        raise ValueError(f"NSE list has no SYMBOL / ISIN columns; columns found: {sorted(rows[0]) if rows else 'none (empty file)'}")
+    return out
+
+
+def bse_rows_from_json(data) -> list[dict]:
+    """BSE scrip-list JSON -> [{code, isin}]. Accepts a bare list or a dict that holds one; key names are matched loosely."""
+    if isinstance(data, dict):
+        data = next((v for v in data.values() if isinstance(v, list) and v), [])
+    rows = [_norm(r) for r in data if isinstance(r, dict)]
+    out = [{"code": _pick(r, ["scrip_cd", "scrip_code", "scripcode", "security code"]), "isin": _pick(r, ["isin_number", "isin_no", "isin no", "isin"])} for r in rows]
+    if not any(r["code"] and r["isin"] for r in out):
+        raise ValueError(f"BSE list has no scrip-code / ISIN fields; fields found in the first row: {sorted(rows[0]) if rows else 'none (empty answer)'}")
+    return out
+
+
+def download_lists(get=None, timeout: float = 90.0):
+    """(nse_rows, bse_rows) fetched from the exchanges. Raises RuntimeError with a plain message if either is refused."""
+    if get is None:
+        import requests
+        get = requests.get
+    res = get(NSE_LIST_URL, headers={**UA, "Referer": "https://www.nseindia.com/"}, timeout=timeout)
+    if res.status_code != 200:
+        raise RuntimeError(f"NSE list download was refused (HTTP {res.status_code})")
+    nse = nse_rows_from_csv_text(res.text)
+    res = get(BSE_LIST_URL, headers={**UA, "Referer": "https://www.bseindia.com/", "Origin": "https://www.bseindia.com"}, timeout=timeout)
+    if res.status_code != 200:
+        raise RuntimeError(f"BSE list download was refused (HTTP {res.status_code})")
+    try:
+        data = res.json()
+    except ValueError as exc:
+        raise RuntimeError("BSE answered with something that is not JSON (blocked?)") from exc
+    return nse, bse_rows_from_json(data)
+
+
+def build_map_from_rows(nse: list[dict], bse: list[dict]) -> tuple[list[dict], dict]:
     by_isin = {r["isin"]: r["code"] for r in bse if r["isin"] and r["code"]}
     rows, unmatched, conflicts = [], [], []
     for r in nse:
         sym, isin = normalize_symbol(r["symbol"]), r["isin"]
         code = by_isin.get(isin)
+        if not sym:
+            continue
         if not code:
             unmatched.append(sym)
             continue
@@ -66,6 +118,13 @@ def build_map(nse_csv, bse_csv) -> tuple[list[dict], dict]:
             conflicts.append((sym, SEED[sym], code))
         rows.append({"symbol": sym, "bse_code": code, "isin": isin, "name": r.get("name", "")})
     return rows, {"nse_rows": len(nse), "mapped": len(rows), "unmatched": unmatched, "seed_conflicts": conflicts}
+
+
+def build_map(nse_csv, bse_csv) -> tuple[list[dict], dict]:
+    """From two files you downloaded yourself (the NSE equity list and the BSE scrip list)."""
+    nse = _read(nse_csv, {"symbol": ["symbol"], "isin": ["isin"], "name": ["name of company", "company"]}, optional=("name",))
+    bse = _read(bse_csv, {"code": ["security code", "scrip code", "code"], "isin": ["isin"]})
+    return build_map_from_rows(nse, bse)
 
 
 def write_map(rows: list[dict], path: str | Path) -> Path:

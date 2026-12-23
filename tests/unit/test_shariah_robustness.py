@@ -33,7 +33,7 @@ class TestOptionalSourceIsolation(unittest.TestCase):
     def setUp(self):
         self.d = Path(tempfile.mkdtemp())
         H.DemoProvider.S["TCS"] = H._st(H.GOOD, H.PNL)                        # TCS has a seed BSE code, AAA does not
-        self.ctx, _, _ = H.make_ctx(self.d, names=("TCS", "AAA"))
+        self.ctx, _, _ = H.make_ctx(self.d, names=("TCS", "AAA"), cfg_extra={"shariah": {"use_xbrl": True}})   # this suite tests the XBRL path
 
     def tearDown(self):
         H.DemoProvider.S.pop("TCS", None)

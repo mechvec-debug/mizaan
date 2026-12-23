@@ -333,6 +333,7 @@ class TestRawProtection(Base):
 class TestInfoAndStatements(Base):
     def test_separate_ttls(self):
         m = self.mk()
+        m.cfg["cache_stagger_hours"] = {}                                # this test is about the BASE lifetimes; staggering has its own tests
         m.get_info("TCS"); m.get_statements("TCS")
         self.clock.advance(hours=30)
         m.get_info("TCS"); m.get_statements("TCS")
@@ -360,13 +361,16 @@ class TestInfoAndStatements(Base):
 
     def test_stale_info_flagged(self):
         m = self.mk()
+        m.cfg["cache_stagger_hours"] = {}
         m.get_info("TCS")
         self.clock.advance(hours=30)
         e = TransientProviderError("down"); e.sticky = True
         self.p.errors["TCS.FK"] = [e]
         with self.assertRaises(DataUnavailableError):
             m.get_info("TCS")
-        r = m.get_info("TCS", allow_stale=True) if False else self.mk(run_id="r2").get_info("TCS", allow_stale=True)
+        m2 = self.mk(run_id="r2")                                        # a new run: its own manager (so the stagger must be off here too)
+        m2.cfg["cache_stagger_hours"] = {}
+        r = m2.get_info("TCS", allow_stale=True)
         self.assertEqual(r.status, "stale")
 
 

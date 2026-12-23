@@ -8,6 +8,7 @@ a number into the screener without its evidence, a silent zero.
 """
 from __future__ import annotations
 
+import re
 import time
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
@@ -17,7 +18,7 @@ from ..core.errors import DataUnavailableError, ProviderError, RateLimitError, T
 from ..data.throttle import RateLimiter
 from .config import AnnualReportConfig
 from .dashboard import write_dashboard
-from .extract import build_excerpt, estimate_tokens, pdf_pages, sections_from_xbrl, select_pages
+from .extract import build_excerpt, estimate_tokens, page_sections, pdf_pages, sections_from_xbrl, select_pages, select_pages_by_topic
 from .llm import LLMOutputError, Usage
 from .prompt import FIELDS, build_prompt, validate_output
 from .reports import ReportRef
@@ -59,7 +60,7 @@ def _day(dt: datetime) -> str:
 def _sections(ref: ReportRef, content: bytes, cfg: AnnualReportConfig) -> list[str]:
     if ref.kind == "xbrl":
         return sections_from_xbrl(content)
-    return [f"[page {n}] {t}" for n, t in select_pages(pdf_pages(content), max_pages=cfg.max_pages)]
+    return page_sections(select_pages_by_topic(pdf_pages(content), max_pages=cfg.max_pages), cfg.max_input_chars)
 
 
 def _company(dm, sym: str) -> str:
@@ -177,7 +178,7 @@ def run_batch(tickers, *, store_dir, provider, llm, evidence, dm, mapper, cfg: A
                        "report_version": ref.version, "report_ref": ref.attachment, "report_date": ref.news_date,
                        "download_date": day, "analysis_date": day, "status": outcome, "ai_model": model,
                        "tokens_in": spent.input_tokens or est_in, "tokens_out": spent.output_tokens,
-                       "tokens_estimated": not spent.input_tokens, "fields_written": written, "fields_rejected": rejected,
+                       "tokens_estimated": not spent.input_tokens, "fields_written": written, "fields_rejected": rejected, "pages_sent": [int(re.match(r"\[page (\d+)", x).group(1)) for x in sections if x.startswith("[page ")],
                        "output": {k: data.get(k) for k in ("fiscal_year_end", *FIELDS)}})
             e.update(status=DONE, report=ref.to_dict(), attempts=0, last_error=None, retry_after=None, last_success=day, processing_since=None)
             e["analyzed"][ref.version] = {"analyzed_at": day, "fy_end": fy, "fields": written, "outcome": outcome}

@@ -62,6 +62,6 @@ def make_ctx(tmp: Path, names=("AAA", "BBB", "CCC", "BANK", "DDD"), cfg_extra=No
     cfg = {"admin": {"email": "mechvec@gmail.com", "name": "Sami"}, "annual_report": {}, **(cfg_extra or {})}
     dm = DataManager(prov, store, {"throttle": {"requests_per_minute": 0, "max_retries": 0}}, clock=clock, sleep=lambda s: None)
     ctx = RunContext(cfg=cfg, store=store, universe_service=UniverseService(tmp / "u.txt"), root=ROOT, clock=clock,
-                     dm_factory=lambda: dm, xbrl_provider_factory=NoFilingXbrl)
+                     dm_factory=lambda: dm, xbrl_provider_factory=NoFilingXbrl, evidence_repo_dir=tmp / "repo_evidence")
     ctx, auth = build_app(cfg, ctx=ctx)
     return ctx, auth, prov

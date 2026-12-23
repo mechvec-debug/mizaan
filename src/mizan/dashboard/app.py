@@ -5,11 +5,14 @@ from __future__ import annotations
 
 import sys
 from pathlib import Path
+from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))       # .../src - lets a hosted app import `mizan` without a separate install step
 
 from mizan.core.auth import VIEWER, authenticator_from_config
 from mizan.core.config import load_config
+from mizan.dashboard import dividend_page, pages
+
 from mizan.dashboard import pages
 from mizan.dashboard.sync import maybe_sync
 from mizan.modules.builtin import build_registry
@@ -18,7 +21,9 @@ from mizan.modules.registry import resolve
 
 CORE_PAGES = {"overview": pages.render_overview, "data_management": pages.render_data_management,
               "execution_monitor": pages.render_execution_monitor, "custom_screeners": pages.render_custom_screeners,
-              "custom_analysis": pages.render_custom_analysis, "system_config": pages.render_system_configuration}
+              "custom_analysis": pages.render_custom_analysis, "system_config": pages.render_system_configuration,
+              "dividend": dividend_page.render_dividend}
+
 BUILTIN_PAGE_KEYS = ("technical", "fundamental", "shariah", "annual_report")
 
 
@@ -98,6 +103,10 @@ def run_app(st) -> None:
     st.sidebar.title("⚖️ Mizan")
     session = login_box(st, auth)
     nav = ctx.registry.navigation()
+    nav = list(ctx.registry.navigation())
+    if not any(n.key in ("dividend", "module:dividend") or n.label.strip().lower() == "dividend screener" for n in nav):
+        nav.append(SimpleNamespace(key="dividend", label="dividend Screener"))
+
     label = st.sidebar.radio("Navigate", [n.label for n in nav])
     entry = next(n for n in nav if n.label == label)
     try:

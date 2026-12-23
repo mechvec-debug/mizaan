@@ -30,6 +30,42 @@ def select_pages(pages: list[str], keywords=KEYWORDS, max_pages: int = 8) -> lis
     return sorted(((i + 1, t) for _, i, t in top), key=lambda x: x[0])                                   # (1-based page no., text) in page order
 
 
+# What each of the three figures needs. Every topic is guaranteed pages, so one topic's many matches (e.g. a long segment note)
+# can never push the investments note out of the extract.
+TOPICS = {
+    "investments": ("non-current investments", "current investments", "investments in", "investment in", "mutual fund", "debentures", "bonds",
+                    "fixed deposit", "units of", "treasury bill", "government securities"),
+    "income": ("other income", "interest income", "finance income", "income from investments"),
+    "revenue": ("segment reporting", "segment information", "operating segments", "disaggregat", "revenue from operations", "revenue from contracts"),
+}
+
+
+def select_pages_by_topic(pages: list[str], topics=TOPICS, per_topic: int = 4, max_pages: int = 12, keywords=KEYWORDS) -> list[tuple[int, str]]:
+    """Best `per_topic` pages for EACH topic, then topped up with the overall best pages, in page order as (1-based number, text)."""
+    chosen: dict[int, float] = {}
+    for kws in topics.values():
+        ranked = sorted(((score_page(t, kws), i) for i, t in enumerate(pages)), key=lambda x: (-x[0], x[1]))
+        for sc, i in [r for r in ranked if r[0] > 0][:per_topic]:
+            chosen[i] = max(chosen.get(i, 0.0), sc)
+    for sc, i, _ in sorted(((score_page(t, keywords), i, t) for i, t in enumerate(pages)), key=lambda x: (-x[0], x[1])):
+        if len(chosen) >= max_pages:
+            break
+        if sc > 0 and i not in chosen:
+            chosen[i] = sc
+    if len(chosen) > max_pages:                                      # quotas larger than the cap: keep the best-scoring pages
+        chosen = dict(sorted(chosen.items(), key=lambda kv: (-kv[1], kv[0]))[:max_pages])
+    return [(i + 1, pages[i]) for i in sorted(chosen)]
+
+
+def page_sections(picked: list[tuple[int, str]], max_chars: int) -> list[str]:
+    """Format the chosen pages for the AI. Each page gets an equal share of the character budget, so no page is silently dropped at the end."""
+    share = max(1500, max_chars // max(1, len(picked)) - 20)
+    def basis(t: str) -> str:
+        head = t[:600].lower()
+        return " consolidated" if "consolidated" in head else (" standalone" if "standalone" in head else "")
+    return [f"[page {n}{basis(t)}] {t[:share]}" for n, t in picked]
+
+
 def pdf_pages(content: bytes) -> list[str]:
     from pypdf import PdfReader
     return [(p.extract_text() or "") for p in PdfReader(io.BytesIO(content)).pages]

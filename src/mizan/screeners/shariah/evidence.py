@@ -14,7 +14,7 @@ from pathlib import Path
 from ...core.io import atomic_write_text
 from ...data.store import safe_name
 
-FIELDS = ("haram_business_revenue", "impermissible_interest_income", "non_compliant_investments")
+FIELDS = ("haram_business_revenue", "impermissible_interest_income", "non_compliant_investments", "total_investments")
 SOURCES = ("manual", "ai", "xbrl")
 
 
@@ -55,4 +55,33 @@ class EvidenceStore:
                 used[f] = r["value_cr"]
             else:
                 notes.append(f"{f}: evidence is for FY {r.get('fy_end')}, statements are FY {fy_end} - ignored")
+        return used, notes
+
+
+class LayeredEvidence:
+    """Read-only view over several evidence stores (the first one wins a tie). The Shariah screener reads evidence from two places:
+    data/evidence/ in the repository (reports YOU ingested; committed to git) and the data store (the automatic AI batch).
+    For a given fiscal year, a record for THAT year is used wherever it is; an older year never shadows it."""
+
+    def __init__(self, stores):
+        self.stores = list(stores)
+
+    def get(self, symbol: str) -> dict:
+        per = [s.get(symbol) for s in self.stores]
+        out = {}
+        for field in {f for d in per for f in d}:
+            recs = [(i, d[field]) for i, d in enumerate(per) if field in d]
+            out[field] = max(recs, key=lambda ir: (ir[1].get("fy_end") or "", -ir[0]))[1]       # latest year, then the earlier store
+        return out
+
+    def for_fy(self, symbol: str, fy_end: str | None):
+        per = [s.get(symbol) for s in self.stores]
+        used, notes = {}, []
+        for field in sorted({f for d in per for f in d}):
+            recs = [d[field] for d in per if field in d]
+            match = next((r for r in recs if fy_end and r.get("fy_end") == fy_end), None)
+            if match is not None:
+                used[field] = match["value_cr"]
+            else:
+                notes.append(f"{field}: evidence is for FY {recs[0].get('fy_end')}, statements are FY {fy_end} - ignored")
         return used, notes

@@ -23,6 +23,7 @@ from ...core.io import atomic_write_text
 from ...universe.normalize import to_yahoo
 from .logic import evaluate
 from .params import OUTPUT_COLUMNS, STATUS_ORDER, FundamentalParams
+from .freshen import info_for_today
 
 MODULE_ID, DISPLAY_NAME = "fundamental", "Quality Value Rebound"
 
@@ -63,7 +64,7 @@ def scan_universe(tickers, dm, params: FundamentalParams = FundamentalParams(), 
 
     for sym in tickers:
         try:
-            info = dm.get_info(sym).data                                # original: failure here = ticker failed
+            info_r = dm.get_info(sym)                                   # original: failure here = ticker failed
             hist_r = dm.get_ohlcv(sym, years=params.high_lookback_years)  # adjusted view = yfinance history(auto_adjust=True)
             hist = hist_r.data
             if hist is None or len(hist) < params.min_bars:
@@ -73,6 +74,7 @@ def scan_universe(tickers, dm, params: FundamentalParams = FundamentalParams(), 
                 res.failed[sym] = "stale_price: " + "; ".join(hist_r.issues)
                 continue
             hist = hist.dropna(subset=["Close", "High", "Low"])
+            info, _how = info_for_today(dm, sym, info_r, float(hist["Close"].iloc[-1]))      # market cap / PE follow today's close
             try:
                 st = dm.get_statements(sym).data
                 income, balance = st.get("income_stmt"), st.get("balance_sheet")

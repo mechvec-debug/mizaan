@@ -34,6 +34,14 @@ def ver(pkg):
         return None
 
 
+EDITABLE = {"README.md", ".env.example", "config/app.yaml", "config/modules.yaml", "data/universe/stock_universe.txt", "data/universe/test_universe.txt"}
+
+
+def split_editable(paths):
+    """Files you are meant to edit (README, settings, stock lists) are not 'stale' when they differ from a delta."""
+    return [p for p in paths if p in EDITABLE], [p for p in paths if p not in EDITABLE]
+
+
 def main() -> int:
     problems = 0
     print(f"\n== 1. Python\n   {sys.version.split()[0]}  {sys.executable}")
@@ -82,6 +90,13 @@ def main() -> int:
     except Exception as exc:
         say(BAD, f"cannot read config/app.yaml: {type(exc).__name__}: {exc}")
         problems += 1
+    try:
+        ttl = cfg.get("data", {}).get("cache_freshness_hours", {})
+        if float(ttl.get("info", 0)) < 48:
+            say(WARN, f"info cache lifetime is {ttl.get('info')} h: the fundamental module re-downloads info for ALL stocks every day (about 80 minutes). "
+                      "In config/app.yaml under data: cache_freshness_hours set  info: 120  and  statements: 480  (then push the file).")
+    except Exception:
+        pass
     import os
     envfile = ROOT / ".env"
     env_hash = os.environ.get("MIZAN_ADMIN_PASSWORD_HASH") or any(
@@ -111,6 +126,9 @@ def main() -> int:
             expect[p], owner[p] = h, m.name
     missing = [p for p in expect if not (ROOT / p).exists()]
     stale = [p for p, h in expect.items() if (ROOT / p).exists() and hashlib.sha256((ROOT / p).read_bytes()).hexdigest() != h]
+    edited, stale = split_editable(stale)
+    if edited:
+        say(OK, f"edited by you on purpose (expected, not a problem): {', '.join(edited)}")
     say(OK if not missing and not stale else BAD, f"{len(mans)} manifests, {len(expect)} files checked: missing {len(missing)}, not matching {len(stale)}")
     for p in (missing + stale)[:15]:
         print(f"            {'MISSING  ' if p in missing else 'DIFFERENT'} {p}   (from {owner[p]})")
