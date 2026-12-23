@@ -1,0 +1,287 @@
+{
+ "data": {
+  "balance_sheet": {
+   "columns": [
+    "2026-03-31T00:00:00"
+   ],
+   "columns_are_dates": true,
+   "data": [
+    [
+     2349591262.0
+    ],
+    [
+     2349591262.0
+    ],
+    [
+     363000000.0
+    ],
+    [
+     5479000000.0
+    ],
+    [
+     6716000000.0
+    ],
+    [
+     7225000000.0
+    ],
+    [
+     -1576000000.0
+    ],
+    [
+     6716000000.0
+    ],
+    [
+     4976000000.0
+    ],
+    [
+     6722000000.0
+    ],
+    [
+     6722000000.0
+    ],
+    [
+     6722000000.0
+    ],
+    [
+     6722000000.0
+    ],
+    [
+     4372000000.0
+    ],
+    [
+     2350000000.0
+    ],
+    [
+     2350000000.0
+    ],
+    [
+     11639000000.0
+    ],
+    [
+     4637000000.0
+    ],
+    [
+     0.0
+    ],
+    [
+     4422000000.0
+    ],
+    [
+     4422000000.0
+    ],
+    [
+     206000000.0
+    ],
+    [
+     7002000000.0
+    ],
+    [
+     224000000.0
+    ],
+    [
+     1057000000.0
+    ],
+    [
+     554000000.0
+    ],
+    [
+     503000000.0
+    ],
+    [
+     210000000.0
+    ],
+    [
+     5592000000.0
+    ],
+    [
+     423000000.0
+    ],
+    [
+     5169000000.0
+    ],
+    [
+     18361000000.0
+    ],
+    [
+     12935000000.0
+    ],
+    [
+     57000000.0
+    ],
+    [
+     571000000.0
+    ],
+    [
+     0.0
+    ],
+    [
+     57000000.0
+    ],
+    [
+     57000000.0
+    ],
+    [
+     6000000.0
+    ],
+    [
+     6000000.0
+    ],
+    [
+     0.0
+    ],
+    [
+     12243000000.0
+    ],
+    [
+     -5380000000.0
+    ],
+    [
+     17623000000.0
+    ],
+    [
+     436000000.0
+    ],
+    [
+     4936000000.0
+    ],
+    [
+     10363000000.0
+    ],
+    [
+     1859000000.0
+    ],
+    [
+     29000000.0
+    ],
+    [
+     0.0
+    ],
+    [
+     5426000000.0
+    ],
+    [
+     561000000.0
+    ],
+    [
+     1000000.0
+    ],
+    [
+     582000000.0
+    ],
+    [
+     3033000000.0
+    ],
+    [
+     149000000.0
+    ],
+    [
+     2222000000.0
+    ],
+    [
+     51000000.0
+    ],
+    [
+     611000000.0
+    ],
+    [
+     593000000.0
+    ],
+    [
+     1077000000.0
+    ],
+    [
+     -15000000.0
+    ],
+    [
+     1092000000.0
+    ],
+    [
+     140000000.0
+    ],
+    [
+     602000000.0
+    ],
+    [
+     140000000.0
+    ],
+    [
+     140000000.0
+    ]
+   ],
+   "index": [
+    "Ordinary Shares Number",
+    "Share Issued",
+    "Net Debt",
+    "Total Debt",
+    "Tangible Book Value",
+    "Invested Capital",
+    "Working Capital",
+    "Net Tangible Assets",
+    "Capital Lease Obligations",
+    "Common Stock Equity",
+    "Total Capitalization",
+    "Total Equity Gross Minority Interest",
+    "Stockholders Equity",
+    "Other Equity Interest",
+    "Capital Stock",
+    "Common Stock",
+    "Total Liabilities Net Minority Interest",
+    "Total Non Current Liabilities Net Minority Interest",
+    "Non Current Deferred Revenue",
+    "Long Term Debt And Capital Lease Obligation",
+    "Long Term Capital Lease Obligation",
+    "Long Term Provisions",
+    "Current Liabilities",
+    "Other Current Liabilities",
+    "Current Debt And Capital Lease Obligation",
+    "Current Capital Lease Obligation",
+    "Current Debt",
+    "Current Provisions",
+    "Payables",
+    "Other Payable",
+    "Accounts Payable",
+    "Total Assets",
+    "Total Non Current Assets",
+    "Non Current Prepaid Assets",
+    "Non Current Deferred Taxes Assets",
+    "Financial Assets",
+    "Investmentin Financial Assets",
+    "Available For Sale Securities",
+    "Goodwill And Other Intangible Assets",
+    "Other Intangible Assets",
+    "Goodwill",
+    "Net PPE",
+    "Accumulated Depreciation",
+    "Gross PPE",
+    "Construction In Progress",
+    "Other Properties",
+    "Machinery Furniture Equipment",
+    "Buildings And Improvements",
+    "Land And Improvements",
+    "Properties",
+    "Current Assets",
+    "Other Current Assets",
+    "Hedging Assets Current",
+    "Prepaid Assets",
+    "Inventory",
+    "Other Inventories",
+    "Finished Goods",
+    "Work In Process",
+    "Raw Materials",
+    "Other Receivables",
+    "Accounts Receivable",
+    "Allowance For Doubtful Accounts Receivable",
+    "Gross Accounts Receivable",
+    "Cash Cash Equivalents And Short Term Investments",
+    "Other Short Term Investments",
+    "Cash And Cash Equivalents",
+    "Cash Financial"
+   ]
+  },
+  "financials": null,
+  "income_stmt": null
+ },
+ "fetched_at": "2026-12-23T21:36:55Z",
+ "key": "statements|yahoo|KWIL|annual|v1",
+ "version": "v1"
+}

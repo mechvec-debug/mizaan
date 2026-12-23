@@ -1,0 +1,1545 @@
+{
+ "data": {
+  "balance_sheet": {
+   "columns": [
+    "2026-03-31T00:00:00",
+    "2025-03-31T00:00:00",
+    "2024-03-31T00:00:00",
+    "2023-03-31T00:00:00",
+    "2022-03-31T00:00:00"
+   ],
+   "columns_are_dates": true,
+   "data": [
+    [
+     79921375.0,
+     67714047.0,
+     67714047.0,
+     67714047.0,
+     null
+    ],
+    [
+     79921375.0,
+     67714047.0,
+     67714047.0,
+     67714047.0,
+     null
+    ],
+    [
+     3930601000.0,
+     4634423000.0,
+     4985174000.0,
+     5600629000.0,
+     null
+    ],
+    [
+     3969396000.0,
+     4672568000.0,
+     5071022000.0,
+     5660835000.0,
+     null
+    ],
+    [
+     4670373000.0,
+     4136035000.0,
+     3972985000.0,
+     4177819000.0,
+     null
+    ],
+    [
+     8694961000.0,
+     8816330000.0,
+     9057459000.0,
+     9855300000.0,
+     null
+    ],
+    [
+     247521000.0,
+     554520000.0,
+     1766214000.0,
+     2424005000.0,
+     null
+    ],
+    [
+     4670373000.0,
+     4136035000.0,
+     3972985000.0,
+     4177819000.0,
+     null
+    ],
+    [
+     10667000.0,
+     6040000.0,
+     6943000.0,
+     13947000.0,
+     null
+    ],
+    [
+     4736232000.0,
+     4149802000.0,
+     3993380000.0,
+     4208412000.0,
+     null
+    ],
+    [
+     5600668000.0,
+     5578413000.0,
+     6184143000.0,
+     6962651000.0,
+     null
+    ],
+    [
+     4736232000.0,
+     4149802000.0,
+     4513373000.0,
+     4673399000.0,
+     null
+    ],
+    [
+     0.0,
+     0.0,
+     519993000.0,
+     464987000.0,
+     null
+    ],
+    [
+     4736232000.0,
+     4149802000.0,
+     3993380000.0,
+     4208412000.0,
+     null
+    ],
+    [
+     103000000.0,
+     65500000.0,
+     3669171000.0,
+     1000.0,
+     null
+    ],
+    [
+     645577000.0,
+     508091000.0,
+     362323000.0,
+     582023000.0,
+     null
+    ],
+    [
+     1932968000.0,
+     1608129000.0,
+     1612903000.0,
+     1612903000.0,
+     null
+    ],
+    [
+     399607000.0,
+     324209000.0,
+     324209000.0,
+     324209000.0,
+     null
+    ],
+    [
+     399607000.0,
+     324209000.0,
+     324209000.0,
+     324209000.0,
+     null
+    ],
+    [
+     5105380000.0,
+     5842613000.0,
+     7769017000.0,
+     8181081000.0,
+     null
+    ],
+    [
+     1048408000.0,
+     1530812000.0,
+     2356096000.0,
+     3043184000.0,
+     null
+    ],
+    [
+     null,
+     null,
+     -1000.0,
+     22522000.0,
+     54159000.0
+    ],
+    [
+     null,
+     null,
+     null,
+     31399000.0,
+     30410000.0
+    ],
+    [
+     null,
+     0.0,
+     6593000.0,
+     27784000.0,
+     54159000.0
+    ],
+    [
+     177982000.0,
+     99456000.0,
+     153080000.0,
+     257136000.0,
+     null
+    ],
+    [
+     870426000.0,
+     1431356000.0,
+     2196424000.0,
+     2763526000.0,
+     null
+    ],
+    [
+     5990000.0,
+     2745000.0,
+     5661000.0,
+     9287000.0,
+     null
+    ],
+    [
+     864436000.0,
+     1428611000.0,
+     2190763000.0,
+     2754239000.0,
+     null
+    ],
+    [
+     null,
+     null,
+     null,
+     31399000.0,
+     30410000.0
+    ],
+    [
+     4056972000.0,
+     4311801000.0,
+     5412921000.0,
+     5137897000.0,
+     null
+    ],
+    [
+     199333000.0,
+     194683000.0,
+     125021000.0,
+     268590000.0,
+     null
+    ],
+    [
+     3098970000.0,
+     3241212000.0,
+     2874598000.0,
+     2897309000.0,
+     null
+    ],
+    [
+     4677000.0,
+     3295000.0,
+     1282000.0,
+     4660000.0,
+     null
+    ],
+    [
+     3094293000.0,
+     3237917000.0,
+     2873316000.0,
+     2892649000.0,
+     null
+    ],
+    [
+     null,
+     85313000.0,
+     13651000.0,
+     13654000.0,
+     0.0
+    ],
+    [
+     15345000.0,
+     13131000.0,
+     13651000.0,
+     32935000.0,
+     null
+    ],
+    [
+     628710000.0,
+     539720000.0,
+     1011924000.0,
+     960750000.0,
+     null
+    ],
+    [
+     9601000.0,
+     14246000.0,
+     18570000.0,
+     22762000.0,
+     null
+    ],
+    [
+     67000.0,
+     134000.0,
+     191000.0,
+     237000.0,
+     null
+    ],
+    [
+     3981000.0,
+     10262000.0,
+     null,
+     null,
+     null
+    ],
+    [
+     615061000.0,
+     515078000.0,
+     993163000.0,
+     960750000.0,
+     null
+    ],
+    [
+     9841612000.0,
+     9992415000.0,
+     12282390000.0,
+     12854480000.0,
+     null
+    ],
+    [
+     5537119000.0,
+     5126094000.0,
+     5103255000.0,
+     5292578000.0,
+     null
+    ],
+    [
+     3377000.0,
+     8202000.0,
+     -1000.0,
+     -1000.0,
+     null
+    ],
+    [
+     138380000.0,
+     155542000.0,
+     118006000.0,
+     83989000.0,
+     null
+    ],
+    [
+     null,
+     null,
+     null,
+     null,
+     8514000.0
+    ],
+    [
+     64923000.0,
+     38919000.0,
+     38424000.0,
+     62526000.0,
+     null
+    ],
+    [
+     918000.0,
+     920000.0,
+     585000.0,
+     685000.0,
+     null
+    ],
+    [
+     64005000.0,
+     37999000.0,
+     37839000.0,
+     61841000.0,
+     null
+    ],
+    [
+     65859000.0,
+     13767000.0,
+     20395000.0,
+     30593000.0,
+     null
+    ],
+    [
+     65859000.0,
+     13767000.0,
+     20395000.0,
+     30593000.0,
+     null
+    ],
+    [
+     5267957000.0,
+     4917866000.0,
+     4926431000.0,
+     5115471000.0,
+     null
+    ],
+    [
+     -2283545000.0,
+     -2036437000.0,
+     -1800988000.0,
+     -1840273000.0,
+     null
+    ],
+    [
+     7551502000.0,
+     6954303000.0,
+     6727419000.0,
+     5115471000.0,
+     null
+    ],
+    [
+     108834000.0,
+     153219000.0,
+     123263000.0,
+     94012000.0,
+     null
+    ],
+    [
+     179000.0,
+     179000.0,
+     179000.0,
+     5021459000.0,
+     null
+    ],
+    [
+     5528208000.0,
+     4853952000.0,
+     4670107000.0,
+     5548787000.0,
+     null
+    ],
+    [
+     1416231000.0,
+     1447882000.0,
+     1440471000.0,
+     1797164000.0,
+     null
+    ],
+    [
+     498050000.0,
+     499071000.0,
+     493399000.0,
+     846578000.0,
+     null
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     null
+    ],
+    [
+     4304493000.0,
+     4866321000.0,
+     7179135000.0,
+     7561902000.0,
+     null
+    ],
+    [
+     33952000.0,
+     17174000.0,
+     18403000.0,
+     374537000.0,
+     null
+    ],
+    [
+     21174000.0,
+     478011000.0,
+     2569219000.0,
+     2420037000.0,
+     null
+    ],
+    [
+     12994000.0,
+     9006000.0,
+     1123000.0,
+     19254000.0,
+     null
+    ],
+    [
+     131687000.0,
+     180144000.0,
+     151970000.0,
+     1694000.0,
+     null
+    ],
+    [
+     1948103000.0,
+     2172827000.0,
+     2114840000.0,
+     2842572000.0,
+     null
+    ],
+    [
+     708936000.0,
+     1038308000.0,
+     732997000.0,
+     1385960000.0,
+     null
+    ],
+    [
+     250340000.0,
+     226366000.0,
+     201953000.0,
+     245846000.0,
+     null
+    ],
+    [
+     988827000.0,
+     908153000.0,
+     1179890000.0,
+     1818637000.0,
+     null
+    ],
+    [
+     246597000.0,
+     221208000.0,
+     367066000.0,
+     147160000.0,
+     null
+    ],
+    [
+     204462000.0,
+     186456000.0,
+     205083000.0,
+     19006000.0,
+     null
+    ],
+    [
+     1661368000.0,
+     1554390000.0,
+     1672526000.0,
+     1746749000.0,
+     null
+    ],
+    [
+     -104047000.0,
+     -126925000.0,
+     -126925000.0,
+     -125133000.0,
+     null
+    ],
+    [
+     1765415000.0,
+     1681315000.0,
+     1799451000.0,
+     2129415000.0,
+     null
+    ],
+    [
+     44156000.0,
+     47105000.0,
+     78905000.0,
+     157307000.0,
+     null
+    ],
+    [
+     16028000.0,
+     15000000.0,
+     188973000.0,
+     111048000.0,
+     null
+    ],
+    [
+     28128000.0,
+     32105000.0,
+     78905000.0,
+     46259000.0,
+     null
+    ],
+    [
+     null,
+     null,
+     null,
+     48737000.0,
+     68939000.0
+    ],
+    [
+     28128000.0,
+     32105000.0,
+     78905000.0,
+     51198000.0,
+     null
+    ]
+   ],
+   "index": [
+    "Ordinary Shares Number",
+    "Share Issued",
+    "Net Debt",
+    "Total Debt",
+    "Tangible Book Value",
+    "Invested Capital",
+    "Working Capital",
+    "Net Tangible Assets",
+    "Capital Lease Obligations",
+    "Common Stock Equity",
+    "Total Capitalization",
+    "Total Equity Gross Minority Interest",
+    "Minority Interest",
+    "Stockholders Equity",
+    "Other Equity Interest",
+    "Retained Earnings",
+    "Additional Paid In Capital",
+    "Capital Stock",
+    "Common Stock",
+    "Total Liabilities Net Minority Interest",
+    "Total Non Current Liabilities Net Minority Interest",
+    "Other Non Current Liabilities",
+    "Non Current Pension And Other Postretirement Benefit Plans",
+    "Non Current Deferred Revenue",
+    "Non Current Deferred Taxes Liabilities",
+    "Long Term Debt And Capital Lease Obligation",
+    "Long Term Capital Lease Obligation",
+    "Long Term Debt",
+    "Long Term Provisions",
+    "Current Liabilities",
+    "Other Current Liabilities",
+    "Current Debt And Capital Lease Obligation",
+    "Current Capital Lease Obligation",
+    "Current Debt",
+    "Pensionand Other Post Retirement Benefit Plans Current",
+    "Current Provisions",
+    "Payables",
+    "Other Payable",
+    "Dividends Payable",
+    "Total Tax Payable",
+    "Accounts Payable",
+    "Total Assets",
+    "Total Non Current Assets",
+    "Other Non Current Assets",
+    "Non Current Prepaid Assets",
+    "Non Current Deferred Taxes Assets",
+    "Investmentin Financial Assets",
+    "Available For Sale Securities",
+    "Financial Assets Designatedas Fair Value Through Profitor Loss Total",
+    "Goodwill And Other Intangible Assets",
+    "Other Intangible Assets",
+    "Net PPE",
+    "Accumulated Depreciation",
+    "Gross PPE",
+    "Construction In Progress",
+    "Other Properties",
+    "Machinery Furniture Equipment",
+    "Buildings And Improvements",
+    "Land And Improvements",
+    "Properties",
+    "Current Assets",
+    "Other Current Assets",
+    "Assets Held For Sale Current",
+    "Restricted Cash",
+    "Prepaid Assets",
+    "Inventory",
+    "Finished Goods",
+    "Work In Process",
+    "Raw Materials",
+    "Other Receivables",
+    "Taxes Receivable",
+    "Accounts Receivable",
+    "Allowance For Doubtful Accounts Receivable",
+    "Gross Accounts Receivable",
+    "Cash Cash Equivalents And Short Term Investments",
+    "Other Short Term Investments",
+    "Cash And Cash Equivalents",
+    "Cash Equivalents",
+    "Cash Financial"
+   ]
+  },
+  "financials": {
+   "columns": [
+    "2026-03-31T00:00:00",
+    "2025-03-31T00:00:00",
+    "2024-03-31T00:00:00",
+    "2023-03-31T00:00:00",
+    "2022-03-31T00:00:00"
+   ],
+   "columns_are_dates": true,
+   "data": [
+    [
+     15582468.602541,
+     -2032200.0,
+     -850088.400536,
+     2705982.91354,
+     null
+    ],
+    [
+     0.311071,
+     0.3,
+     0.256205,
+     0.284571,
+     null
+    ],
+    [
+     845849000.0,
+     649553000.0,
+     522020000.0,
+     273551000.0,
+     null
+    ],
+    [
+     50093000.0,
+     -6774000.0,
+     -3318000.0,
+     9509000.0,
+     null
+    ],
+    [
+     50093000.0,
+     -6774000.0,
+     -3318000.0,
+     9509000.0,
+     null
+    ],
+    [
+     149942000.0,
+     -20619000.0,
+     -299861000.0,
+     -404436000.0,
+     null
+    ],
+    [
+     277162000.0,
+     258875000.0,
+     351973000.0,
+     348851000.0,
+     null
+    ],
+    [
+     6677845000.0,
+     6972002000.0,
+     7653069000.0,
+     8906477000.0,
+     null
+    ],
+    [
+     618780000.0,
+     383904000.0,
+     166729000.0,
+     -65791000.0,
+     null
+    ],
+    [
+     -422087000.0,
+     -438166000.0,
+     -485816000.0,
+     -426309000.0,
+     null
+    ],
+    [
+     401135000.0,
+     422861000.0,
+     464510000.0,
+     402416000.0,
+     null
+    ],
+    [
+     8202000.0,
+     12050000.0,
+     5141000.0,
+     1347000.0,
+     null
+    ],
+    [
+     115431468.602541,
+     -15877200.0,
+     -297393088.400536,
+     -411239017.08646,
+     null
+    ],
+    [
+     137488000.0,
+     71909000.0,
+     -219702000.0,
+     -295950000.0,
+     null
+    ],
+    [
+     7994442000.0,
+     8325147000.0,
+     9111365000.0,
+     10423521000.0,
+     null
+    ],
+    [
+     3348000.0,
+     2710000.0,
+     790000.0,
+     7000.0,
+     null
+    ],
+    [
+     0.25,
+     null,
+     null,
+     null,
+     0.57455
+    ],
+    [
+     78118182.0,
+     63078070.0,
+     67714048.0,
+     67714048.0,
+     null
+    ],
+    [
+     78118182.0,
+     63078070.0,
+     67714048.0,
+     67714048.0,
+     null
+    ],
+    [
+     1.76,
+     1.14,
+     -1.072494,
+     -3.341967,
+     null
+    ],
+    [
+     1.76,
+     1.14,
+     -1.072494,
+     -3.341967,
+     null
+    ],
+    [
+     137488000.0,
+     71909000.0,
+     -219702000.0,
+     -295950000.0,
+     null
+    ],
+    [
+     137488000.0,
+     71909000.0,
+     -219702000.0,
+     -295950000.0,
+     null
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     null
+    ],
+    [
+     137488000.0,
+     71909000.0,
+     -219702000.0,
+     -295950000.0,
+     null
+    ],
+    [
+     0.0,
+     0.0,
+     -78373000.0,
+     -69467000.0,
+     null
+    ],
+    [
+     137488000.0,
+     71909000.0,
+     -141329000.0,
+     -226483000.0,
+     null
+    ],
+    [
+     -12454000.0,
+     92528000.0,
+     80159000.0,
+     108486000.0,
+     null
+    ],
+    [
+     149942000.0,
+     -20619000.0,
+     -221488000.0,
+     -334969000.0,
+     null
+    ],
+    [
+     67703000.0,
+     -18338000.0,
+     -76293000.0,
+     -133238000.0,
+     null
+    ],
+    [
+     217645000.0,
+     -38957000.0,
+     -297781000.0,
+     -468207000.0,
+     null
+    ],
+    [
+     881000.0,
+     754000.0,
+     160232000.0,
+     6081000.0,
+     null
+    ],
+    [
+     50093000.0,
+     -6774000.0,
+     -4814000.0,
+     9375000.0,
+     null
+    ],
+    [
+     -51720000.0,
+     2117000.0,
+     -16718000.0,
+     -10902000.0,
+     null
+    ],
+    [
+     1627000.0,
+     4657000.0,
+     21532000.0,
+     1527000.0,
+     null
+    ],
+    [
+     -422087000.0,
+     -438166000.0,
+     -485816000.0,
+     -426309000.0,
+     null
+    ],
+    [
+     29154000.0,
+     27355000.0,
+     26447000.0,
+     25240000.0,
+     null
+    ],
+    [
+     401135000.0,
+     422861000.0,
+     464510000.0,
+     402416000.0,
+     null
+    ],
+    [
+     8202000.0,
+     12050000.0,
+     5141000.0,
+     1347000.0,
+     null
+    ],
+    [
+     583547000.0,
+     393563000.0,
+     29039000.0,
+     -63506000.0,
+     null
+    ],
+    [
+     1316597000.0,
+     1353145000.0,
+     1458296000.0,
+     1517044000.0,
+     null
+    ],
+    [
+     186848000.0,
+     251759000.0,
+     231162000.0,
+     282203000.0,
+     null
+    ],
+    [
+     277162000.0,
+     258875000.0,
+     298855000.0,
+     283096000.0,
+     null
+    ],
+    [
+     13767000.0,
+     6628000.0,
+     10198000.0,
+     10198000.0,
+     null
+    ],
+    [
+     263395000.0,
+     252247000.0,
+     288657000.0,
+     272898000.0,
+     null
+    ],
+    [
+     null,
+     null,
+     null,
+     1859000.0,
+     748000.0
+    ],
+    [
+     166920000.0,
+     184631000.0,
+     196391000.0,
+     229585000.0,
+     null
+    ],
+    [
+     102706000.0,
+     131361000.0,
+     133762000.0,
+     153055000.0,
+     null
+    ],
+    [
+     64214000.0,
+     53270000.0,
+     62629000.0,
+     76530000.0,
+     null
+    ],
+    [
+     3348000.0,
+     2710000.0,
+     790000.0,
+     7000.0,
+     null
+    ],
+    [
+     1900144000.0,
+     1746708000.0,
+     1487335000.0,
+     1453538000.0,
+     null
+    ],
+    [
+     6677845000.0,
+     6972002000.0,
+     7653069000.0,
+     8906477000.0,
+     null
+    ],
+    [
+     8703240000.0,
+     8873586000.0,
+     9235188000.0,
+     10456812000.0,
+     null
+    ],
+    [
+     8577989000.0,
+     8718710000.0,
+     9140404000.0,
+     10360015000.0,
+     null
+    ]
+   ],
+   "index": [
+    "Tax Effect Of Unusual Items",
+    "Tax Rate For Calcs",
+    "Normalized EBITDA",
+    "Total Unusual Items",
+    "Total Unusual Items Excluding Goodwill",
+    "Net Income From Continuing Operation Net Minority Interest",
+    "Reconciled Depreciation",
+    "Reconciled Cost Of Revenue",
+    "EBIT",
+    "Net Interest Income",
+    "Interest Expense",
+    "Interest Income",
+    "Normalized Income",
+    "Net Income From Continuing And Discontinued Operation",
+    "Total Expenses",
+    "Rent Expense Supplemental",
+    "Dividend Per Share",
+    "Diluted Average Shares",
+    "Basic Average Shares",
+    "Diluted EPS",
+    "Basic EPS",
+    "Diluted NI Availto Com Stockholders",
+    "Net Income Common Stockholders",
+    "Otherunder Preferred Stock Dividend",
+    "Net Income",
+    "Minority Interests",
+    "Net Income Including Noncontrolling Interests",
+    "Net Income Discontinuous Operations",
+    "Net Income Continuous Operations",
+    "Tax Provision",
+    "Pretax Income",
+    "Other Non Operating Income Expenses",
+    "Special Income Charges",
+    "Other Special Charges",
+    "Write Off",
+    "Net Non Operating Interest Income Expense",
+    "Total Other Finance Cost",
+    "Interest Expense Non Operating",
+    "Interest Income Non Operating",
+    "Operating Income",
+    "Operating Expense",
+    "Other Operating Expenses",
+    "Depreciation And Amortization In Income Statement",
+    "Amortization",
+    "Depreciation Income Statement",
+    "Research And Development",
+    "Selling General And Administration",
+    "Selling And Marketing Expense",
+    "General And Administrative Expense",
+    "Rent And Landing Fees",
+    "Gross Profit",
+    "Cost Of Revenue",
+    "Total Revenue",
+    "Operating Revenue"
+   ]
+  },
+  "income_stmt": {
+   "columns": [
+    "2026-03-31T00:00:00",
+    "2025-03-31T00:00:00",
+    "2024-03-31T00:00:00",
+    "2023-03-31T00:00:00",
+    "2022-03-31T00:00:00"
+   ],
+   "columns_are_dates": true,
+   "data": [
+    [
+     15582468.602541,
+     -2032200.0,
+     -850088.400536,
+     2705982.91354,
+     null
+    ],
+    [
+     0.311071,
+     0.3,
+     0.256205,
+     0.284571,
+     null
+    ],
+    [
+     845849000.0,
+     649553000.0,
+     522020000.0,
+     273551000.0,
+     null
+    ],
+    [
+     50093000.0,
+     -6774000.0,
+     -3318000.0,
+     9509000.0,
+     null
+    ],
+    [
+     50093000.0,
+     -6774000.0,
+     -3318000.0,
+     9509000.0,
+     null
+    ],
+    [
+     149942000.0,
+     -20619000.0,
+     -299861000.0,
+     -404436000.0,
+     null
+    ],
+    [
+     277162000.0,
+     258875000.0,
+     351973000.0,
+     348851000.0,
+     null
+    ],
+    [
+     6677845000.0,
+     6972002000.0,
+     7653069000.0,
+     8906477000.0,
+     null
+    ],
+    [
+     618780000.0,
+     383904000.0,
+     166729000.0,
+     -65791000.0,
+     null
+    ],
+    [
+     -422087000.0,
+     -438166000.0,
+     -485816000.0,
+     -426309000.0,
+     null
+    ],
+    [
+     401135000.0,
+     422861000.0,
+     464510000.0,
+     402416000.0,
+     null
+    ],
+    [
+     8202000.0,
+     12050000.0,
+     5141000.0,
+     1347000.0,
+     null
+    ],
+    [
+     115431468.602541,
+     -15877200.0,
+     -297393088.400536,
+     -411239017.08646,
+     null
+    ],
+    [
+     137488000.0,
+     71909000.0,
+     -219702000.0,
+     -295950000.0,
+     null
+    ],
+    [
+     7994442000.0,
+     8325147000.0,
+     9111365000.0,
+     10423521000.0,
+     null
+    ],
+    [
+     3348000.0,
+     2710000.0,
+     790000.0,
+     7000.0,
+     null
+    ],
+    [
+     0.25,
+     null,
+     null,
+     null,
+     0.57455
+    ],
+    [
+     78118182.0,
+     63078070.0,
+     67714048.0,
+     67714048.0,
+     null
+    ],
+    [
+     78118182.0,
+     63078070.0,
+     67714048.0,
+     67714048.0,
+     null
+    ],
+    [
+     1.76,
+     1.14,
+     -1.072494,
+     -3.341967,
+     null
+    ],
+    [
+     1.76,
+     1.14,
+     -1.072494,
+     -3.341967,
+     null
+    ],
+    [
+     137488000.0,
+     71909000.0,
+     -219702000.0,
+     -295950000.0,
+     null
+    ],
+    [
+     137488000.0,
+     71909000.0,
+     -219702000.0,
+     -295950000.0,
+     null
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     null
+    ],
+    [
+     137488000.0,
+     71909000.0,
+     -219702000.0,
+     -295950000.0,
+     null
+    ],
+    [
+     0.0,
+     0.0,
+     -78373000.0,
+     -69467000.0,
+     null
+    ],
+    [
+     137488000.0,
+     71909000.0,
+     -141329000.0,
+     -226483000.0,
+     null
+    ],
+    [
+     -12454000.0,
+     92528000.0,
+     80159000.0,
+     108486000.0,
+     null
+    ],
+    [
+     149942000.0,
+     -20619000.0,
+     -221488000.0,
+     -334969000.0,
+     null
+    ],
+    [
+     67703000.0,
+     -18338000.0,
+     -76293000.0,
+     -133238000.0,
+     null
+    ],
+    [
+     217645000.0,
+     -38957000.0,
+     -297781000.0,
+     -468207000.0,
+     null
+    ],
+    [
+     881000.0,
+     754000.0,
+     160232000.0,
+     6081000.0,
+     null
+    ],
+    [
+     50093000.0,
+     -6774000.0,
+     -4814000.0,
+     9375000.0,
+     null
+    ],
+    [
+     -51720000.0,
+     2117000.0,
+     -16718000.0,
+     -10902000.0,
+     null
+    ],
+    [
+     1627000.0,
+     4657000.0,
+     21532000.0,
+     1527000.0,
+     null
+    ],
+    [
+     -422087000.0,
+     -438166000.0,
+     -485816000.0,
+     -426309000.0,
+     null
+    ],
+    [
+     29154000.0,
+     27355000.0,
+     26447000.0,
+     25240000.0,
+     null
+    ],
+    [
+     401135000.0,
+     422861000.0,
+     464510000.0,
+     402416000.0,
+     null
+    ],
+    [
+     8202000.0,
+     12050000.0,
+     5141000.0,
+     1347000.0,
+     null
+    ],
+    [
+     583547000.0,
+     393563000.0,
+     29039000.0,
+     -63506000.0,
+     null
+    ],
+    [
+     1316597000.0,
+     1353145000.0,
+     1458296000.0,
+     1517044000.0,
+     null
+    ],
+    [
+     186848000.0,
+     251759000.0,
+     231162000.0,
+     282203000.0,
+     null
+    ],
+    [
+     277162000.0,
+     258875000.0,
+     298855000.0,
+     283096000.0,
+     null
+    ],
+    [
+     13767000.0,
+     6628000.0,
+     10198000.0,
+     10198000.0,
+     null
+    ],
+    [
+     263395000.0,
+     252247000.0,
+     288657000.0,
+     272898000.0,
+     null
+    ],
+    [
+     null,
+     null,
+     null,
+     1859000.0,
+     748000.0
+    ],
+    [
+     166920000.0,
+     184631000.0,
+     196391000.0,
+     229585000.0,
+     null
+    ],
+    [
+     102706000.0,
+     131361000.0,
+     133762000.0,
+     153055000.0,
+     null
+    ],
+    [
+     64214000.0,
+     53270000.0,
+     62629000.0,
+     76530000.0,
+     null
+    ],
+    [
+     3348000.0,
+     2710000.0,
+     790000.0,
+     7000.0,
+     null
+    ],
+    [
+     1900144000.0,
+     1746708000.0,
+     1487335000.0,
+     1453538000.0,
+     null
+    ],
+    [
+     6677845000.0,
+     6972002000.0,
+     7653069000.0,
+     8906477000.0,
+     null
+    ],
+    [
+     8703240000.0,
+     8873586000.0,
+     9235188000.0,
+     10456812000.0,
+     null
+    ],
+    [
+     8577989000.0,
+     8718710000.0,
+     9140404000.0,
+     10360015000.0,
+     null
+    ]
+   ],
+   "index": [
+    "Tax Effect Of Unusual Items",
+    "Tax Rate For Calcs",
+    "Normalized EBITDA",
+    "Total Unusual Items",
+    "Total Unusual Items Excluding Goodwill",
+    "Net Income From Continuing Operation Net Minority Interest",
+    "Reconciled Depreciation",
+    "Reconciled Cost Of Revenue",
+    "EBIT",
+    "Net Interest Income",
+    "Interest Expense",
+    "Interest Income",
+    "Normalized Income",
+    "Net Income From Continuing And Discontinued Operation",
+    "Total Expenses",
+    "Rent Expense Supplemental",
+    "Dividend Per Share",
+    "Diluted Average Shares",
+    "Basic Average Shares",
+    "Diluted EPS",
+    "Basic EPS",
+    "Diluted NI Availto Com Stockholders",
+    "Net Income Common Stockholders",
+    "Otherunder Preferred Stock Dividend",
+    "Net Income",
+    "Minority Interests",
+    "Net Income Including Noncontrolling Interests",
+    "Net Income Discontinuous Operations",
+    "Net Income Continuous Operations",
+    "Tax Provision",
+    "Pretax Income",
+    "Other Non Operating Income Expenses",
+    "Special Income Charges",
+    "Other Special Charges",
+    "Write Off",
+    "Net Non Operating Interest Income Expense",
+    "Total Other Finance Cost",
+    "Interest Expense Non Operating",
+    "Interest Income Non Operating",
+    "Operating Income",
+    "Operating Expense",
+    "Other Operating Expenses",
+    "Depreciation And Amortization In Income Statement",
+    "Amortization",
+    "Depreciation Income Statement",
+    "Research And Development",
+    "Selling General And Administration",
+    "Selling And Marketing Expense",
+    "General And Administrative Expense",
+    "Rent And Landing Fees",
+    "Gross Profit",
+    "Cost Of Revenue",
+    "Total Revenue",
+    "Operating Revenue"
+   ]
+  }
+ },
+ "fetched_at": "2026-12-23T20:24:12Z",
+ "key": "statements|yahoo|BASML|annual|v1",
+ "version": "v1"
+}

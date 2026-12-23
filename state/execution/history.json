@@ -3365,5 +3365,117 @@
    "processed": 0,
    "failed": 0
   }
+ },
+ {
+  "run_id": "20261223T173704Z-68daf2",
+  "module_id": "annual_report",
+  "status": "ok",
+  "started_at": "2026-12-23T17:37:04Z",
+  "seconds": 3582.081896479,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "date": "2026-12-23",
+   "stopped": "completed",
+   "discovered": 200,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "requests": 0,
+   "alerts": [],
+   "remaining": 997,
+   "processed": 0,
+   "failed": 0
+  }
+ },
+ {
+  "run_id": "20261223T173704Z-68daf2",
+  "module_id": "technical",
+  "status": "ok",
+  "started_at": "2026-12-23T18:36:46Z",
+  "seconds": 4846.332307376,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "module": "technical",
+   "run_at": "2026-12-24T00:06:46+05:30",
+   "requested": 2424,
+   "scanned": 2226,
+   "skipped": 197,
+   "failed": 1,
+   "by_state": {
+    "🟢 BUY TRIGGERED": 7,
+    "🔵 IN BUY ZONE": 189,
+    "🟡 WAIT FOR BUY ZONE": 592,
+    "✖ VOID": 1368,
+    "🏁 TARGET HIT": 68,
+    "⚪ FORMING": 2
+   },
+   "by_grade": {
+    "A": 53,
+    "B": 98,
+    "C": 457,
+    "none": 1618
+   },
+   "cross_lookback_bars": 3,
+   "min_bars": 250
+  }
+ },
+ {
+  "run_id": "20261223T173704Z-68daf2",
+  "module_id": "fundamental",
+  "status": "error",
+  "started_at": "2026-12-23T19:58:32Z",
+  "seconds": 0.000519192000865587,
+  "error": "ModuleNotFoundError: No module named 'mizan.screeners.fundamental.freshen'\n    from ..screeners import fundamental as f\n  File \"/home/runner/work/mizaan/mizaan/src/mizan/screeners/fundamental/__init__.py\", line 4, in <module>\n    from .scanner import DISPLAY_NAME, MODULE_ID, ScanResult, run, scan_universe, write_outputs\n  File \"/home/runner/work/mizaan/mizaan/src/mizan/screeners/fundamental/scanner.py\", line 26, in <module>\n    from .freshen import info_for_today\nModuleNotFoundError: No module named 'mizan.screeners.fundamental.freshen'\n",
+  "output_problems": [],
+  "summary": {}
+ },
+ {
+  "run_id": "20261223T173704Z-68daf2",
+  "module_id": "shariah",
+  "status": "ok",
+  "started_at": "2026-12-23T19:58:32Z",
+  "seconds": 11314.265553346999,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "module": "shariah",
+   "display_name": "Shariah Compliance Screener",
+   "run_at": "2026-12-23T19:58:32+00:00",
+   "requested": 2424,
+   "evaluated": 2357,
+   "carried_forward": 0,
+   "failed": 67,
+   "by_verdict": {
+    "UNDETERMINED": 1610,
+    "NON_COMPLIANT": 747
+   },
+   "undetermined_by_criterion": {
+    "Criteria 1: Core Business": 2357,
+    "Criteria 2: Impermissible Income": 1374,
+    "Criteria 6: Non-Compliant Inv": 2347,
+    "Criteria 3: Debt / Assets": 70,
+    "Criteria 4: Illiquid / Assets": 432,
+    "Criteria 5: Net Liquid < MCap": 183
+   },
+   "by_source": {
+    "yahoo": 2343,
+    "none": 14
+   },
+   "status": "partial",
+   "universe_version": "a51b91ff99ec",
+   "universe_count": 2424,
+   "data_run_id": "20261223T173704Z-594fc5",
+   "downloads": {
+    "ohlcv": 2424,
+    "info": 1130,
+    "statements": 1129
+   },
+   "cache_hits": {
+    "info": 1227,
+    "statements": 1227
+   },
+   "breaker_tripped": false
+  }
  }
 ]
