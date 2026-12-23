@@ -1,0 +1,48 @@
+name: Dividend Screener (Quarterly)
+
+on:
+  schedule:
+    # 01:30 UTC = 07:00 IST on the 1st of Mar, Jun, Sep, Dec
+    - cron: "30 1 1 3,6,9,12 *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Bypass quarterly guard and recompute anyway"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  dividend-quarterly:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install package
+        run: pip install -e .
+
+      - name: Check out data branch into data_store
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data_store
+
+      - name: Run quarterly dividend scan
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            python -m mizan.screeners.dividend.run --no-dm --force
+          else
+            python -m mizan.screeners.dividend.run --no-dm
+          fi
+
+      # Mirror the git commit/push step from your existing annual_report or fundamental workflow
+      # so only dividend_alerts.json and dividend_run_report.json are committed when changed.
+      
