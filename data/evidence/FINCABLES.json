@@ -1,0 +1,29 @@
+{
+ "records": {
+  "haram_business_revenue": {
+   "evidence": "Consolidated Financial Statements Note 36 on page 279, Net segment revenue: Electrical cables 5,348.27 (sale of products) + 141.96 (sale of scrap), Communication cables 497.16 + 3.17, Copper rods 65.80 + 3.13, Others 258.48 + 3.04 = Total 6,321.01 Crore; no haram business activities.",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-09T15:48:26Z",
+   "source": "ai",
+   "value_cr": 0.0
+  },
+  "impermissible_interest_income": {
+   "evidence": "Consolidated Financial Statements Note 25(a) on page 262: Interest income on financial assets carried at amortised cost = 20.11 Crore.",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-09T15:48:26Z",
+   "source": "ai",
+   "value_cr": 20.11
+  },
+  "non_compliant_investments": {
+   "evidence": "Consolidated Financial Statements Note b on page 250 (Investments at FVTPL 581.99 Crore) + Note 8 on page 250 (Current Investments in Mutual Funds - Unquoted 1,875.27 Crore) = 581.99 + 1875.27 = 2457.26 Crore",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-09T15:48:26Z",
+   "source": "ai",
+   "value_cr": 2457.26
+  }
+ },
+ "symbol": "FINCABLES"
+}

@@ -1,0 +1,21 @@
+{
+ "records": {
+  "haram_business_revenue": {
+   "evidence": "Consolidated Financial Statements Note 22, page 265: Revenue from software services 51,357 lakhs; nil haram business revenue.",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-09T15:48:26Z",
+   "source": "ai",
+   "value_cr": 0.0
+  },
+  "impermissible_interest_income": {
+   "evidence": "Consolidated Statement of Cash flows, page 201: Interest income on financial assets carried at amortised costs 298 lakhs = 2.98 crore.",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-09T15:48:26Z",
+   "source": "ai",
+   "value_cr": 2.98
+  }
+ },
+ "symbol": "INFOBEAN"
+}

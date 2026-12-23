@@ -1,0 +1,37 @@
+{
+ "records": {
+  "haram_business_revenue": {
+   "evidence": "Note 36 p.247 shows revenue from products, services, scrap, export incentives, and trading sales with no impermissible activities.",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-22T15:46:02Z",
+   "source": "ai",
+   "value_cr": 0.0
+  },
+  "impermissible_interest_income": {
+   "evidence": "Note 37 p.248 shows Interest Income of 16.98 crore.",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-22T15:46:02Z",
+   "source": "ai",
+   "value_cr": 16.98
+  },
+  "non_compliant_investments": {
+   "evidence": "Note 8(a) p.238 shows Investment in NCD (Non Convertible Debentures) at cost of 25.00 crore.",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-22T15:46:02Z",
+   "source": "ai",
+   "value_cr": 25.0
+  },
+  "total_investments": {
+   "evidence": "Note 8 p.238 shows Other investments Total of 33.12 crore as at 31st March 2026.",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-22T15:46:02Z",
+   "source": "ai",
+   "value_cr": 33.12
+  }
+ },
+ "symbol": "TARIL"
+}

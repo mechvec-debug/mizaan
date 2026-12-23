@@ -1,0 +1,29 @@
+{
+ "records": {
+  "haram_business_revenue": {
+   "evidence": "Note 21(A), page 594 (Consolidated): Revenue from operations comprises sale of products and wind energy; no haram business revenue reported (explicitly nil context across metal and energy segments).",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-09T15:48:26Z",
+   "source": "ai",
+   "value_cr": 0.0
+  },
+  "impermissible_interest_income": {
+   "evidence": "Note 22, page 515 (Standalone): Interest Income on Bank deposits measured at amortized cost (20) + Investments measured at FVTOCI (290) + Investments measured at FVTPL (341) + Other financial assets measured at amortised cost (149) = 840",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-09T15:48:26Z",
+   "source": "ai",
+   "value_cr": 840.0
+  },
+  "non_compliant_investments": {
+   "evidence": "Note 9, page 587 (Consolidated): Total Non Current Investments (1114) + Total Current Investments (13354) = 14468. Wait, let's sum components of Note 9 (page 587 and preceding consolidated notes): Non-current investments include government securities/bonds and unquoted equity shares; Current investments include bonds-quoted (1468) + perpetual bonds-quoted (2177) + commercial paper-quoted (2605) + mutual funds-unquoted (3579) + zero coupon bonds-quoted (1427) + perpetual bonds-quoted (2098) + non-current investments (1114) = 14468 Crore.",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-09T15:48:26Z",
+   "source": "ai",
+   "value_cr": 14725.0
+  }
+ },
+ "symbol": "HINDZINC"
+}

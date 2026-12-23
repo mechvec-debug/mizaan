@@ -1,0 +1,21 @@
+{
+ "records": {
+  "haram_business_revenue": {
+   "evidence": "Note 22 Consolidated Financial Statements page 146 shows revenue from sale of goods 2155.59 + royalty 6.89 + scrap 2.27 + windmill 2.03 + commission 1.76 = 2168.54 crores, with no impermissible business activities.",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-22T15:46:02Z",
+   "source": "ai",
+   "value_cr": 0.0
+  },
+  "impermissible_interest_income": {
+   "evidence": "Note 23 Consolidated Financial Statements page 146 shows interest income: fixed deposits 5.80 + related parties 1.92 + others 1.25 + income tax refund 0.53 = 9.50 crores (Wait, note 23 total interest on financial assets: 5.80 + 1.92 + 1.25 = 8.97 crores)",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-22T15:46:02Z",
+   "source": "ai",
+   "value_cr": 8.97
+  }
+ },
+ "symbol": "VEEDOL"
+}

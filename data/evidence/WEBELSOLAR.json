@@ -1,0 +1,29 @@
+{
+ "records": {
+  "haram_business_revenue": {
+   "evidence": "page 278, Note 24 shows revenue from solar photovoltaic cells and modules and scrap, indicating nil haram revenue",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-22T15:46:02Z",
+   "source": "ai",
+   "value_cr": 0.0
+  },
+  "impermissible_interest_income": {
+   "evidence": "page 279, Note 25 shows interest income on bank deposits 2.40 + other interest income 1.18 = 3.58",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-22T15:46:02Z",
+   "source": "ai",
+   "value_cr": 3.58
+  },
+  "total_investments": {
+   "evidence": "page 267, Note 6 Consolidated Investments shows non-current investments nil and current investments total 52.23",
+   "fy_end": "2026-03-31",
+   "model": "gemini-3.5-flash-lite",
+   "recorded_at": "2026-12-22T15:46:02Z",
+   "source": "ai",
+   "value_cr": 52.23
+  }
+ },
+ "symbol": "WEBELSOLAR"
+}
