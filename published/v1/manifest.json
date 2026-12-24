@@ -1,36 +1,36 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T14:50:56Z",
+ "generated_at": "2026-12-24T19:49:36Z",
  "universe_version": "a51b91ff99ec",
  "universe_count": 2424,
  "files": {
   "technical.json": {
    "path": "v1/technical.json",
-   "sha256": "a6bb55d459b3189732a967de0a748cae2db6d61287df39c8c266ec55d45660fb",
-   "bytes": 1615306,
+   "sha256": "13be84e961b1ad3957937206fa5cefaea031e5be77bda5b0ea71151c1d1167c5",
+   "bytes": 1628145,
    "rows": 2226,
    "as_of": "2026-12-24"
   },
   "fundamental.json": {
    "path": "v1/fundamental.json",
-   "sha256": "6c67a86cb8d25bf04ca01ead49bf3bccef762db4a0483e8e8c2d26cbf517bea0",
-   "bytes": 534049,
-   "rows": 1177,
-   "as_of": "2026-12-22 18:23 UTC"
+   "sha256": "f91b5de1871539a5bb17b5f2f37cb9a9f48365c74336504cf72d68b6d7b3bb69",
+   "bytes": 1053257,
+   "rows": 2301,
+   "as_of": "2026-12-24 19:48 UTC"
   },
   "shariah.json": {
    "path": "v1/shariah.json",
-   "sha256": "26824a4be14f07e8c29c26f72940eece32fb2f55ceec8b87cd17e24615a3e59f",
-   "bytes": 3188074,
+   "sha256": "40e829fde38f7faae50f0c29817d128c8b6e6d9de5f4244c2b5bdda3d218430a",
+   "bytes": 3188073,
    "rows": 2423,
-   "as_of": "24 Dec 2026, 02:50 PM"
+   "as_of": "24 Dec 2026, 07:49 PM"
   },
   "annual_report.json": {
    "path": "v1/annual_report.json",
-   "sha256": "a80851c99468f523daf94dba5d88b70e7c7f3736ac669516a9aec52dc8718601",
-   "bytes": 996,
+   "sha256": "2639811f23d2efb55c869b7e492eb6d97446a558ffcbee0e20a2ef451cd8de9d",
+   "bytes": 995,
    "rows": 0,
-   "as_of": "2026-12-23 23:08 UTC"
+   "as_of": "2026-12-24 17:28 UTC"
   },
   "universe.json": {
    "path": "v1/universe.json",
@@ -41,34 +41,34 @@
   },
   "status.json": {
    "path": "v1/status.json",
-   "sha256": "a3e57624c12ef01af18f6136a532db125e6e34f4538e574b4839818c4886ab5d",
-   "bytes": 802,
+   "sha256": "b7193a2f2bf5bef4f69147017c41acb7c0e0a84b7520abc350fe276d39c9bfc8",
+   "bytes": 1062,
    "rows": null,
-   "as_of": "2026-12-24T14:50:56Z"
+   "as_of": "2026-12-24T19:49:36Z"
   }
  },
  "modules": {
   "technical": {
-   "status": null,
+   "status": "ok",
    "as_of": "2026-12-24",
    "published": true,
    "stale": false
   },
   "fundamental": {
-   "status": null,
-   "as_of": "2026-12-22 18:23 UTC",
+   "status": "ok",
+   "as_of": "2026-12-24 19:48 UTC",
    "published": true,
    "stale": false
   },
   "shariah": {
    "status": "ok",
-   "as_of": "24 Dec 2026, 02:50 PM",
+   "as_of": "24 Dec 2026, 07:49 PM",
    "published": true,
    "stale": false
   },
   "annual_report": {
-   "status": null,
-   "as_of": "2026-12-23 23:08 UTC",
+   "status": "ok",
+   "as_of": "2026-12-24 17:28 UTC",
    "published": true,
    "stale": false
   }
