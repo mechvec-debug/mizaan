@@ -1,109 +1,42 @@
 {
  "module": "shariah",
  "display_name": "Shariah Compliance Screener",
- "run_at": "2026-12-23T19:58:32+00:00",
+ "run_at": "2026-12-24T14:27:06+00:00",
  "requested": 2424,
- "evaluated": 2357,
+ "evaluated": 2423,
  "carried_forward": 0,
- "failed": 67,
+ "failed": 1,
  "by_verdict": {
-  "UNDETERMINED": 1610,
-  "NON_COMPLIANT": 747
+  "UNDETERMINED": 1651,
+  "NON_COMPLIANT": 772
  },
  "undetermined_by_criterion": {
-  "Criteria 1: Core Business": 2357,
-  "Criteria 2: Impermissible Income": 1374,
-  "Criteria 6: Non-Compliant Inv": 2347,
-  "Criteria 3: Debt / Assets": 70,
-  "Criteria 4: Illiquid / Assets": 432,
-  "Criteria 5: Net Liquid < MCap": 183
+  "Criteria 1: Core Business": 2423,
+  "Criteria 2: Impermissible Income": 1383,
+  "Criteria 6: Non-Compliant Inv": 2413,
+  "Criteria 3: Debt / Assets": 72,
+  "Criteria 4: Illiquid / Assets": 446,
+  "Criteria 5: Net Liquid < MCap": 190
  },
  "by_source": {
-  "yahoo": 2343,
+  "yahoo": 2409,
   "none": 14
  },
  "status": "partial",
  "universe_version": "a51b91ff99ec",
  "universe_count": 2424,
- "data_run_id": "20261223T173704Z-594fc5",
+ "data_run_id": "20261224T142706Z-7a7f8d",
  "downloads": {
-  "ohlcv": 2424,
-  "info": 1130,
-  "statements": 1129
+  "statements": 67,
+  "info": 66
  },
  "cache_hits": {
-  "info": 1227,
-  "statements": 1227
+  "info": 2357,
+  "statements": 2356
  },
  "breaker_tripped": false,
  "failed_detail": {
-  "GFSTEELS": "data: transient",
-  "UTTAMSUGAR": "data: provider_paused",
-  "UYFINCORP": "data: provider_paused",
-  "VADILALIND": "data: provider_paused",
-  "VAISHALI": "data: provider_paused",
-  "VAKRANGEE": "data: provider_paused",
-  "VARDHACRLC": "data: provider_paused",
-  "VARDMNPOLY": "data: provider_paused",
-  "VASCONEQ": "data: provider_paused",
-  "VASWANI": "data: provider_paused",
-  "VCL": "data: provider_paused",
-  "VEDPOWER": "data: provider_paused",
-  "VENTIVE": "data: provider_paused",
-  "VERTOZ": "data: provider_paused",
-  "VETO": "data: provider_paused",
-  "VGL": "data: provider_paused",
-  "VHL": "data: provider_paused",
-  "VHLTD": "data: provider_paused",
-  "VIJIFIN": "data: provider_paused",
-  "VIKASECO": "data: provider_paused",
-  "VIKASLIFE": "data: provider_paused",
-  "VINEETLAB": "data: provider_paused",
-  "VINNY": "data: provider_paused",
-  "VINYLINDIA": "data: provider_paused",
-  "VIPCLOTHNG": "data: provider_paused",
-  "VIPULLTD": "data: provider_paused",
-  "VIRINCHI": "data: provider_paused",
-  "VISACHROME": "data: provider_paused",
-  "VISHAL": "data: provider_paused",
-  "VISHWARAJ": "data: provider_paused",
-  "VISL": "data: provider_paused",
-  "VITAL": "data: provider_paused",
-  "VIVIDHA": "data: provider_paused",
-  "VIVIMEDLAB": "data: provider_paused",
-  "VLEGOV": "data: provider_paused",
-  "VLSFINANCE": "data: provider_paused",
-  "VMSTMT": "data: provider_paused",
-  "VOGL": "data: provider_paused",
-  "VOLTAMP": "data: provider_paused",
-  "VPRPL": "data: provider_paused",
-  "VRAJ": "data: provider_paused",
-  "VSTL": "data: provider_paused",
-  "VSTTILLERS": "data: provider_paused",
-  "WATERBASE": "data: provider_paused",
-  "WEALTH": "data: provider_paused",
-  "WEIZMANIND": "data: provider_paused",
-  "WELINV": "data: provider_paused",
-  "WENDT": "data: provider_paused",
-  "WESTLIFE": "data: provider_paused",
-  "WILLAMAGOR": "data: provider_paused",
-  "WIPL": "data: provider_paused",
-  "WONDERLA": "data: provider_paused",
-  "WORTHPERI": "data: provider_paused",
-  "WSI": "data: provider_paused",
-  "XELPMOC": "data: provider_paused",
-  "XTGLOBAL": "data: provider_paused",
-  "YASHO": "data: provider_paused",
-  "YESBANK": "data: provider_paused",
-  "ZEEL": "data: provider_paused",
-  "ZEELEARN": "data: provider_paused",
-  "ZEEMEDIA": "data: provider_paused",
-  "ZENITHEXPO": "data: provider_paused",
-  "ZENITHSTL": "data: provider_paused",
-  "ZODIAC": "data: provider_paused",
-  "ZODIACLOTH": "data: provider_paused",
-  "ZSARACOM": "data: provider_paused",
-  "ZUARIIND": "data: provider_paused"
+  "GFSTEELS": "data: transient"
  },
  "carried_forward_detail": [],
  "data_notes": {
@@ -146,8 +79,7 @@
   "TCC": [
    "no financial statements available"
   ],
-  "UTKARSHBNK": [
-   "statements unavailable (provider_paused)",
+  "ZODIAC": [
    "no financial statements available"
   ]
  }

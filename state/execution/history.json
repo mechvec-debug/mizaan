@@ -3498,5 +3498,52 @@
    "processed": 0,
    "failed": 0
   }
+ },
+ {
+  "run_id": "20261224T142706Z-22aff7",
+  "module_id": "shariah",
+  "status": "ok",
+  "started_at": "2026-12-24T14:27:06Z",
+  "seconds": 686.207742165,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "module": "shariah",
+   "display_name": "Shariah Compliance Screener",
+   "run_at": "2026-12-24T14:27:06+00:00",
+   "requested": 2424,
+   "evaluated": 2423,
+   "carried_forward": 0,
+   "failed": 1,
+   "by_verdict": {
+    "UNDETERMINED": 1651,
+    "NON_COMPLIANT": 772
+   },
+   "undetermined_by_criterion": {
+    "Criteria 1: Core Business": 2423,
+    "Criteria 2: Impermissible Income": 1383,
+    "Criteria 6: Non-Compliant Inv": 2413,
+    "Criteria 3: Debt / Assets": 72,
+    "Criteria 4: Illiquid / Assets": 446,
+    "Criteria 5: Net Liquid < MCap": 190
+   },
+   "by_source": {
+    "yahoo": 2409,
+    "none": 14
+   },
+   "status": "partial",
+   "universe_version": "a51b91ff99ec",
+   "universe_count": 2424,
+   "data_run_id": "20261224T142706Z-7a7f8d",
+   "downloads": {
+    "statements": 67,
+    "info": 66
+   },
+   "cache_hits": {
+    "info": 2357,
+    "statements": 2356
+   },
+   "breaker_tripped": false
+  }
  }
 ]
