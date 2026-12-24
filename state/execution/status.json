@@ -1,8 +1,8 @@
 {
- "run_id": "20261224T142706Z-22aff7",
+ "run_id": "20261224T145031Z-048855",
  "trigger": "release",
- "started_at": "2026-12-24T14:27:06Z",
- "finished_at": "2026-12-24T14:38:32Z",
+ "started_at": "2026-12-24T14:50:31Z",
+ "finished_at": "2026-12-24T14:50:56Z",
  "exit_code": 0,
  "selected": [
   "shariah"
@@ -10,11 +10,11 @@
  "modules": {
   "shariah": {
    "status": "ok",
-   "seconds": 686.2,
+   "seconds": 24.6,
    "summary": {
     "module": "shariah",
     "display_name": "Shariah Compliance Screener",
-    "run_at": "2026-12-24T14:27:06+00:00",
+    "run_at": "2026-12-24T14:50:31+00:00",
     "requested": 2424,
     "evaluated": 2423,
     "carried_forward": 0,
@@ -38,14 +38,11 @@
     "status": "partial",
     "universe_version": "a51b91ff99ec",
     "universe_count": 2424,
-    "data_run_id": "20261224T142706Z-7a7f8d",
-    "downloads": {
-     "statements": 67,
-     "info": 66
-    },
+    "data_run_id": "20261224T145031Z-0098e0",
+    "downloads": {},
     "cache_hits": {
-     "info": 2357,
-     "statements": 2356
+     "info": 2423,
+     "statements": 2423
     },
     "breaker_tripped": false
    },
