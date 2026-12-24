@@ -486,6 +486,42 @@ def build_dividend_scan(
     }
     return res, diagnostics
 
+def run(ctx=None, **kwargs) -> list[dict]:
+    """Module-registry entrypoint for config/modules.yaml (quarterly-guarded)."""
+    cfg = load_config()
+    ctx = ctx or RunContext.live(cfg)
+    div_cfg = DividendConfig(keep_non_passing_records=True)
+    now = datetime.now(ZoneInfo(div_cfg.timezone))
+    store = Path(ctx.store)
+    out_dir = store / "results" / "technical"
+    report_path = out_dir / "dividend_run_report.json"
+    alerts_path = out_dir / "dividend_alerts.json"
+    v1_path = store / "published" / "v1" / "dividend.json"
+
+    force = bool(kwargs.get("force", False))
+    if not force:
+        skip, reason = _should_skip_quarterly(report_path, now)
+        if skip:
+            print(f"Skipping dividend scan: {reason}.")
+            return extract_records(_load_json(alerts_path))
+
+    res, diag = build_dividend_scan(ctx, div_cfg, use_dm=False)
+    write_outputs(res, out_dir, extra_meta={"universe_source": diag["universe_source"]})
+
+    # Keep published/v1/dividend.json updated for the Android Mizaan app envelope
+    v1_path.parent.mkdir(parents=True, exist_ok=True)
+    envelope = {
+        "schema": 1,
+        "module": "dividend",
+        "display_name": "Dividend Quality Screener",
+        "as_of": res.meta["run_at"],
+        "count": len(res.records),
+        "rows": res.records,
+    }
+    v1_path.write_text(json.dumps(envelope, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return res.records
+    
+
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Quarterly dividend screener from existing Mizan outputs.")
