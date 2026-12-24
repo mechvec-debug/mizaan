@@ -1,0 +1,85 @@
+{
+ "added": {
+  "src/mizan/screeners/fundamental/freshen.py": "f709f8a9975170cdf96259d99b96aa43232982b5b405f58f8011c361886ae565",
+  "tests/unit/test_extraction_quality.py": "540c90579a9f2e0ea2879760f3d1946a66874f3ec80c6c9904be4246c24d222e",
+  "tests/unit/test_refresh_policy.py": "25add3b5e23a7ad404e4de259a1a45d4b687053a663ae12143e3b088c1e6920a"
+ },
+ "applies_on_top_of": "Phase 6 + deltas 7, 8, 9, 9b, 9c, 11, 12, 12b, 12c, 13, 14",
+ "counts": {
+  "added": 3,
+  "deleted": 0,
+  "modified": 17
+ },
+ "deleted": [],
+ "modified": {
+  "docs/ANNUAL_REPORT_MANUAL.md": {
+   "base_sha256": "786ae5bd112af67497f49d9d9a7db94d5dea72526af319e6f990002c78e27ac7",
+   "sha256": "e6efa1700501d9413c4f609d1c516e6df7b52953be24870db35f36f479968957"
+  },
+  "docs/BUSINESS_RULES.md": {
+   "base_sha256": "b5582cb2da574edbd4fd81526b8d74471993bd913bde3d5b69bbfdc1978bba95",
+   "sha256": "a7c1f05e2b8438dfff9e39314ad33b1d2a1f0708b3c0643f2575fc4b08a2a90d"
+  },
+  "docs/DATA_STORAGE.md": {
+   "base_sha256": "caae3995d3b878e7a91236ed8a6b6332a3a66a21fc02a897090db4ff9404f036",
+   "sha256": "8b95178b5067c7e028ca7a1cdcc1e8b5c21859d0d31bded13f23008d91ab9dec"
+  },
+  "scripts/doctor.py": {
+   "base_sha256": "41860ed7e0e8ee8dcb2af68cc1cecd26f0ab5e755506bd65d0159e9ddf9e9b6d",
+   "sha256": "99ae5830c90ed18a13646949dda0901eda65344eed2b18bc229be271a1832c2e"
+  },
+  "scripts/ingest_annual_reports.py": {
+   "base_sha256": "edfe65966be420a65ce4863452cdc31c9e95654fa8c33591e55a7ce3c22a15b8",
+   "sha256": "0969283cbc51d324365116447f0034ddf056ca3da7864f1b21a6ca1dcfba5c92"
+  },
+  "src/mizan/annual_report/engine.py": {
+   "base_sha256": "cf37a7d9024750be13175c78df0d0344d93e7e9600ab213a1e744b53d3ab3128",
+   "sha256": "146cfaceabab99d48c2e2a7dea3f0381a0cca7faadb3459d73d0d53aa891729d"
+  },
+  "src/mizan/annual_report/ingest.py": {
+   "base_sha256": "6a5fe5ee0a46a61e2a18c9188f52ecaf8fa861154abcc915da12bb8241b3842e",
+   "sha256": "c9b7ad4a1937369af137d6d6b5020333477ae7b1981a507a32974e0d7ca912d6"
+  },
+  "src/mizan/annual_report/intake.py": {
+   "base_sha256": "bb050707fb028070388ec2114aa0c841bb0983f5183b3b77bcaf8b0933999d35",
+   "sha256": "f7cee81fa2315cb4b12683db2090a20d7e82f60dded3daffcbf6471b668a5c43"
+  },
+  "src/mizan/annual_report/prompt.py": {
+   "base_sha256": "a3e263b10ee3e747d7af6022324d86ae82be93a43ecd2c6f1c57a9e9495b349f",
+   "sha256": "ee3bac76b7e9da2e1050d6d6214bc93f7907a76cd9e4e2fa2f147653acf7476e"
+  },
+  "src/mizan/annual_report/todo.py": {
+   "base_sha256": "9a416fc463df9369e7f05db9271ef9aab2f705dafa81f1fe414f5402597a8d54",
+   "sha256": "8f5ef3f477041dd067920cc8eddd1a0415a4fbb911b46d0ae3c5f134be637745"
+  },
+  "src/mizan/data/manager.py": {
+   "base_sha256": "ffdbcb54e6b3cccfeae76cc2e49707e71afe8c560ba08c35b607631683159fa3",
+   "sha256": "8768f061b829a53a1c8bbb0b90f96347f130f1567be1188effcd0aff98b1ad54"
+  },
+  "src/mizan/screeners/fundamental/scanner.py": {
+   "base_sha256": "490e49b3a1d33550750d751495f237942d6feef4cba3ffb26410006f151060e3",
+   "sha256": "14c090fdc50bdc73a7beb0111a311314beb542250c468956e62be0d213ca93d3"
+  },
+  "src/mizan/screeners/shariah/criteria.py": {
+   "base_sha256": "482f07f7cc02da8b90505def140949b5575f4aeb43036d37463da97cdd8e9ebf",
+   "sha256": "891645ef6da007638aeac63616e9c43997bed689ccdd9e8ecb788bf739966fc4"
+  },
+  "src/mizan/screeners/shariah/evidence.py": {
+   "base_sha256": "2db7a34e76c4e5f9dcfda97d7a2be3e9039c6c67f2a48360fc9d14e354521401",
+   "sha256": "7d8ff26328bbff0670bbf1d03ac9a012650fab237739265fcb823013f1d2b6e3"
+  },
+  "tests/unit/test_annual_report.py": {
+   "base_sha256": "1e6cc3584d87046f16565de6d3290e617a94d8b56ef40c57ac779e744a3c68c8",
+   "sha256": "4381d6982a28568141e04546cc0e660fd15bcaf0bbc7503dad737e6710f65ca1"
+  },
+  "tests/unit/test_data_manager.py": {
+   "base_sha256": "a3ca4368f398c8602cdb4111cabda577e82e0c4fa8f166d2e648b123b2f62112",
+   "sha256": "15e00502eb9e1e9984c7571ec321ee45c8696b52378dfcc1ae0cff0a3d4fb69d"
+  },
+  "tests/unit/test_intake_and_selection.py": {
+   "base_sha256": "c9686e8934a3cd0205be26bdfaa239199fa45e545eebd90bc68d75e9c669e7bc",
+   "sha256": "e50bcf0d6fbd8c13ace5baee1908625d304d12d7f739161ca65d4ed1d3dccc38"
+  }
+ },
+ "name": "phase15_faster_fundamental_and_safer_extraction"
+}

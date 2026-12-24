@@ -1,0 +1,53 @@
+{
+ "added": {
+  "android/README.md": "bd4247239a817ec0dfc09aa3823376f91342947984d482efa1de280d7e75412f",
+  "android/app/src/main/java/com/mizan/data/MizanRepository.kt": "9371208e77e30dde168ad9fbadff79d6a3d53a35207d028132a1e8389c59b50e",
+  "android/app/src/main/java/com/mizan/data/Models.kt": "e02690dfdd7477b7b83bc57e4a06c0c81f79189f00bb119ef17fc546cf9b07ba",
+  "android/app/src/main/java/com/mizan/ui/MizanViewModel.kt": "e4c469f9dbe3a515c711d2872860fc57489c52b1763f1c9f513f3b41337dc682",
+  "runtime.txt": "0ecb97b647d70ee7b67201a0ec93f16d5de79067ee9ed08f3248083d275db1a3",
+  "scripts/bse_diagnose.py": "3047a45876a723b42bb42b7a108cc8068edc609a9a5470778038e3f0fc68e8b5",
+  "tests/unit/test_bse_and_mapping.py": "685110feb08549ed9e5de73bd9f5b3621ecd32d2cea7e6667021a7c1c25dfe90"
+ },
+ "applies_on_top_of": "Phase 6 package + deltas phase7, 8, 9, 9b, 9c, 11",
+ "counts": {
+  "added": 7,
+  "deleted": 0,
+  "modified": 8
+ },
+ "deleted": [],
+ "modified": {
+  "config/app.yaml": {
+   "base_sha256": "7529d17334b64ddee0be7520c776137dd7136d03b10196da9c08f0103e8b71ae",
+   "sha256": "6bc4c122e621a93ea794f411af43c0179f163f3609e2ddaeac25e8d63d7a586b"
+  },
+  "docs/DASHBOARD.md": {
+   "base_sha256": "30e8d198dbb7f9723c8dd27f615a7a218f49fb4f77d8159a59553e265653742d",
+   "sha256": "9234cc71fa21dc0f9928ad8a93fa1df960c29e61c6134f9567259c25755ff337"
+  },
+  "scripts/build_bse_map.py": {
+   "base_sha256": "ae6a7092b5100d965af23d77c726e69c7a46e04b551bad156469480ad2f29076",
+   "sha256": "15307eaef14ceb85716640c215db6d3a5d8a08990cc44c98824343ddf6b0c82a"
+  },
+  "src/mizan/annual_report/reports.py": {
+   "base_sha256": "1ce318e7f17cb65c7ea1c8f0a56e1677116a24e31f30850c58f2f01a89b2dcf3",
+   "sha256": "0496ff29ce25e7efe687672b82b31c57e38e29fce43d81ed9f832ab28abb5496"
+  },
+  "src/mizan/data/providers/bse.py": {
+   "base_sha256": "bfedc67e383876f5581074a6514c5f55d707b8de19d6b40e214ef19bfc18fe9b",
+   "sha256": "515c2ca20b7c1ff70d4836eba15ab1553ccf77a74074165879e8f678a998b7e4"
+  },
+  "src/mizan/modules/builtin.py": {
+   "base_sha256": "54ab34d11b693bc072f176d46cb62ff1a702a761aac88f8a7ffb25f003f53f54",
+   "sha256": "fad4f51b895e553c331b2c34297d6bf08390e3189888bebe6131f536cdcfbd04"
+  },
+  "src/mizan/screeners/shariah/mapper.py": {
+   "base_sha256": "92c63e484617b58dbc84e9cf823c8b2f6cd65134c9381c4fbd0007d40788e3c4",
+   "sha256": "65e8996dc061a547cba4977d9493140b1b6af0083c71df705c6c40e672ff3cd6"
+  },
+  "tests/unit/test_shariah_robustness.py": {
+   "base_sha256": "2106651722aee53b0162e0f2419606175512d5e7bddc3250065dfa3c8b934015",
+   "sha256": "9b10ebd3a7566b4c84c9e7a6717ad25b165c37492f7e83200f765d81e1aef988"
+  }
+ },
+ "name": "phase12_bse_fixes_mapping_android"
+}

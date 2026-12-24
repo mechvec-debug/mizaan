@@ -1,0 +1,42 @@
+{
+ "added": {
+  "data/evidence/README.md": "e69922221bf2f65828ced01b05f88e4632647e6e0bbb3e6b6135561cb22314a9",
+  "docs/ANNUAL_REPORT_MANUAL.md": "da359c9ff00ba4fb1fab0aa10820b8ee2a2eb42b313339aaf3f322956d86f5d8",
+  "scripts/annual_report_todo.py": "e4dcae1b77ce1565f8cba8b16d14a3e2ce054a73f5f61dc5051c6eb2d4c70084",
+  "scripts/ingest_annual_reports.py": "edfe65966be420a65ce4863452cdc31c9e95654fa8c33591e55a7ce3c22a15b8",
+  "src/mizan/annual_report/inbox.py": "b67a38df49b35b9fd1b9680b3968e8b7046b194011b196468a89b980b682cff2",
+  "src/mizan/annual_report/ingest.py": "6a5fe5ee0a46a61e2a18c9188f52ecaf8fa861154abcc915da12bb8241b3842e",
+  "src/mizan/annual_report/todo.py": "9a416fc463df9369e7f05db9271ef9aab2f705dafa81f1fe414f5402597a8d54",
+  "tests/unit/test_manual_annual_reports.py": "a7117a7b33a99f21c155db131818cdc37657b5bab807988410db4724385d4cb8"
+ },
+ "applies_on_top_of": "Phase 6 + deltas 7, 8, 9, 9b, 9c, 11, 12, 12b, 12c",
+ "counts": {
+  "added": 8,
+  "deleted": 0,
+  "modified": 5
+ },
+ "deleted": [],
+ "modified": {
+  ".gitignore": {
+   "base_sha256": "6d36d3b569fa2dd1f03c0212de5230f38c5de8e7504369e750a79b6cf51be61f",
+   "sha256": "18d54cf422441019a90b844d99f6feb292e830aa1d712c45987a36def852736e"
+  },
+  "src/mizan/modules/builtin.py": {
+   "base_sha256": "fad4f51b895e553c331b2c34297d6bf08390e3189888bebe6131f536cdcfbd04",
+   "sha256": "ad34eaac4466108b0a0eba3d26dfa801270f2687414e5f8fb21b4f620e18ab4c"
+  },
+  "src/mizan/modules/context.py": {
+   "base_sha256": "211f414ea072aaf0c98185396ccb3e619ae3ed8c44bbd52e8ad287dad2f524ab",
+   "sha256": "f370c19f98532cb82b4fe533d97ccdfb8eafdbe2d90a051a54a3d7b1a850d614"
+  },
+  "src/mizan/screeners/shariah/evidence.py": {
+   "base_sha256": "a31e2625d660f1c8c4a9125f7351fa967b9c7f386efe51985f31dfa5d1d2d867",
+   "sha256": "2db7a34e76c4e5f9dcfda97d7a2be3e9039c6c67f2a48360fc9d14e354521401"
+  },
+  "tests/unit/dash_helpers.py": {
+   "base_sha256": "cb726ba883bcd4c72da882ce35e143683b4ac69782e4f768428cd17e5441aace",
+   "sha256": "33db764279a5ecc8be0a54135006d53f29121567da249863cadc1d36ea13301c"
+  }
+ },
+ "name": "phase13_manual_annual_reports"
+}

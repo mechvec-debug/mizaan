@@ -1,0 +1,45 @@
+{
+ "added": {
+  ".github/workflows/annual_reports_intake.yml": "0692d088c16b9e167484583d88aa79c092e79dad23c2fc816655673df5669e3f",
+  "src/mizan/annual_report/intake.py": "bb050707fb028070388ec2114aa0c841bb0983f5183b3b77bcaf8b0933999d35",
+  "tests/unit/test_intake_and_selection.py": "c9686e8934a3cd0205be26bdfaa239199fa45e545eebd90bc68d75e9c669e7bc"
+ },
+ "applies_on_top_of": "Phase 6 + deltas 7, 8, 9, 9b, 9c, 11, 12, 12b, 12c, 13",
+ "counts": {
+  "added": 3,
+  "deleted": 0,
+  "modified": 7
+ },
+ "deleted": [],
+ "modified": {
+  "docs/ANNUAL_REPORT_MANUAL.md": {
+   "base_sha256": "da359c9ff00ba4fb1fab0aa10820b8ee2a2eb42b313339aaf3f322956d86f5d8",
+   "sha256": "786ae5bd112af67497f49d9d9a7db94d5dea72526af319e6f990002c78e27ac7"
+  },
+  "src/mizan/annual_report/config.py": {
+   "base_sha256": "ac116d6b994263d81a1bce66f172bc2d14638c8c7b1a11c78d762fc75ea73688",
+   "sha256": "d7940deae363edc0381e0005a72828e15ba59fcb972250dc58f428938b91d070"
+  },
+  "src/mizan/annual_report/engine.py": {
+   "base_sha256": "21177237e447f020cbd973c74d8438091349d4bf9fcbabe4e57e1097bdc101a9",
+   "sha256": "cf37a7d9024750be13175c78df0d0344d93e7e9600ab213a1e744b53d3ab3128"
+  },
+  "src/mizan/annual_report/extract.py": {
+   "base_sha256": "c470102e6a9d8f506310061cefe3f7d2cc142b2a20a96a1c858e9d684f24a247",
+   "sha256": "60ed20269d798c8051d1040669fc02eb0b4939dc9b369ac4c41548c20d521b4a"
+  },
+  "src/mizan/annual_report/prompt.py": {
+   "base_sha256": "cb596d65e732793ac05c1982b1fedb3a8b457e3df4778d5f3a9b4b573ddd7513",
+   "sha256": "a3e263b10ee3e747d7af6022324d86ae82be93a43ecd2c6f1c57a9e9495b349f"
+  },
+  "tests/unit/test_annual_report.py": {
+   "base_sha256": "acdcae0cd7e61df9b18f3b4efd023afb4d853782d6a38d2868b9af64ca04c422",
+   "sha256": "1e6cc3584d87046f16565de6d3290e617a94d8b56ef40c57ac779e744a3c68c8"
+  },
+  "tests/unit/test_golive.py": {
+   "base_sha256": "c9b265402f78a2e3573a307899299b6fa0ba8f16e73defbcba5aa8c6026601bb",
+   "sha256": "1e621924a4b21a3f8b4fa1bb38642b8f4e4d73e0c777bd0ec657a0abc9e12c45"
+  }
+ },
+ "name": "phase14_github_intake_and_better_page_selection"
+}

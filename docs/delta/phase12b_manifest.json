@@ -1,0 +1,24 @@
+{
+ "added": {
+  "scripts/bse_probe.py": "a049eeeb1eb62a04003eefd17bd72207ba3656cc6067fc3be4766ae231fc94cc",
+  "tests/unit/test_bse_warmup.py": "a7b60f9551a24f12299f9556e641276264a63a2072c5e238416c0e2d597fb0e7"
+ },
+ "applies_on_top_of": "Phase 6 package + deltas 7, 8, 9, 9b, 9c, 11, 12",
+ "counts": {
+  "added": 2,
+  "deleted": 0,
+  "modified": 2
+ },
+ "deleted": [],
+ "modified": {
+  "scripts/doctor.py": {
+   "base_sha256": "ab227ed74a1e417c6736b365564c4349332a411d9af88e9c0910588087a89b1d",
+   "sha256": "41860ed7e0e8ee8dcb2af68cc1cecd26f0ab5e755506bd65d0159e9ddf9e9b6d"
+  },
+  "src/mizan/data/providers/bse.py": {
+   "base_sha256": "515c2ca20b7c1ff70d4836eba15ab1553ccf77a74074165879e8f678a998b7e4",
+   "sha256": "40b06656aa9d73c6001336901d301e3475ba4dff11a032fc3d1cb6ea14ab1fdb"
+  }
+ },
+ "name": "phase12b_bse_cookie_retry_probe"
+}

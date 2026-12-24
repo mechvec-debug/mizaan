@@ -1,0 +1,41 @@
+{
+ "added": {
+  ".github/workflows/annual_reports_release.yml": "febf17f3cfb0f127e907344e5d3fcfc8bddc8ed54d522248299e7ff972b380cd",
+  "src/mizan/annual_report/identify.py": "09e6e49b0793066a4e1e287bd09bf197784cd45d118e4ece3a5373451e1d6804",
+  "tests/unit/test_identify_and_release.py": "120b0807701826687a66cddc5a8694dd996cc0a34d1236a42a360cab7a7fbe8c"
+ },
+ "applies_on_top_of": "Phase 6 + deltas 7, 8, 9, 9b, 9c, 11, 12, 12b, 12c, 13, 14, 15, 16",
+ "counts": {
+  "added": 3,
+  "deleted": 0,
+  "modified": 6
+ },
+ "deleted": [],
+ "modified": {
+  "docs/ANNUAL_REPORT_MANUAL.md": {
+   "base_sha256": "e6efa1700501d9413c4f609d1c516e6df7b52953be24870db35f36f479968957",
+   "sha256": "a51e6420c8bd0c9da027db39f2796f5435f3082e9ec053c9570097700679a053"
+  },
+  "scripts/ingest_annual_reports.py": {
+   "base_sha256": "32f965645858092c51069022f3bf938f006e864d7f06e9d5e74dc001f08ea68d",
+   "sha256": "62256198adc8aa9133dc17731b95c61223545865e600613ed28a8f94fc6f2ea5"
+  },
+  "src/mizan/annual_report/inbox.py": {
+   "base_sha256": "b67a38df49b35b9fd1b9680b3968e8b7046b194011b196468a89b980b682cff2",
+   "sha256": "fdb4b58837a17194ed963efbd495e11430d23a4d5c384dd8d52585291ae8c92e"
+  },
+  "src/mizan/annual_report/ingest.py": {
+   "base_sha256": "c9b7ad4a1937369af137d6d6b5020333477ae7b1981a507a32974e0d7ca912d6",
+   "sha256": "89782cfc8a75956d41601827596c48d3a0607f57675affb4be9d6bf01ff39715"
+  },
+  "src/mizan/annual_report/intake.py": {
+   "base_sha256": "2a678f62556031eb3ea1d9672e1de9f4a1392528dae84cc28fea4d581fac4788",
+   "sha256": "bab497ee27e531c6ad4bd3d3a46276211f7098471527bc35ab2c1b9aac3a8f9c"
+  },
+  "tests/unit/test_golive.py": {
+   "base_sha256": "1e621924a4b21a3f8b4fa1bb38642b8f4e4d73e0c777bd0ec657a0abc9e12c45",
+   "sha256": "3302a18f1789b72eb8b887cb4ef979ad019a17d01c757616e0dc2b54fd2747bb"
+  }
+ },
+ "name": "phase17_phone_upload_via_release"
+}

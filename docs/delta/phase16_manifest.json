@@ -1,0 +1,47 @@
+{
+ "added": {
+  "tests/unit/test_robust_ai_calls.py": "f861fde98f9aab5c52551cb476a66563988bea874d419ffada7becadd92951a3"
+ },
+ "applies_on_top_of": "Phase 6 + deltas 7, 8, 9, 9b, 9c, 11, 12, 12b, 12c, 13, 14, 15",
+ "counts": {
+  "added": 1,
+  "deleted": 0,
+  "modified": 8
+ },
+ "deleted": [],
+ "modified": {
+  "scripts/ingest_annual_reports.py": {
+   "base_sha256": "0969283cbc51d324365116447f0034ddf056ca3da7864f1b21a6ca1dcfba5c92",
+   "sha256": "32f965645858092c51069022f3bf938f006e864d7f06e9d5e74dc001f08ea68d"
+  },
+  "src/mizan/annual_report/config.py": {
+   "base_sha256": "d7940deae363edc0381e0005a72828e15ba59fcb972250dc58f428938b91d070",
+   "sha256": "dbe5058a0d007567c885b2a3882572f4599a8cc2060bea6ca42d219a2bbc6fd6"
+  },
+  "src/mizan/annual_report/engine.py": {
+   "base_sha256": "146cfaceabab99d48c2e2a7dea3f0381a0cca7faadb3459d73d0d53aa891729d",
+   "sha256": "eb4d04908d70d042de34f6511be0319363b66343ffaaa580893a43aa8c2576f4"
+  },
+  "src/mizan/annual_report/extract.py": {
+   "base_sha256": "60ed20269d798c8051d1040669fc02eb0b4939dc9b369ac4c41548c20d521b4a",
+   "sha256": "2b8a32962b2ebe433f8518cf6bd568bdd9bc4bde55e02f9bde23fece8f78bab7"
+  },
+  "src/mizan/annual_report/intake.py": {
+   "base_sha256": "f7cee81fa2315cb4b12683db2090a20d7e82f60dded3daffcbf6471b668a5c43",
+   "sha256": "2a678f62556031eb3ea1d9672e1de9f4a1392528dae84cc28fea4d581fac4788"
+  },
+  "src/mizan/annual_report/llm.py": {
+   "base_sha256": "9ded220f9cb1e32006c071a99f3b8a70dfa4d9ee424badf3eb5b9ce61ed6ab05",
+   "sha256": "e46c73a97269cb0f39e6199668ed180142248bf81284f1bef75f452adbf6afb7"
+  },
+  "src/mizan/annual_report/prompt.py": {
+   "base_sha256": "ee3bac76b7e9da2e1050d6d6214bc93f7907a76cd9e4e2fa2f147653acf7476e",
+   "sha256": "7bd1e99fd74d51ece21538ef2592b0aac0f30eb5ae1f0546f51c092dfa6b9d8c"
+  },
+  "tests/unit/test_extraction_quality.py": {
+   "base_sha256": "540c90579a9f2e0ea2879760f3d1946a66874f3ec80c6c9904be4246c24d222e",
+   "sha256": "f75701ac982d3b1c7930f573d874168295e06212e519cfa766a17ae059dcf02e"
+  }
+ },
+ "name": "phase16_reliable_ai_calls_and_consolidated_basis"
+}

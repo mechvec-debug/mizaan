@@ -1,0 +1,88 @@
+name: Annual reports from a release
+
+# From your phone: Releases > Draft a new release > tag  reports-YYYYMMDD  > attach the PDFs > Publish.
+# This workflow then reads every PDF, saves the Shariah evidence, refreshes the Shariah verdicts, publishes them, and deletes the release.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag of the release to (re)process, e.g. reports-20261212"
+        required: true
+      mode:
+        description: "save = keep the evidence and refresh Shariah   |   preview = only show what the AI found"
+        type: choice
+        options:
+          - save
+          - preview
+        default: save
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mizan-data
+  cancel-in-progress: false
+
+jobs:
+  intake:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.release.tag_name, 'reports')
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      MODE: ${{ inputs.mode || 'save' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-ci.txt
+          pip install -e . --no-deps
+
+      - name: Check out the data branch
+        run: bash scripts/ci/checkout_data_branch.sh
+
+      - name: Download the PDFs of the release
+        run: |
+          mkdir -p data_store/annual_reports_inbox
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir data_store/annual_reports_inbox --pattern '*.pdf' --pattern '*.PDF'
+          ls -la data_store/annual_reports_inbox
+
+      - name: Read the reports
+        id: intake
+        continue-on-error: true
+        run: python -m mizan.annual_report.intake --mode "$MODE" --summary-file intake_summary.md
+
+      - name: Show the result
+        if: always()
+        run: |
+          if [ -f intake_summary.md ]; then cat intake_summary.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Refresh Shariah and publish (save mode only)
+        if: always() && env.MODE == 'save'
+        run: python -m mizan.execution run --modules shariah --trigger release --publish
+
+      - name: Save the data to the data branch (save mode only)
+        if: always() && env.MODE == 'save'
+        run: bash scripts/ci/commit_data_branch.sh "annual reports from release $TAG run ${GITHUB_RUN_ID}"
+
+      - name: Delete the release after a fully successful save
+        if: steps.intake.outcome == 'success' && env.MODE == 'save'
+        run: gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes
+
+      - name: Fail the job if the intake had a problem
+        if: steps.intake.outcome == 'failure'
+        run: |
+          echo "::error::The intake had a problem - the release was kept. See the run summary above."
+          exit 1
