@@ -52,6 +52,8 @@ def page_for(key: str, ctx: RunContext):
     spec = ctx.registry.get(mid)
     if spec is None:
         raise KeyError(f"unknown page {key!r}")
+    if mid == "dividend":
+        return dividend_page.render_dividend, spec
     return (resolve(spec.page) if spec.page else pages.render_generic_module), spec
 
 
