@@ -17,3 +17,25 @@ modules:
     results_file: results.json
     required_columns: [ticker, close, high_52w, pct_below_high, near_high]
     enabled: false
+
+  - id: dividend
+    display_name: Dividend Quality Screener
+    description: Screens NSE universe for recurring dividend yield, payout sustainability, and balance-sheet quality (quarterly cadence).
+    category: custom_screener
+    entrypoint: mizan.screeners.dividend.run:run
+    data_dependencies: [ohlcv]
+    results_file: results.json
+    required_columns:
+      - ticker
+      - action
+      - market_cap_cr
+      - ttm_yield_pct
+      - median_yield_pct
+      - post_tax_yield_pct
+      - payout_ratio_pct
+      - debt_to_equity
+      - roce_pct
+      - quality_score
+      - time_received
+    enabled: false
+    
