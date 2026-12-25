@@ -120,7 +120,7 @@ def discover_sources(store: Path) -> dict[str, Path | None]:
     """Locate existing Mizan data files without hardcoding a Windows absolute path."""
     div_path = _first_existing([
         store / "results" / "technical" / "dividend_alerts.json",
-        store / "results" / "dividend" / "dividend_alerts.json",
+        store / "results" / "technical" / "dividend_alerts.json",
         store / "published" / "v1" / "dividend.json",
     ])
     fund_candidates = [
@@ -535,7 +535,7 @@ def main() -> None:
     ctx = RunContext.live(cfg)
     div_cfg = DividendConfig(keep_non_passing_records=True)
     now = datetime.now(ZoneInfo(div_cfg.timezone))
-    out_dir = args.out_dir or (Path(ctx.store) / "results" / "technical")
+    out_dir = args.out_dir or (Path(ctx.store) / "results" / "dividend")
     report_path = out_dir / "dividend_run_report.json"
 
     if not args.force:
