@@ -2,7 +2,7 @@
  "module": "dividend",
  "cadence": "quarterly",
  "quarter": "2026-Q4",
- "run_at": "2026-12-25T12:14:49+05:30",
+ "run_at": "2026-12-25T12:21:41+05:30",
  "requested": 2424,
  "scanned": 2424,
  "passed": 16,
@@ -19,7 +19,7 @@
   "missing": 1
  },
  "sources": {
-  "dividend": null,
+  "dividend": "/home/runner/work/mizaan/mizaan/data_store/results/technical/dividend_alerts.json",
   "fundamental": "/home/runner/work/mizaan/mizaan/data_store/published/v1/fundamental.json",
   "technical": "/home/runner/work/mizaan/mizaan/data_store/results/technical/trading_alerts.json",
   "universe": "/home/runner/work/mizaan/mizaan/data_store/published/v1/universe.json",
