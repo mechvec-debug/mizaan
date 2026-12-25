@@ -1,0 +1,33 @@
+{
+ "module": "dividend",
+ "cadence": "quarterly",
+ "quarter": "2026-Q4",
+ "run_at": "2026-12-25T12:14:49+05:30",
+ "requested": 2424,
+ "scanned": 2424,
+ "passed": 16,
+ "skipped": 0,
+ "failed": 0,
+ "by_state": {
+  "DIVIDEND_BUY_ZONE": 2,
+  "PASS": 6,
+  "PASS_SPIKE_WARN": 8,
+  "FILTERED_OUT": 2408
+ },
+ "div_source_counts": {
+  "yahoo_info_cache": 2423,
+  "missing": 1
+ },
+ "sources": {
+  "dividend": null,
+  "fundamental": "/home/runner/work/mizaan/mizaan/data_store/published/v1/fundamental.json",
+  "technical": "/home/runner/work/mizaan/mizaan/data_store/results/technical/trading_alerts.json",
+  "universe": "/home/runner/work/mizaan/mizaan/data_store/published/v1/universe.json",
+  "raw_info_dir": "/home/runner/work/mizaan/mizaan/data_store/raw/info/yahoo"
+ },
+ "universe_source": "universe_service (stock_universe.txt)",
+ "dm_available": true,
+ "yahoo_info_hits": 2423,
+ "skipped_detail": {},
+ "failed_detail": {}
+}
