@@ -49,7 +49,8 @@ jobs:
         run: |
           ARGS=""
           if [ "$FORCE" = "true" ]; then ARGS="--force"; fi
-          python -m mizan.screeners.dividend.run $ARGS
+          python -m mizan.screeners.dividend.run $ARGS --publish-v1
+
 
       - name: Save the data to the data branch
         if: success()
