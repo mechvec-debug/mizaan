@@ -1,7 +1,7 @@
 {
  "module": "shariah",
  "display_name": "Shariah Compliance Screener",
- "run_at": "2026-12-24T19:49:29+00:00",
+ "run_at": "2026-12-25T19:46:32+00:00",
  "requested": 2424,
  "evaluated": 2423,
  "carried_forward": 0,
@@ -25,15 +25,15 @@
  "status": "partial",
  "universe_version": "a51b91ff99ec",
  "universe_count": 2424,
- "data_run_id": "20261224T172812Z-e9bd94",
+ "data_run_id": "20261225T172518Z-db9818",
  "downloads": {
-  "ohlcv": 2426,
-  "info": 2
+  "ohlcv": 2427,
+  "info": 1
  },
  "cache_hits": {
   "ohlcv": 4846,
   "info": 4846,
-  "statements": 4723
+  "statements": 4724
  },
  "breaker_tripped": false,
  "failed_detail": {

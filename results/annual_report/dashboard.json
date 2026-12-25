@@ -1,19 +1,19 @@
 {
- "as_of": "2026-12-24 19:51 UTC",
+ "as_of": "2026-12-25 17:25 UTC",
  "total_eligible_stocks": 2424,
  "reports_available": 0,
  "reports_processed": 0,
  "reports_pending": 0,
  "reports_failed": 0,
  "failed_awaiting_retry": 0,
- "no_report_found": 1458,
- "not_yet_checked": 966,
+ "no_report_found": 1483,
+ "not_yet_checked": 941,
  "inconclusive": 0,
  "daily_batch": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stocks_processed": 0,
   "stocks_limit": 100,
-  "reports_looked_up": 31,
+  "reports_looked_up": 25,
   "stopped_reason": "completed",
   "alerts": []
  },
@@ -25,7 +25,6 @@
   "today_fraction": 0.0,
   "lifetime_total": 0,
   "last_14_days": {
-   "2026-12-11": 0,
    "2026-12-12": 0,
    "2026-12-13": 0,
    "2026-12-14": 0,
@@ -38,11 +37,12 @@
    "2026-12-21": 0,
    "2026-12-22": 0,
    "2026-12-23": 0,
-   "2026-12-24": 0
+   "2026-12-24": 0,
+   "2026-12-25": 0
   }
  },
  "last_successful_processing_date": null,
- "next_scheduled_batch": "2026-12-25 11:00 UTC",
+ "next_scheduled_batch": "2026-12-26 11:00 UTC",
  "estimated_days_to_finish_upper_bound": 10,
  "failed_detail": []
 }
