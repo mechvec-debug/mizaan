@@ -1,19 +1,19 @@
 {
- "as_of": "2026-12-25 17:25 UTC",
+ "as_of": "2026-12-25 19:48 UTC",
  "total_eligible_stocks": 2424,
  "reports_available": 0,
  "reports_processed": 0,
  "reports_pending": 0,
  "reports_failed": 0,
  "failed_awaiting_retry": 0,
- "no_report_found": 1483,
- "not_yet_checked": 941,
+ "no_report_found": 1496,
+ "not_yet_checked": 928,
  "inconclusive": 0,
  "daily_batch": {
   "date": "2026-12-25",
   "stocks_processed": 0,
   "stocks_limit": 100,
-  "reports_looked_up": 25,
+  "reports_looked_up": 38,
   "stopped_reason": "completed",
   "alerts": []
  },
