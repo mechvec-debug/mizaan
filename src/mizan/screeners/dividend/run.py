@@ -417,7 +417,10 @@ def build_dividend_scan(
 
 
     res = ScanResult()
+    reused_unchanged = 0
+    recalculated = 0
     for t in tickers:
+
         try:
             df = None
             data_status = "ok"
@@ -448,9 +451,49 @@ def build_dividend_scan(
             tech_rec = tech_idx.get(t.upper()) or tech_idx.get(_norm_key(t))
             prev_rec = prev_idx.get(t.upper()) or prev_idx.get(_norm_key(t))
 
+            new_price = (fund_rec or {}).get("Current price")
+            if new_price is None and df is not None and not df.empty and "Close" in df.columns:
+                new_price = df["Close"].iloc[-1]
+
+            new_fp = fingerprint_inputs({
+                "mcap": (fund_rec or {}).get("Market Cap"),
+                "roce": (fund_rec or {}).get("ROCE"),
+                "roe": (fund_rec or {}).get("ROE"),
+                "pe": (fund_rec or {}).get("PE"),
+                "eps": (fund_rec or {}).get("EPS current"),
+                "de": (fund_rec or {}).get("debt_to_equity"),
+                "payout": (fund_rec or {}).get("payout_ratio_pct"),
+                "ttm_div": (fund_rec or {}).get("ttm_div"),
+                "div_yield": (fund_rec or {}).get("dividend_yield_pct"),
+                "avg_5y": (fund_rec or {}).get("five_year_avg_yield_pct"),
+                "last_div": (fund_rec or {}).get("last_div_value"),
+                "ex_date": (fund_rec or {}).get("ex_dividend_date"),
+                "eg": (fund_rec or {}).get("earnings_growth_pct"),
+                "fcf": (fund_rec or {}).get("fcf_cr"),
+            })
+
+            if not force and prev_rec is not None:
+                prev_d = prev_rec.get("details") or {}
+                must_calc, _reason = should_recalculate(
+                    prev_price=prev_d.get("price"),
+                    new_price=new_price,
+                    prev_fingerprint=prev_d.get("input_fingerprint"),
+                    new_fingerprint=new_fp,
+                    threshold_inr=price_threshold_inr,
+                )
+                if not must_calc:
+                    rec = prev_rec
+                    reused_unchanged += 1
+                    if cfg.keep_non_passing_records or rec["action"] != S_FILTERED:
+                        res.records.append(rec)
+                    continue
+
             rec = build_record(t, df, fund_rec, tech_rec, cfg, now, data_status, data_issues, prev_rec)
+            rec["details"]["input_fingerprint"] = new_fp
+            recalculated += 1
             if cfg.keep_non_passing_records or rec["action"] != S_FILTERED:
                 res.records.append(rec)
+
         except Exception as exc:
             res.failures[t] = f"engine: {type(exc).__name__}: {exc}"
 
@@ -478,6 +521,9 @@ def build_dividend_scan(
         "sources": {k: str(v) if v else None for k, v in sources.items()},
         "universe_source": univ_source,
         "dm_available": dm is not None,
+        "reused_unchanged": reused_unchanged,
+        "recalculated": recalculated,
+
         "yahoo_info_hits": yahoo_info_hits,
 
     }
@@ -510,8 +556,18 @@ def run(ctx=None, **kwargs) -> list[dict]:
             print(f"Skipping dividend scan: {reason}.")
             return extract_records(_load_json(alerts_path))
 
-    res, diag = build_dividend_scan(ctx, div_cfg, use_dm=False)
-    write_outputs(res, out_dir, extra_meta={"universe_source": diag["universe_source"]})
+    res, diag = build_dividend_scan(ctx, div_cfg, use_dm=not args.no_dm, force=args.force)
+    alerts_path = out_dir / "dividend_alerts.json"
+    v1_path = Path(ctx.store) / "published" / "v1" / "dividend.json"
+    if not args.force and res.meta.get("recalculated", 0) == 0 and alerts_path.exists():
+        print(
+            f"No stock moved > Rs. 2.00 or changed fundamentals "
+            f"({res.meta['reused_unchanged']} reused); keeping existing files."
+        )
+        if not (args.publish_v1 and not v1_path.exists()):
+            return
+    paths = write_outputs(res, out_dir, extra_meta={"universe_source": diag["universe_source"]})
+
 
     # Keep published/v1/dividend.json updated for the Android Mizaan app envelope
     v1_path.parent.mkdir(parents=True, exist_ok=True)
