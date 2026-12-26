@@ -7,7 +7,7 @@ paths:
 data:
     cache_freshness_hours: { ohlcv: 20, info: 2160, statements: 2160, xbrl: 8760, xbrl_missing: 720 }   # info daily(20hrs); statements quarter(quarterly); annual XBRL ~1 year; 'no filing found' re-checked weekly
   ohlcv:
-    initial_history_years: 10         # first download; later runs only append the new day(s)
+    initial_history_years: 7          # first download; later runs only append the new day(s)
     overlap_days: 7                   # re-fetched on every incremental run to detect dividend/split revisions
     drift_tolerance: 0.0001           # >0.01% disagreement on the overlap => refresh that ticker's full history
     max_bar_age_days: 7               # last bar older than this => result flagged stale
