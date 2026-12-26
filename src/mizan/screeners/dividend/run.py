@@ -23,6 +23,8 @@ from mizan.modules.context import RunContext
 from .config import DividendConfig
 from .scanner import ScanResult, build_record, write_outputs
 from .signals import S_FILTERED, sort_key
+from ...core.price_gate import DEFAULT_PRICE_CHANGE_THRESHOLD_INR, fingerprint_inputs, should_recalculate
+
 
 
 def _quarter_key(dt: datetime) -> str:
@@ -119,7 +121,7 @@ def _first_existing(candidates: list[Path]) -> Path | None:
 def discover_sources(store: Path) -> dict[str, Path | None]:
     """Locate existing Mizan data files without hardcoding a Windows absolute path."""
     div_path = _first_existing([
-        store / "results" / "technical" / "dividend_alerts.json",
+        store / "results" / "dividend" / "dividend_alerts.json",
         store / "results" / "technical" / "dividend_alerts.json",
         store / "published" / "v1" / "dividend.json",
     ])
