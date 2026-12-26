@@ -33,9 +33,9 @@ def years_ago(today: date, years: int) -> date:
 
 def _atomic_write_text(path: Path, text: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    fd, tmp_name = tempfile.mkstemp(dir=path.parent, suffix=".tmp")
+    fd, tmp_name = tempfile.mkstemp(dir=path.parent, prefix=".w.", suffix=".tmp")
     try:
-        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as fh:
             fh.write(text)
         os.replace(tmp_name, path)
     except Exception:
@@ -94,7 +94,7 @@ def _clean_ohlcv_df(df: pd.DataFrame, date_col: str, cutoff: date) -> tuple[pd.D
     return work, pruned_old, dropped_dupes
 
 
-def _prune_split_table(obj: dict, cutoff: date) -> tuple[dict, int, int]:
+def _prune_split_table(obj: dict, cutoff: date) -> tuple[dict | None, int, int]:
     """Prune pandas orient='split' table dicts: {'columns': [...], 'index': [...], 'data': [[...], ...]}."""
     cols, idx, data = obj.get("columns"), obj.get("index"), obj.get("data")
     if not (isinstance(cols, list) and isinstance(idx, list) and isinstance(data, list)):
@@ -151,6 +151,8 @@ def _prune_split_table(obj: dict, cutoff: date) -> tuple[dict, int, int]:
 
     if pruned == 0 and deduped == 0:
         return obj, 0, 0
+    if not new_cols:
+        return None, pruned, deduped
     return {**obj, "columns": new_cols, "index": new_idx, "data": new_data}, pruned, deduped
 
 
@@ -181,7 +183,20 @@ def process_ohlcv_dir(ohlcv_dir: Path, cutoff: date, dry_run: bool) -> dict[str,
                     stats["pruned_rows"] += pruned
                     stats["deduped_rows"] += deduped
                     if not dry_run:
-                        _atomic_write_text(path, cleaned.to_csv(index=False))
+                        _atomic_write_text(
+                            path,
+                            cleaned.to_csv(index=False, date_format="%Y-%m-%d", lineterminator="\n"),
+                        )
+                        meta_path = path.with_suffix(".meta.json")
+                        if meta_path.exists():
+                            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+                            ts_clean = pd.to_datetime(cleaned[date_col], errors="coerce").dropna()
+                            if not ts_clean.empty:
+                                meta["rows"] = int(len(cleaned))
+                                meta["first_date"] = ts_clean.min().strftime("%Y-%m-%d")
+                                meta["last_date"] = ts_clean.max().strftime("%Y-%m-%d")
+                                _atomic_write_text(meta_path, json.dumps(meta, indent=1, sort_keys=True) + "\n")
+
 
             elif suf == ".json":
                 raw = json.loads(path.read_text(encoding="utf-8"))
@@ -309,7 +324,7 @@ def process_statements_dir(stmt_dir: Path, cutoff: date, dry_run: bool) -> dict[
                 stats["pruned_periods"] += pruned
                 stats["deduped_periods"] += deduped
                 if not dry_run:
-                    _atomic_write_text(path, json.dumps(cleaned, ensure_ascii=False, indent=1) + "\n")
+                    _atomic_write_text(path, json.dumps(cleaned, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
         except Exception as exc:
             print(f"[warn] skipped {path}: {type(exc).__name__}: {exc}")
     return stats
