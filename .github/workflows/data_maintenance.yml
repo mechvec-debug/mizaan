@@ -1,12 +1,17 @@
 name: Data branch maintenance
 
-# Manual only. Reports the size of the data branch; optionally squashes its history (the history of data files has little value) when it
-# has grown large. Squashing rewrites the `data` branch (force push) - type SQUASH to confirm.
 on:
+  schedule:
+    # 02:30 UTC = 08:00 IST on Sundays (gated below to 1st Sunday of each month)
+    - cron: "30 2 * * 0"
   workflow_dispatch:
     inputs:
+      dry_run:
+        description: "Preview what 5Y retention would clean without saving changes"
+        type: boolean
+        default: false
       confirm:
-        description: "Type SQUASH to squash the data branch history (leave empty to only report the size)"
+        description: "Type SQUASH to squash git history (manual only; leave blank for normal 5Y cleanup)"
         required: false
         default: ""
 
@@ -18,20 +23,75 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  maintain:
+  retention_5y_cleanup:
+    if: github.event_name == 'schedule' || inputs.confirm != 'SQUASH'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
-      CONFIRM: ${{ inputs.confirm }}
+    steps:
+      - name: Check first Sunday of month
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          DAY=$((10#$(date -u +%d)))
+          if [ "$EVENT" = "schedule" ] && [ "$DAY" -gt 7 ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Skipping: Sunday day $DAY is not the first weekend of the month." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout code
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        if: steps.gate.outputs.run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-ci.txt
+
+      - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          pip install -r requirements-ci.txt
+          pip install -e . --no-deps
+
+      - name: Check out the data branch
+        if: steps.gate.outputs.run == 'true'
+        run: bash scripts/ci/checkout_data_branch.sh
+
+      - name: Run 5-year cleanup & deduplication
+        if: steps.gate.outputs.run == 'true'
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          ARGS=""
+          if [ "$DRY_RUN" = "true" ]; then ARGS="--dry-run"; fi
+          python scripts/ci/maintain_5y_retention.py --store data_store --summary-file retention_summary.md $ARGS
+          cat retention_summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save cleaned data to data branch
+        if: success() && steps.gate.outputs.run == 'true' && inputs.dry_run != true
+        run: bash scripts/ci/commit_data_branch.sh "maintenance 5Y cleanup $(date -u +%F) run ${GITHUB_RUN_ID}"
+
+  squash_history:
+    if: github.event_name == 'workflow_dispatch' && inputs.confirm == 'SQUASH'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - name: Clone the full data branch history
+      - name: Clone full data branch history
         run: |
           git clone --quiet --branch data --single-branch "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data_store
           echo "history size: $(du -sh data_store/.git | cut -f1) | working files: $(du -sh --exclude=.git data_store | cut -f1)" | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Squash the history (only when confirmed)
-        if: env.CONFIRM == 'SQUASH'
+      - name: Squash history (confirmed)
         run: |
           cd data_store
           git config user.name "mizan-bot"
