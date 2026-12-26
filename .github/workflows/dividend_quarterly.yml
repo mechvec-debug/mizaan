@@ -1,13 +1,13 @@
-name: Dividend Screener (Quarterly)
+name: Fundamental & Dividend (Quarterly Weekend)
 
 on:
   schedule:
-    # 01:30 UTC = 07:00 IST on the 1st of Mar, Jun, Sep, Dec
-    - cron: "30 1 1 3,6,9,12 *"
+    # 01:30 UTC = 07:00 IST on Saturdays in Mar, Jun, Sep, Dec (gated below to 1st Saturday only)
+    - cron: "30 1 * 3,6,9,12 6"
   workflow_dispatch:
     inputs:
       force:
-        description: "Bypass quarterly guard and recompute anyway"
+        description: "Bypass quarterly & Rs.2 price-change guards and recompute all"
         type: boolean
         default: false
 
@@ -15,19 +15,35 @@ permissions:
   contents: write
 
 concurrency:
-  group: mizan-data                  # same data-branch lock as daily_pipeline.yml
+  group: mizan-data
   cancel-in-progress: false
 
 jobs:
-  dividend-quarterly:
+  quarterly-refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 180
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
+      - name: Check first Saturday of quarter
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          DAY=$((10#$(date -u +%d)))
+          if [ "$EVENT" = "schedule" ] && [ "$DAY" -gt 7 ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Skipping: Saturday day $DAY is not the first weekend of the quarter." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout code
+        if: steps.gate.outputs.run == 'true'
         uses: actions/checkout@v4
 
       - name: Set up Python
+        if: steps.gate.outputs.run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -35,15 +51,22 @@ jobs:
           cache-dependency-path: requirements-ci.txt
 
       - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements-ci.txt
           pip install -e . --no-deps
 
       - name: Check out the data branch (shared location)
+        if: steps.gate.outputs.run == 'true'
         run: bash scripts/ci/checkout_data_branch.sh
 
-      - name: Run quarterly dividend scan
+      - name: Run quarterly Fundamental & Shariah refresh (shared store)
+        if: steps.gate.outputs.run == 'true'
+        run: python -m mizan.execution run --modules fundamental,shariah --trigger schedule --publish
+
+      - name: Run quarterly Dividend scan (reuses cached data, Rs.2 price gate)
+        if: steps.gate.outputs.run == 'true'
         env:
           FORCE: ${{ inputs.force }}
         run: |
@@ -51,8 +74,6 @@ jobs:
           if [ "$FORCE" = "true" ]; then ARGS="--force"; fi
           python -m mizan.screeners.dividend.run $ARGS --publish-v1
 
-
       - name: Save the data to the data branch
-        if: success()
-        run: bash scripts/ci/commit_data_branch.sh "dividend $(date -u +%F) run ${GITHUB_RUN_ID}"
-        
+        if: success() && steps.gate.outputs.run == 'true'
+        run: bash scripts/ci/commit_data_branch.sh "quarterly fundamental+dividend $(date -u +%F) run ${GITHUB_RUN_ID}"
