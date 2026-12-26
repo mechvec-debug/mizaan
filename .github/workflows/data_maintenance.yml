@@ -65,15 +65,16 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         run: bash scripts/ci/checkout_data_branch.sh
 
-      - name: Run 5-year cleanup & deduplication
+      - name: Run tiered 10Y/5Y cleanup & deduplication
         if: steps.gate.outputs.run == 'true'
         env:
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
           ARGS=""
           if [ "$DRY_RUN" = "true" ]; then ARGS="--dry-run"; fi
-          python scripts/ci/maintain_5y_retention.py --store data_store --summary-file retention_summary.md $ARGS
+          python scripts/ci/maintain_5y_retention.py --store data_store --ohlcv-years 10 --data-years 5 --summary-file retention_summary.md $ARGS
           cat retention_summary.md >> "$GITHUB_STEP_SUMMARY"
+
 
       - name: Save cleaned data to data branch
         if: success() && steps.gate.outputs.run == 'true' && inputs.dry_run != true
