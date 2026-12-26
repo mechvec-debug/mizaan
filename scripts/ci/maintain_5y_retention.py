@@ -1,8 +1,10 @@
-"""Monthly data retention & deduplication guard for Mizan's data_store.
+"""Monthly tiered data retention & deduplication guard for Mizan's data_store.
 
-- Prunes OHLCV bars, statement periods, and annual dividend history strictly older than 5 years.
-- Deduplicates OHLCV rows by date (keep="last") and JSON ticker arrays by normalized ticker.
-- Writes files atomically ONLY when content actually changes (no spurious git diffs).
+- raw/ohlcv: keeps up to --ohlcv-years (default 10) for technical monthly CHoCH/ADX; deduplicates dates.
+- raw/statements: prunes fiscal periods older than --data-years (default 5); deduplicates period dates.
+- results/ & published/v1/: trims annual_div_history > 5 years and deduplicates tickers.
+- Never touches single-snapshot caches (raw/info, raw/xbrl) or metadata sidecars (*.meta.json).
+- Writes files atomically ONLY when content changes.
 """
 from __future__ import annotations
 
@@ -22,11 +24,11 @@ DATE_KEYS = ("date", "period", "fiscaldateending", "financial_date", "fiscal_yea
 LIST_WRAPPERS = ("rows", "records", "items", "results", "data", "alerts")
 
 
-def five_years_ago(today: date) -> date:
+def years_ago(today: date, years: int) -> date:
     try:
-        return today.replace(year=today.year - 5)
+        return today.replace(year=today.year - years)
     except ValueError:  # Feb 29 -> Feb 28 on non-leap years
-        return today.replace(year=today.year - 5, day=28)
+        return today.replace(year=today.year - years, day=28)
 
 
 def _atomic_write_text(path: Path, text: str) -> None:
@@ -68,14 +70,14 @@ def _clean_ohlcv_df(df: pd.DataFrame, date_col: str, cutoff: date) -> tuple[pd.D
     ts = pd.to_datetime(df[date_col], errors="coerce")
     if getattr(ts.dt, "tz", None) is not None:
         ts = ts.dt.tz_convert("Asia/Kolkata").dt.tz_localize(None)
-    day_key = ts.dt.strftime("%Y-%m-%d")
+
+    if ts.notna().sum() == 0:
+        return df, 0, 0
 
     work = df.copy()
-    work["_day_key"] = day_key
+    work["_day_key"] = ts.dt.strftime("%Y-%m-%d")
     work["_valid_dt"] = ts.dt.date
 
-    before_len = len(work)
-    # Keep rows without parseable date untouched only if none exist; otherwise drop strictly < cutoff
     mask_old = work["_valid_dt"].notna() & (work["_valid_dt"] < cutoff)
     pruned_old = int(mask_old.sum())
     work = work[~mask_old]
@@ -84,12 +86,72 @@ def _clean_ohlcv_df(df: pd.DataFrame, date_col: str, cutoff: date) -> tuple[pd.D
     work = work.drop_duplicates(subset=["_day_key"], keep="last")
     dropped_dupes = after_prune_len - len(work)
 
-    if "_day_key" in work.columns:
-        work = work.sort_values("_day_key", kind="mergesort")
-    work = work.drop(columns=["_day_key", "_valid_dt"])
-    if len(work) == before_len and pruned_old == 0 and dropped_dupes == 0:
+    if pruned_old == 0 and dropped_dupes == 0:
         return df, 0, 0
+
+    work = work.sort_values("_day_key", kind="mergesort")
+    work = work.drop(columns=["_day_key", "_valid_dt"])
     return work, pruned_old, dropped_dupes
+
+
+def _prune_split_table(obj: dict, cutoff: date) -> tuple[dict, int, int]:
+    """Prune pandas orient='split' table dicts: {'columns': [...], 'index': [...], 'data': [[...], ...]}."""
+    cols, idx, data = obj.get("columns"), obj.get("index"), obj.get("data")
+    if not (isinstance(cols, list) and isinstance(idx, list) and isinstance(data, list)):
+        return obj, 0, 0
+
+    pruned = 0
+    deduped = 0
+    new_cols, new_idx, new_data = cols, idx, data
+
+    # Fiscal period dates in columns (standard yfinance income_stmt / balance_sheet)
+    if any(_parse_iso_prefix(str(c)) is not None for c in cols):
+        keep_c: list[int] = []
+        seen_c: dict[str, int] = {}
+        for i, c in enumerate(cols):
+            cd = _parse_iso_prefix(str(c))
+            if cd is not None and cd < cutoff:
+                pruned += 1
+                continue
+            if cd is not None:
+                ds = cd.isoformat()
+                if ds in seen_c:
+                    keep_c[seen_c[ds]] = i
+                    deduped += 1
+                    continue
+                seen_c[ds] = len(keep_c)
+            keep_c.append(i)
+        if len(keep_c) != len(cols):
+            new_cols = [cols[i] for i in keep_c]
+            new_data = [
+                [row[i] for i in keep_c] if isinstance(row, list) and len(row) == len(cols) else row
+                for row in new_data
+            ]
+
+    # Dates in index (e.g. OHLCV or transposed table)
+    if any(_parse_iso_prefix(str(x)) is not None for x in new_idx) and len(new_idx) == len(new_data):
+        keep_r: list[int] = []
+        seen_r: dict[str, int] = {}
+        for i, x in enumerate(new_idx):
+            rd = _parse_iso_prefix(str(x))
+            if rd is not None and rd < cutoff:
+                pruned += 1
+                continue
+            if rd is not None:
+                ds = rd.isoformat()
+                if ds in seen_r:
+                    keep_r[seen_r[ds]] = i
+                    deduped += 1
+                    continue
+                seen_r[ds] = len(keep_r)
+            keep_r.append(i)
+        if len(keep_r) != len(new_idx):
+            new_idx = [new_idx[i] for i in keep_r]
+            new_data = [new_data[i] for i in keep_r]
+
+    if pruned == 0 and deduped == 0:
+        return obj, 0, 0
+    return {**obj, "columns": new_cols, "index": new_idx, "data": new_data}, pruned, deduped
 
 
 def process_ohlcv_dir(ohlcv_dir: Path, cutoff: date, dry_run: bool) -> dict[str, int]:
@@ -98,8 +160,9 @@ def process_ohlcv_dir(ohlcv_dir: Path, cutoff: date, dry_run: bool) -> dict[str,
         return stats
 
     for path in sorted(p for p in ohlcv_dir.rglob("*") if p.is_file()):
+        name_l = path.name.lower()
         suf = path.suffix.lower()
-        if suf not in (".csv", ".json", ".parquet"):
+        if suf not in (".csv", ".json", ".parquet") or name_l.endswith(".meta.json") or name_l == "meta.json":
             continue
         stats["files"] += 1
 
@@ -137,6 +200,14 @@ def process_ohlcv_dir(ohlcv_dir: Path, cutoff: date, dry_run: bool) -> dict[str,
                         stats["deduped_rows"] += deduped
                         if not dry_run:
                             _atomic_write_text(path, json.dumps(cleaned.to_dict(orient="records"), indent=1) + "\n")
+                elif isinstance(raw, dict) and {"columns", "index", "data"} <= raw.keys():
+                    cleaned_d, pruned, deduped = _prune_split_table(raw, cutoff)
+                    if pruned > 0 or deduped > 0:
+                        stats["modified"] += 1
+                        stats["pruned_rows"] += pruned
+                        stats["deduped_rows"] += deduped
+                        if not dry_run:
+                            _atomic_write_text(path, json.dumps(cleaned_d, indent=1) + "\n")
 
             elif suf == ".parquet":
                 try:
@@ -146,8 +217,9 @@ def process_ohlcv_dir(ohlcv_dir: Path, cutoff: date, dry_run: bool) -> dict[str,
                     continue
                 if df.empty:
                     continue
+                has_dt_index = df.index.dtype.kind == "M"
                 idx_name = df.index.name or "Date"
-                df_reset = df.reset_index() if df.index.dtype.kind == "M" else df
+                df_reset = df.reset_index() if has_dt_index else df
                 date_col = next(
                     (c for c in df_reset.columns if str(c).strip().lower() in ("date", "datetime", "timestamp", str(idx_name).lower())),
                     df_reset.columns[0],
@@ -158,7 +230,7 @@ def process_ohlcv_dir(ohlcv_dir: Path, cutoff: date, dry_run: bool) -> dict[str,
                     stats["pruned_rows"] += pruned
                     stats["deduped_rows"] += deduped
                     if not dry_run:
-                        if df.index.dtype.kind == "M":
+                        if has_dt_index:
                             cleaned = cleaned.set_index(date_col)
                         tmp = path.with_suffix(".parquet.tmp")
                         cleaned.to_parquet(tmp)
@@ -170,10 +242,13 @@ def process_ohlcv_dir(ohlcv_dir: Path, cutoff: date, dry_run: bool) -> dict[str,
 
 
 def _prune_json_periods(obj: Any, cutoff: date) -> tuple[Any, int, int]:
-    """Recursively remove ISO-date keys or list records strictly older than cutoff."""
+    """Recursively remove ISO-date keys, split-table columns/rows, or list records older than cutoff."""
     pruned = 0
     deduped = 0
     if isinstance(obj, dict):
+        if {"columns", "index", "data"} <= obj.keys():
+            return _prune_split_table(obj, cutoff)
+
         new_d: dict[str, Any] = {}
         for k, v in obj.items():
             kd = _parse_iso_prefix(k)
@@ -223,6 +298,8 @@ def process_statements_dir(stmt_dir: Path, cutoff: date, dry_run: bool) -> dict[
     if not stmt_dir.exists():
         return stats
     for path in sorted(stmt_dir.rglob("*.json")):
+        if path.name.lower().endswith(".meta.json"):
+            continue
         stats["files"] += 1
         try:
             raw = json.loads(path.read_text(encoding="utf-8"))
@@ -247,7 +324,6 @@ def _dedupe_ticker_records(records: list[dict], min_div_year: int) -> tuple[list
     for rec in records:
         if not isinstance(rec, dict):
             continue
-        # Trim annual_div_history to max 5 calendar years
         details = rec.get("details")
         if isinstance(details, dict) and isinstance(details.get("annual_div_history"), dict):
             hist = details["annual_div_history"]
@@ -276,10 +352,11 @@ def _dedupe_ticker_records(records: list[dict], min_div_year: int) -> tuple[list
     return list(by_ticker.values()) + passthrough, deduped, pruned_div_years
 
 
-def process_result_jsons(store: Path, today: date, dry_run: bool) -> dict[str, int]:
-    min_div_year = today.year - 4  # 5 calendar years inclusive (e.g. 2022..2026)
+def process_result_jsons(store: Path, today: date, data_years: int, dry_run: bool) -> dict[str, int]:
+    # Keeps up to `data_years` completed calendar years plus current YTD (e.g. Jan 2027 keeps 2022..2027)
+    min_div_year = today.year - data_years
     stats = {"files": 0, "modified": 0, "deduped_tickers": 0, "pruned_div_years": 0}
-    skip_names = {"manifest.json", "status.json", "universe.json", "annual_report.json"}
+    skip_names = {"manifest.json", "status.json", "universe.json", "annual_report.json", "price_gate_state.json"}
 
     targets: list[Path] = []
     for sub in (store / "results", store / "published" / "v1"):
@@ -325,29 +402,32 @@ def process_result_jsons(store: Path, today: date, dry_run: bool) -> dict[str, i
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="5-year data retention & deduplication maintenance.")
+    parser = argparse.ArgumentParser(description="Tiered 10Y OHLCV / 5Y fundamental & dividend retention cleanup.")
     parser.add_argument("--store", type=Path, default=Path("data_store"))
+    parser.add_argument("--ohlcv-years", type=int, default=10, help="Retention window in years for raw/ohlcv")
+    parser.add_argument("--data-years", type=int, default=5, help="Retention window in years for statements & dividend history")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--summary-file", type=Path, default=None)
     args = parser.parse_args()
 
     today = date.today()
-    cutoff = five_years_ago(today)
+    ohlcv_cutoff = years_ago(today, args.ohlcv_years)
+    data_cutoff = years_ago(today, args.data_years)
 
-    ohlcv = process_ohlcv_dir(args.store / "raw" / "ohlcv", cutoff, args.dry_run)
-    stmts = process_statements_dir(args.store / "raw" / "statements", cutoff, args.dry_run)
-    results = process_result_jsons(args.store, today, args.dry_run)
+    ohlcv = process_ohlcv_dir(args.store / "raw" / "ohlcv", ohlcv_cutoff, args.dry_run)
+    stmts = process_statements_dir(args.store / "raw" / "statements", data_cutoff, args.dry_run)
+    results = process_result_jsons(args.store, today, args.data_years, args.dry_run)
 
     lines = [
-        f"### 5-Year Data Retention & Deduplication ({'DRY RUN' if args.dry_run else 'APPLIED'})",
-        f"- Run date: `{today.isoformat()}` | Hard cutoff (5Y): `{cutoff.isoformat()}`",
+        f"### Tiered Data Retention & Deduplication ({'DRY RUN' if args.dry_run else 'APPLIED'})",
+        f"- Run date: `{today.isoformat()}` | OHLCV cutoff ({args.ohlcv_years}Y): `{ohlcv_cutoff.isoformat()}` | Data cutoff ({args.data_years}Y): `{data_cutoff.isoformat()}`",
         f"- **OHLCV** (`raw/ohlcv`): {ohlcv['files']} scanned, {ohlcv['modified']} modified, "
-        f"{ohlcv['pruned_rows']} old rows pruned, {ohlcv['deduped_rows']} duplicate dates removed"
+        f"{ohlcv['pruned_rows']} rows >{args.ohlcv_years}Y pruned, {ohlcv['deduped_rows']} duplicate dates removed"
         + (f" ({ohlcv['skipped_parquet']} parquet skipped — pyarrow missing)" if ohlcv["skipped_parquet"] else ""),
         f"- **Statements** (`raw/statements`): {stmts['files']} scanned, {stmts['modified']} modified, "
-        f"{stmts['pruned_periods']} old periods pruned, {stmts['deduped_periods']} duplicate periods removed",
+        f"{stmts['pruned_periods']} periods >{args.data_years}Y pruned, {stmts['deduped_periods']} duplicate periods removed",
         f"- **Results & Published JSON**: {results['files']} scanned, {results['modified']} modified, "
-        f"{results['deduped_tickers']} duplicate tickers removed, {results['pruned_div_years']} dividend years >5Y pruned",
+        f"{results['deduped_tickers']} duplicate tickers removed, {results['pruned_div_years']} dividend years >{args.data_years}Y pruned",
     ]
     report = "\n".join(lines) + "\n"
     print(report)
