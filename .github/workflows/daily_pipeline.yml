@@ -62,9 +62,14 @@ jobs:
           BUDGET: ${{ inputs.time_budget_minutes }}
         run: |
           ARGS=""
-          if [ -n "$MODULES" ]; then ARGS="$ARGS --modules $MODULES"; fi
+          if [ -n "$MODULES" ]; then
+            ARGS="$ARGS --modules $MODULES"
+          else
+            ARGS="$ARGS --modules technical"
+          fi
           if [ "$RESUME" = "true" ]; then ARGS="$ARGS --resume --retry-failed"; fi
           python -m mizan.execution run --trigger "$EVENT" --time-budget-min "${BUDGET:-330}" --publish $ARGS
+
 
       - name: Run summary
         if: always()
