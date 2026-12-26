@@ -394,7 +394,10 @@ def build_dividend_scan(
     ctx: RunContext,
     cfg: DividendConfig | None = None,
     use_dm: bool = True,
+    price_threshold_inr: float = DEFAULT_PRICE_CHANGE_THRESHOLD_INR,
+    force: bool = False,
 ) -> tuple[ScanResult, dict[str, Any]]:
+    
     cfg = cfg or DividendConfig(keep_non_passing_records=True)
     now = datetime.now(ZoneInfo(cfg.timezone))
     sources = discover_sources(Path(ctx.store))
