@@ -4296,5 +4296,41 @@
    "processed": 0,
    "failed": 0
   }
+ },
+ {
+  "run_id": "20261228T211139Z-48298d",
+  "module": "technical",
+  "status": "succeeded",
+  "attempt": 1,
+  "trigger": "schedule",
+  "queued_at": "2026-12-28T21:11:39Z",
+  "started_at": "2026-12-28T21:11:39Z",
+  "finished_at": "2026-12-28T22:32:25Z",
+  "error": null,
+  "reason": null,
+  "summary": {
+   "module": "technical",
+   "run_at": "2026-12-29T02:41:39+05:30",
+   "requested": 2424,
+   "scanned": 2228,
+   "skipped": 195,
+   "failed": 1,
+   "by_state": {
+    "🟢 BUY TRIGGERED": 8,
+    "🔵 IN BUY ZONE": 196,
+    "🟡 WAIT FOR BUY ZONE": 593,
+    "✖ VOID": 1385,
+    "🏁 TARGET HIT": 43,
+    "⚪ FORMING": 3
+   },
+   "by_grade": {
+    "A": 58,
+    "B": 102,
+    "C": 462,
+    "none": 1606
+   },
+   "cross_lookback_bars": 3,
+   "min_bars": 250
+  }
  }
 ]
