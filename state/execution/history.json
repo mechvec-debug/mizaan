@@ -3951,5 +3951,26 @@
    "cross_lookback_bars": 3,
    "min_bars": 250
   }
+ },
+ {
+  "run_id": "20261228T225220Z-86a325",
+  "module_id": "annual_report",
+  "status": "ok",
+  "started_at": "2026-12-28T22:52:21Z",
+  "seconds": 3582.144012929,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "date": "2026-12-28",
+   "stopped": "completed",
+   "discovered": 23,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "requests": 0,
+   "alerts": [],
+   "remaining": 905,
+   "processed": 0,
+   "failed": 0
+  }
  }
 ]
