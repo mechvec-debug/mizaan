@@ -5,7 +5,7 @@ paths:
   store: data_store                               # = checkout of the `data` branch (see docs/DATA_STORAGE.md)
   # inside the store: raw/ ledger/ state/ results/ published/   (all committed to the data branch)
 data:
-    cache_freshness_hours: { ohlcv: 20, info: 1920, statements: 1920, xbrl: 8760, xbrl_missing: 720 }   # info daily(20hrs); statements quarter(quarterly); annual XBRL ~1 year; 'no filing found' re-checked weekly
+  cache_freshness_hours: { ohlcv: 20, info: 1920, statements: 1920, xbrl: 8760, xbrl_missing: 720 }   # info daily(20hrs); statements quarter(quarterly); annual XBRL ~1 year; 'no filing found' re-checked weekly
   price_change_threshold_inr: 1.0
   ohlcv:
     initial_history_years: 10          # first download; later runs only append the new day(s)
