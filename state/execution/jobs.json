@@ -4512,5 +4512,29 @@
    "cross_lookback_bars": 3,
    "min_bars": 250
   }
+ },
+ {
+  "run_id": "20261231T200527Z-2ba6e9",
+  "module": "annual_report",
+  "status": "succeeded",
+  "attempt": 1,
+  "trigger": "schedule",
+  "queued_at": "2026-12-31T20:05:27Z",
+  "started_at": "2026-12-31T20:05:27Z",
+  "finished_at": "2026-12-31T21:05:09Z",
+  "error": null,
+  "reason": null,
+  "summary": {
+   "date": "2026-12-31",
+   "stopped": "completed",
+   "discovered": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "requests": 0,
+   "alerts": [],
+   "remaining": 903,
+   "processed": 0,
+   "failed": 0
+  }
  }
 ]
