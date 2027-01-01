@@ -1,52 +1,34 @@
 {
- "run_id": "20270101T183509Z-4622f0",
+ "run_id": "20270101T201644Z-cfa521",
  "trigger": "schedule",
- "started_at": "2027-01-01T18:35:09Z",
- "finished_at": "2027-01-01T19:55:58Z",
+ "started_at": "2027-01-01T20:16:44Z",
+ "finished_at": "2027-01-01T21:16:27Z",
  "exit_code": 0,
  "selected": [
-  "technical"
+  "annual_report"
  ],
  "modules": {
-  "technical": {
+  "annual_report": {
    "status": "ok",
-   "seconds": 4848.3,
+   "seconds": 3582.3,
    "summary": {
-    "module": "technical",
-    "run_at": "2027-01-02T00:05:09+05:30",
-    "requested": 2424,
-    "scanned": 2229,
-    "skipped": 194,
-    "failed": 1,
-    "by_state": {
-     "🟢 BUY TRIGGERED": 9,
-     "🔵 IN BUY ZONE": 173,
-     "🟡 WAIT FOR BUY ZONE": 524,
-     "✖ VOID": 1485,
-     "🏁 TARGET HIT": 32,
-     "⚪ FORMING": 6
-    },
-    "by_grade": {
-     "A": 54,
-     "B": 86,
-     "C": 410,
-     "none": 1679
-    },
-    "cross_lookback_bars": 3,
-    "min_bars": 250
+    "date": "2027-01-01",
+    "stopped": "completed",
+    "discovered": 0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "requests": 0,
+    "alerts": [],
+    "remaining": 903,
+    "processed": 0,
+    "failed": 0
    },
    "error": null,
    "output_problems": []
   }
  },
- "alerts": [
-  {
-   "level": "warning",
-   "module": "technical",
-   "message": "partial results: 1 failed, 0 deferred stock(s)"
-  }
- ],
+ "alerts": [],
  "deadline_hit": false,
  "locked": false,
- "time_budget_minutes": 330.0
+ "time_budget_minutes": 300.0
 }

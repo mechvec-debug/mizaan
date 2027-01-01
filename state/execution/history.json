@@ -4167,5 +4167,26 @@
    "cross_lookback_bars": 3,
    "min_bars": 250
   }
+ },
+ {
+  "run_id": "20270101T201644Z-cfa521",
+  "module_id": "annual_report",
+  "status": "ok",
+  "started_at": "2027-01-01T20:16:44Z",
+  "seconds": 3582.2646128539996,
+  "error": null,
+  "output_problems": [],
+  "summary": {
+   "date": "2027-01-01",
+   "stopped": "completed",
+   "discovered": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "requests": 0,
+   "alerts": [],
+   "remaining": 903,
+   "processed": 0,
+   "failed": 0
+  }
  }
 ]
